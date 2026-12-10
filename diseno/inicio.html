@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Traza Campus · Inicio</title><link rel="icon" href="estudio/marca/icono.svg" type="image/svg+xml"><link rel="stylesheet" href="inicio.css"></head>
+<body><header><a href="inicio.html"><img id="marca" src="estudio/marca/es-principal.svg" alt="Traza Campus"></a><nav><button id="idioma" aria-label="Idioma actual español. Cambiar a inglés."><strong>ES</strong> / EN</button><button data-access data-i="access">Acceso</button></nav></header>
+<main><section class="intro"><div><p class="eyebrow" data-i="office">OFICINA DE PRÁCTICAS</p><h1 data-i="headline">Cada expediente cuenta.</h1>
+<p class="dek" data-i="dek">Sigue un lote de prácticas desde el primer currículo hasta la lista de preselección. Cada resultado conserva su motivo.</p>
+<div class="hero-actions"><button class="primary" data-access data-i="enter">Entrar a la mesa →</button><a id="documents" href="documentos.html" data-i="documents">Explorar los diez currículos</a></div></div>
+<aside aria-labelledby="lectura"><div class="folio"><span data-i="batch">PR-01 / PRÁCTICAS DE DATOS</span><span>◎</span></div>
+<h2 id="lectura" data-i="reader">Mesa de lectura</h2><p class="sample" data-i="sample">Simulación con currículos ficticios</p>
+<label for="caso" data-i="record">Expediente</label> <select id="caso"><option value="9">TC-010</option><option value="3">TC-004</option><option value="5">TC-006</option><option value="7">TC-008</option></select>
+<div class="cv-identity"><span class="seal" aria-hidden="true">CV</span><div><strong id="persona"></strong><small id="degree"></small></div></div><blockquote lang="es" id="cita"></blockquote><dl><div><dt data-i="average">Promedio</dt><dd id="promedio"></dd></div><div><dt data-i="year">Egreso</dt><dd id="egreso"></dd></div></dl>
+<button id="leer" data-i="read">Ver lectura del agente</button><div id="informe" role="status"></div></aside></section>
+<section class="saludo"><div><p class="eyebrow" data-i="welcome">BIENVENIDA A LA MESA</p><p class="line"><span class="sr" id="completo"></span><span aria-hidden="true" id="escrito"></span></p></div></section><section class="journey"><article><h2 data-i="receive">Recibe el currículo</h2><p data-i="receiveText">Consulta el documento completo y revisa lo que se ha extraído del PDF.</p></article><article><h2 data-i="evidence">Lee la evidencia</h2><p data-i="evidenceText">Relaciona cada habilidad con una frase del currículo y los criterios de la vacante.</p></article><article><h2 data-i="review">Conserva cada resultado</h2><p data-i="reviewText">Los casos dudosos mantienen su expediente para revisión humana.</p></article></section></main>
+<dialog id="acceso"><form method="dialog"><button class="close" aria-label="Cerrar" id="cerrar">×</button></form><img src="estudio/marca/icono.svg" alt="" width="48" height="48"><h2 data-i="accessTitle">Acceso a la mesa</h2>
+<p data-i="role">Entra como responsable de prácticas para recorrer el lote de muestra.</p><a id="demoLink" class="primary" href="recorrido.html" data-i="demo">Abrir sesión de demostración →</a><p class="sample" data-i="privacy">Acceso local de muestra, sin credenciales.</p></dialog>
+<script src="muestra.js"></script><script src="perfiles.js"></script><script src="inicio.js"></script></body></html>
