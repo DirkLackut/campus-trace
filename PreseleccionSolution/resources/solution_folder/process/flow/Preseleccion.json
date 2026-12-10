@@ -1,0 +1,38 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Preseleccion",
+    "kind": "process",
+    "type": "flow",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "bd5181e3-4568-42ad-b597-f471dca31bb2",
+    "dependencies": [
+      {
+        "kind": "package",
+        "name": "Preseleccion"
+      }
+    ],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "runtimeProfile": "Standard",
+      "type": "Flow",
+      "name": "Preseleccion",
+      "package": {
+        "key": "1a34ceff-737d-4dd2-9da6-59a8b2680a85"
+      },
+      "targetFrameworkValue": "Portable",
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180
+    },
+    "locks": [],
+    "key": "c846baba-ce56-4245-bad1-afa83e81eb66",
+    "files": []
+  }
+}

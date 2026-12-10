@@ -1,0 +1,22 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Preseleccion",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "bd5181e3-4568-42ad-b597-f471dca31bb2",
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "Preseleccion"
+    },
+    "locks": [],
+    "key": "1a34ceff-737d-4dd2-9da6-59a8b2680a85",
+    "files": []
+  }
+}
