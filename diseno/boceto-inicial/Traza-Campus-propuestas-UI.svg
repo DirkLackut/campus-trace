@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="746" viewBox="0 0 1180 746" role="img" aria-labelledby="title desc">
+<title id="title">Traza Campus. Dos propuestas de interfaz</title>
+<desc id="desc">Control de un lote de diez expedientes y revisión de la evidencia de un currículo ficticio, con adaptaciones para móvil. Bocetos estáticos.</desc>
+<rect x="0" y="0" width="1180" height="746" rx="0" fill="#F1EFE9"/>
+<text x="36" y="44" fill="#192D43" font-size="32" font-weight="600" font-family="Georgia, serif">Traza Campus</text>
+<text x="923" y="40" fill="#192D43" font-size="15" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">DISEÑO DE INTERFAZ</text>
+<text x="36" y="102" fill="#192D43" font-size="24" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">A   Control del lote</text>
+<text x="632" y="102" fill="#192D43" font-size="24" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">B   Mesa de revisión</text>
+<rect x="36" y="122" width="552" height="412" rx="12" fill="#FFFFFF"/>
+<rect x="632" y="122" width="512" height="412" rx="12" fill="#FFFCF7"/>
+<rect x="36" y="122" width="552" height="54" rx="10" fill="#192D43"/>
+<rect x="36" y="157" width="552" height="19" rx="0" fill="#192D43"/>
+<g transform="translate(51 130) scale(0.54)" color="#FBFAF3"><path fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M8 12h23l12 12h13M8 32h23l8-8M8 52h23l12-12h13"/></g>
+<text x="96" y="156" fill="#FFFFFF" font-size="20" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Traza Campus</text>
+<text x="518" y="155" fill="#FFFFFF" font-size="14" font-weight="500" font-family="Inter, Segoe UI, Arial, sans-serif">ES / EN</text>
+<rect x="632" y="122" width="512" height="54" rx="10" fill="#362941"/>
+<rect x="632" y="157" width="512" height="19" rx="0" fill="#362941"/>
+<g transform="translate(647 130) scale(0.54)" color="#FBFAF3"><path fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M8 12h23l12 12h13M8 32h23l8-8M8 52h23l12-12h13"/></g>
+<text x="692" y="156" fill="#FFFFFF" font-size="20" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Traza Campus</text>
+<text x="1074" y="155" fill="#FFFFFF" font-size="14" font-weight="500" font-family="Inter, Segoe UI, Arial, sans-serif">ES / EN</text>
+<text x="56" y="210" fill="#192D43" font-size="25" font-weight="650" font-family="Inter, Segoe UI, Arial, sans-serif">Lote de prácticas</text>
+<text x="56" y="235" fill="#536374" font-size="15" font-weight="400" font-family="Inter, Segoe UI, Arial, sans-serif">Desarrollo de software</text>
+<rect x="57" y="252" width="510" height="81" rx="8" fill="#E4F3EC"/>
+<text x="74" y="284" fill="#006D65" font-size="26" font-weight="700" font-family="Inter, Segoe UI, Arial, sans-serif">10 de 10</text>
+<text x="74" y="312" fill="#006D65" font-size="15" font-weight="500" font-family="Inter, Segoe UI, Arial, sans-serif">Expedientes verificados</text>
+<rect x="332" y="279" width="15" height="24" rx="3" fill="#006D65"/>
+<rect x="353" y="279" width="15" height="24" rx="3" fill="#006D65"/>
+<rect x="374" y="279" width="15" height="24" rx="3" fill="#006D65"/>
+<rect x="395" y="279" width="15" height="24" rx="3" fill="#006D65"/>
+<rect x="416" y="279" width="15" height="24" rx="3" fill="#006D65"/>
+<rect x="437" y="279" width="15" height="24" rx="3" fill="#006D65"/>
+<rect x="458" y="279" width="15" height="24" rx="3" fill="#006D65"/>
+<rect x="479" y="279" width="15" height="24" rx="3" fill="#006D65"/>
+<rect x="500" y="279" width="15" height="24" rx="3" fill="#006D65"/>
+<rect x="521" y="279" width="15" height="24" rx="3" fill="#006D65"/>
+<text x="57" y="367" fill="#192D43" font-size="15" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Expediente</text>
+<text x="229" y="367" fill="#192D43" font-size="15" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Resultado</text>
+<text x="426" y="367" fill="#192D43" font-size="15" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Evidencia</text>
+<rect x="57" y="380" width="509" height="1" rx="0" fill="#DADFE2"/>
+<text x="57" y="407" fill="#192D43" font-size="15" font-weight="400" font-family="Inter, Segoe UI, Arial, sans-serif">TC-001</text>
+<text x="229" y="407" fill="#006D65" font-size="15" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Preselección</text>
+<text x="426" y="407" fill="#192D43" font-size="15" font-weight="400" font-family="Inter, Segoe UI, Arial, sans-serif">SQL · Python</text>
+<rect x="57" y="423" width="509" height="1" rx="0" fill="#DADFE2"/>
+<text x="57" y="450" fill="#192D43" font-size="15" font-weight="400" font-family="Inter, Segoe UI, Arial, sans-serif">TC-002</text>
+<text x="229" y="450" fill="#855100" font-size="15" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Por revisar</text>
+<text x="426" y="450" fill="#192D43" font-size="15" font-weight="400" font-family="Inter, Segoe UI, Arial, sans-serif">SQL ambiguo</text>
+<rect x="57" y="466" width="509" height="1" rx="0" fill="#DADFE2"/>
+<text x="57" y="493" fill="#192D43" font-size="15" font-weight="400" font-family="Inter, Segoe UI, Arial, sans-serif">TC-003</text>
+<text x="229" y="493" fill="#192D43" font-size="15" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Fuera de criterio</text>
+<text x="426" y="493" fill="#192D43" font-size="15" font-weight="400" font-family="Inter, Segoe UI, Arial, sans-serif">Año de egreso</text>
+<text x="654" y="212" fill="#362941" font-size="26" font-weight="600" font-family="Georgia, serif">Revisar expediente</text>
+<text x="654" y="239" fill="#625867" font-size="15" font-weight="400" font-family="Inter, Segoe UI, Arial, sans-serif">TC-002   /   Desarrollo de software</text>
+<rect x="654" y="261" width="469" height="97" rx="8" fill="#F0E7F4"/>
+<text x="672" y="289" fill="#633F80" font-size="16" font-weight="650" font-family="Inter, Segoe UI, Arial, sans-serif">Evidencia del currículo</text>
+<text x="672" y="320" fill="#362941" font-size="20" font-weight="400" font-family="Georgia, serif">“Apoyé al equipo de bases de datos”</text>
+<text x="654" y="394" fill="#362941" font-size="17" font-weight="650" font-family="Inter, Segoe UI, Arial, sans-serif">Criterio pendiente</text>
+<text x="654" y="420" fill="#192D43" font-size="16" font-weight="400" font-family="Inter, Segoe UI, Arial, sans-serif">Acreditar uso de SQL en un proyecto.</text>
+<rect x="654" y="458" width="207" height="44" rx="8" fill="#633F80"/>
+<text x="670" y="486" fill="#FFFFFF" font-size="16" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Registrar revisión</text>
+<text x="894" y="485" fill="#633F80" font-size="16" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Volver al lote</text>
+<text x="36" y="593" fill="#192D43" font-size="23" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">En móvil</text>
+<text x="36" y="623" fill="#192D43" font-size="16" font-weight="400" font-family="Inter, Segoe UI, Arial, sans-serif">El lote conserva el conteo visible.</text>
+<text x="36" y="650" fill="#192D43" font-size="16" font-weight="400" font-family="Inter, Segoe UI, Arial, sans-serif">Cada fila pasa a una ficha táctil.</text>
+<text x="36" y="677" fill="#192D43" font-size="16" font-weight="400" font-family="Inter, Segoe UI, Arial, sans-serif">La evidencia se abre a pantalla completa.</text>
+<rect x="431" y="563" width="312" height="150" rx="14" fill="#FFFFFF"/>
+<text x="447" y="594" fill="#192D43" font-size="19" font-weight="650" font-family="Inter, Segoe UI, Arial, sans-serif">Lote de prácticas</text>
+<text x="447" y="622" fill="#006D65" font-size="16" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">10 / 10 verificados</text>
+<rect x="447" y="637" width="280" height="1" rx="0" fill="#DADFE2"/>
+<text x="447" y="670" fill="#192D43" font-size="16" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">TC-002</text>
+<text x="573" y="670" fill="#855100" font-size="16" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Por revisar  ›</text>
+<text x="447" y="695" fill="#536374" font-size="14" font-weight="400" font-family="Inter, Segoe UI, Arial, sans-serif">SQL ambiguo</text>
+<rect x="768" y="563" width="376" height="150" rx="14" fill="#FFFCF7"/>
+<text x="784" y="592" fill="#633F80" font-size="15" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">‹  Lote</text>
+<text x="784" y="621" fill="#362941" font-size="19" font-weight="650" font-family="Inter, Segoe UI, Arial, sans-serif">TC-002 · Evidencia</text>
+<text x="784" y="650" fill="#362941" font-size="16" font-weight="400" font-family="Georgia, serif">“Apoyé al equipo de bases de datos”</text>
+<rect x="784" y="665" width="196" height="35" rx="6" fill="#633F80"/>
+<text x="796" y="688" fill="#FFFFFF" font-size="15" font-weight="600" font-family="Inter, Segoe UI, Arial, sans-serif">Registrar revisión</text>
+</svg>
