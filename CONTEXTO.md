@@ -1,5 +1,11 @@
 # Traza Campus / Campus Trace
 
+## Estado vigente tras confirmar Git
+
+Dirk proporcionó su correo noreply de GitHub y se configuró localmente con el nombre Dirk Martinez. Se crearon cuatro commits iniciales del producto y tres de QA por bloques, más el cierre documental. Ambos repositorios siguen sin remoto ni publicación. Las menciones anteriores a identidad o commits pendientes son antecedentes superados.
+
+La carga se denomina ahora prueba de extracción de CV ficticio: admite PDF con texto sin certificar que sea un currículo, no decide elegibilidad ni incorpora al lote. Dirk solicita explicar y delimitar su uso. Propuesta pendiente de implementación: identificar documento, extraer campos con fuente, revisar y confirmar, generar ficha normalizada conservando original, y procesar en Maestro. Un CV que incumple promedio debe conservar expediente y motivo; un documento ajeno no se incorpora como candidato. El asistente conversacional contextual sigue pendiente; Dirk espera campo de consulta, historial y evidencias accesibles.
+
 Actualizado el 10 de diciembre de 2026. Punto de entrada para Codex de escritorio, VS Code y Dirk.
 
 ## Decisiones vigentes
