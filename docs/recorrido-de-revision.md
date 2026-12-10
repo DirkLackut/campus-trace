@@ -30,7 +30,7 @@ En VS Code, usa Abrir solución y selecciona PreseleccionSolution/PreseleccionSo
 
 ## Historia de Git
 
-Actualizado el 10 de diciembre de 2026. Producto y QA tienen repositorios locales independientes, todavía sin commits ni remotos. El producto está en campus-trace; QA permanece dentro, excluido por .gitignore. El repositorio superior en New project no se modificó. Dirk autorizó commits locales desde este chat. Falta únicamente confirmar su correo de autor.
+Actualizado el 10 de diciembre de 2026. El [producto](https://github.com/DirkLackut/campus-trace) y [QA](https://github.com/DirkLackut/campus-trace-qa) son repositorios públicos independientes. Los primeros cinco commits del producto y tres de QA están publicados en `main`. QA permanece dentro de la carpeta local del producto, excluido por `.gitignore`; una clonación del producto no trae QA. El repositorio superior en New project no se modificó. El autor configurado localmente es Dirk Martinez con su correo noreply de GitHub.
 
 Los grupos de commits propuestos son los siguientes. Cada grupo se revisa y prueba antes de guardarlo, y tiene una descripción concreta.
 
@@ -43,11 +43,21 @@ Los grupos de commits propuestos son los siguientes. Cada grupo se revisa y prue
 
 QA tiene su propia secuencia de commits para el contrato, regresiones y validación del Flow. Un commit guarda un punto de revisión local. Un push publica los commits en el remoto configurado. La preferencia de Dirk es revisar grupos pequeños y mantener la historia por cambios.
 
+## Flujo de ramas y revisión
+
+La publicación inicial dejó una línea base en `main`. Desde ahora, cada cambio coherente comienza en una rama corta `codex/<tema>` creada desde `main`; esta corrección documental usa `codex/flujo-github`. La spec se modifica primero si cambia una regla. Después se implementa, se ejecuta la prueba relevante y se guarda un commit con un mensaje que describa el cambio. Se publica la rama para abrir un pull request de revisión; `main` recibe el cambio únicamente tras revisar el diff, comprobar los controles y aprobar la integración. No se usa `git push --force` en `main`.
+
+Producto y QA conservan historias independientes. Si una regla exige cambios en ambos, se preparan dos ramas y dos PR enlazados, con el mismo ID de requisito. El contrato de QA se verifica primero; la prueba integrada se ejecuta con ambas carpetas presentes y revisiones identificadas. La CI autónoma de QA no demuestra por sí sola el funcionamiento de Maestro ni de la interfaz real. La ejecución de Maestro en Community se comprueba aparte y se registra con evidencia sintética.
+
+GitHub Issues puede registrar cada requisito o defecto, y un Project puede ordenar pendientes, en curso, en revisión y completados. No hay que confundir estas tareas con el historial de commits: una tarea explica el objetivo, el PR muestra el cambio revisable y el commit guarda la versión. La protección de `main` y los controles obligatorios se configurarán cuando la CI integrada esté lista y revisada; actualmente no están confirmados como activados.
+
+Verificación de esta actualización documental, 10 de diciembre de 2026: `git diff --check` sin errores y `npm test` en `campus-trace-qa` con 17 pruebas aprobadas, ninguna fallida u omitida. Esta comprobación no ejecuta Maestro en Cloud.
+
 ## Recorrido añadido el 10 de diciembre
 
 En la portada, pulsa Explorar los diez currículos. Selecciona un expediente y consulta su documento. Los archivos PDF de muestra están en diseno/cv. En Cargar un currículo, selecciona TC-010.pdf y comprueba que el texto incluya el nombre Elena Vargas y que los campos sugeridos sean promedio 78 y egreso 2026. El estado debe permanecer pendiente de revisión y análisis. El botón Descargar Excel de muestra genera un libro con los diez resultados y seis preselecciones. La ayuda local permite explicar el expediente seleccionado o consultar cómo revisar el PDF.
 ## Actualización de Git del 10 de diciembre
 
-La raíz local del producto ya es campus-trace, en codex/inicio. QA conserva su propio repositorio y se excluye del principal. Dirk autorizó a Codex de escritorio crear los commits por bloques. La identidad de autor se está completando con sus datos. La publicación en GitHub requiere definir nombre, propietario y visibilidad.
+La raíz local del producto es campus-trace y QA conserva su propio repositorio dentro de esa carpeta, excluido del principal. Esta sección registraba la preparación anterior a la publicación; el estado vigente de remotos, autor y ramas se describe en Historia de Git y Flujo de ramas y revisión.
 
 En Documentos, cambia a EN: perfil, formación, experiencia y proyectos deben aparecer en inglés. Imprimir / Guardar PDF conserva ese idioma. Descarga Excel y revisa Criteria, Records y Shortlist. La cita original permanece en español, acompañada de una columna de traducción. En ES aparecen Criterios, Registro y Preseleccion. Los diez PDF ingleses ya están en diseno/cv/en.

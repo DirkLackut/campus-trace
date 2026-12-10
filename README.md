@@ -118,6 +118,6 @@ The ten fictional résumés are available in Spanish in `diseno/cv` and in Engli
 
 Work follows the owner's adaptation of specification-driven development. Requirements precede implementation, and each functional change is checked against an observable outcome.
 
-Commits are planned in reviewable groups covering the specification, visual assets, interface, Maestro Flow, and verification evidence. QA currently has its own local Git repository. The product repository now has its own root at campus-trace. QA remains an independent local repository excluded by the product .gitignore.
+The [product repository](https://github.com/DirkLackut/campus-trace) and [QA repository](https://github.com/DirkLackut/campus-trace-qa) are public and have separate commit histories. QA is an independent Git repository located inside the local product folder and excluded from the product's `.gitignore`; cloning the product does not clone QA.
 
-Dirk authorized local commits in reviewed groups on December 10, 2026. Remote repositories are pending creation. The [review guide](docs/recorrido-de-revision.md) records the intended commit sequence and the current Git state.
+The initial reviewed blocks are on `main`. New work uses a short-lived `codex/` branch per coherent change, with a focused commit, relevant tests, and a pull request before merging into `main`. The [review guide](docs/recorrido-de-revision.md#flujo-de-ramas-y-revisión) explains the workflow and current limits of QA automation.

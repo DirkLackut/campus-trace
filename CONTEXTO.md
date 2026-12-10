@@ -2,7 +2,7 @@
 
 ## Estado vigente tras confirmar Git
 
-Dirk proporcionó su correo noreply de GitHub y se configuró localmente con el nombre Dirk Martinez. Se crearon cuatro commits iniciales del producto y tres de QA por bloques, más el cierre documental. Ambos repositorios siguen sin remoto ni publicación. Las menciones anteriores a identidad o commits pendientes son antecedentes superados.
+Dirk proporcionó su correo noreply de GitHub y se configuró localmente con el nombre Dirk Martinez. El 10 de diciembre se publicaron cinco commits iniciales del producto en [DirkLackut/campus-trace](https://github.com/DirkLackut/campus-trace) y tres de QA en [DirkLackut/campus-trace-qa](https://github.com/DirkLackut/campus-trace-qa). Ambos repositorios son públicos y sus ramas `main` quedaron sincronizadas. Dirk pidió trabajar los cambios siguientes en ramas para revisar antes de integrar. La rama documental actual es `codex/flujo-github`; consultar el estado local y remoto antes de continuar.
 
 La carga se denomina ahora prueba de extracción de CV ficticio: admite PDF con texto sin certificar que sea un currículo, no decide elegibilidad ni incorpora al lote. Dirk solicita explicar y delimitar su uso. Propuesta pendiente de implementación: identificar documento, extraer campos con fuente, revisar y confirmar, generar ficha normalizada conservando original, y procesar en Maestro. Un CV que incumple promedio debe conservar expediente y motivo; un documento ajeno no se incorpora como candidato. El asistente conversacional contextual sigue pendiente; Dirk espera campo de consulta, historial y evidencias accesibles.
 
@@ -18,7 +18,7 @@ Actualizado el 10 de diciembre de 2026. Punto de entrada para Codex de escritori
 - Si cumple promedio y egreso, SQL ausente o ambiguo pasa a revisión humana. Ante incumplimiento académico queda fuera y conserva cada motivo de evidencia. El agente extrae habilidades con evidencia. Las reglas explícitas evalúan los criterios. Trabajamos exclusivamente con datos sintéticos.
 - Español e inglés con cambio en la misma vista. La cita original conserva su idioma. La identidad de diseño está en los SVG de la galería.
 - La combinación de registro, mapa y folio es una propuesta para evaluar. El umbral 80/100, SQL y el egreso en 2026 son reglas **de la muestra**. Dirk confirmó que TC-010 con 78/100 y sin SQL queda fuera por promedio y conserva el motivo de evidencia ausente.
-- Escritorio prepara documentación, código y pruebas. Dirk autorizó crear aquí commits locales por bloques el 10 de diciembre. Falta su nombre y correo de autor. Los servicios, datos y despliegue de ADEI quedan fuera del alcance. Los proyectos de GitHub, despliegues y envío de la participación requieren autorización específica.
+- Escritorio prepara documentación, código y pruebas. Dirk autorizó commits por bloques y la publicación inicial de los dos repositorios públicos en su cuenta. Los servicios, datos y despliegue de ADEI quedan fuera del alcance. La entrega de la participación requiere autorización específica.
 
 ## Dónde continuar
 
@@ -37,7 +37,7 @@ Actualizado el 10 de diciembre de 2026. Punto de entrada para Codex de escritori
 
 ## Estado comprobado
 
-Mockup local interactivo con diez candidatos y tres salidas. El producto tiene su repositorio en `campus-trace/.git`, rama `codex/inicio`. QA tiene su repositorio en `campus-trace-qa/.git`, excluido del producto por `.gitignore`; no es un submódulo. Ambos carecen de remoto y commits mientras se espera la identidad de autor.
+Mockup local interactivo con diez candidatos y tres salidas. El producto tiene su repositorio en `campus-trace/.git` y QA en `campus-trace-qa/.git`, excluido del producto por `.gitignore`; no es un submódulo. Los dos remotos son públicos y la línea base está en `main`. El trabajo nuevo se prepara en ramas `codex/` y pasa por revisión antes de integrarse.
 
 Pruebas de contrato y transiciones del mockup disponibles mediante `npm test` desde la carpeta de QA. El lote nominal de referencia da 6 preseleccionados, 2 por revisar y 2 fuera de criterio. Las pruebas también incluyen pérdidas, duplicados, citas ajenas y fallos técnicos. El prototipo simula al agente; la evidencia real de Loop y Agent se recogerá al ejecutar Maestro con una cuenta Community Edition.
 
@@ -81,10 +81,10 @@ La sesión se interrumpió antes de terminar la comprobación y documentar estos
 
 El servidor se reinició como proceso independiente oculto. Atiende en http://127.0.0.1:8122. Sus registros están en tmp/servidor.log y tmp/servidor-error.log, excluidos de Git. Un reinicio del equipo requiere volver a iniciarlo con npm start.
 
-Se creó el repositorio local del producto en campus-trace, rama codex/inicio. campus-trace-qa conserva su repo independiente y está excluido del repositorio principal. Dirk autorizó crear commits locales por bloques desde este chat. Se configuró localmente el nombre Dirk Martinez; falta el correo exacto que confirme. Ambos repositorios carecen de remoto GitHub. La publicación necesita nombre y visibilidad acordados.
+En esa comprobación se creó el repositorio local del producto en campus-trace, rama codex/inicio. campus-trace-qa conservó su repo independiente, excluido del principal. Entonces todavía faltaban el correo de autor, los remotos y la publicación. Ese estado histórico quedó superado por la publicación descrita al principio de este documento.
 
 ## PDF y Excel bilingües · 10 de diciembre
 
 Diez CV españoles en diseno/cv y diez traducciones inglesas en diseno/cv/en. El selector ES/EN traduce el documento completo y la impresión. Excel adapta hojas, estados y motivos al idioma; la versión inglesa conserva la cita española y añade una columna de traducción. La extracción reconoce etiquetas explícitas en ambos idiomas. Los 20 PDF tienen una página, y ambos Excel conservan 10 registros y 6 preselecciones, filtros y datos numéricos.
 
-Verificación: 17 pruebas locales aprobadas, ninguna omitida; navegador en 390 y 1280 px; revisión visual de PDF y Excel. Maestro real, créditos y persistencia siguen pendientes. Se reinició el servidor local para cargar la exportación bilingüe. Los primeros bloques documentales y de contrato están preparados en el índice de Git, todavía sin commit por faltar el correo del autor.
+Verificación en esa etapa: 17 pruebas locales aprobadas, ninguna omitida; navegador en 390 y 1280 px; revisión visual de PDF y Excel. Maestro real, créditos y persistencia siguen pendientes. Se reinició el servidor local para cargar la exportación bilingüe. Los bloques documentales y de contrato que entonces esperaban el correo del autor ya forman parte de los commits publicados.
