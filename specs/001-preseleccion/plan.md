@@ -1,0 +1,21 @@
+# Plan y tareas por bloque
+
+| Bloque | Tarea y criterio para cerrar | Estado |
+|---|---|---|
+| A · Descubrimiento y diseño | A1 registrar alcance y decisiones. A2 construir un recorrido operable ES/EN que conecte las vistas con el mismo lote. A3 contrastar las pantallas con RF-01 a RF-09 y documentar pendientes. | Mockup y primera batería local listos. Falta elección final de Dirk y revisión de accesibilidad en dispositivos objetivo. |
+| B · Contrato y QA | B1 fijar diez expectativas independientes del generador. B2 ejecutar pruebas normales, revisión por ausencia, duplicado con pérdida, cita sin respaldo y fallo técnico. B3 mantener suite de regresión del mockup. | Repositorio local y suite operativos. CI preparada para cuando se publique. |
+| C · Flujo real | C1 confirmar cuenta, tenant, Flow y créditos de Community Edition. C2 probar Agent con un caso. C3 agregar Loop, validación, evidencia y rutas de error. C4 conciliar el lote y comparar salida exportada con el contrato. | Flow compilado y válido localmente. Quedan la prueba en Community, recuperación de fallos por ID y contraste de la salida real. |
+| D · Entrega | D1 revisar el resultado de cada ID. D2 grabar una ejecución real con cuenta visible. D3 comprobar duración, permisos del enlace y entrega individual. | Pendiente. |
+| E · Portafolio | Evaluar panel Next.js, persistencia con unicidad lote/ID, Vercel, instalación PWA y proveedor Gemma según valor y cuotas. | Propuesto, posterior al recorrido real. |
+
+## Evidencia del 9 de diciembre
+
+Suite local desde campus-trace-qa: `npm test`. Once pruebas, once aprobadas, cero omitidas en la distribución completa. Son seis pruebas de contrato y cinco de la muestra o del recorrido. Cubren transiciones locales y verificaciones de IDs; la ejecución en Automation Cloud está pendiente. Registrar cualquier nueva corrida que cambie el alcance o el resultado.
+
+En navegador se recorrió la entrada, la ejecución en tramos y el cierre con 6 preseleccionados, 2 en revisión y 2 fuera de criterio. El balance a 375 px de ancho de ventana se mantuvo dentro del área de contenido, sin desbordamiento horizontal.
+
+
+Segunda verificación del 9 de diciembre. Se fijó la precedencia académica en RF-04/05 y se comprobó la regresión antes de implementarla. La suite actual tiene 13 pruebas aprobadas. Incluye los scripts extraídos del Flow compilado con respuestas del agente controladas. La CLI generó ocho nodos y ocho conexiones. El validador dio estado Valid. En Chrome, a 390 y 1280 px, se comprobaron saludo, expediente TC-010 con los dos motivos, idioma, diálogo de acceso, Escape y entrada con Enter. A 390 px se activó movimiento reducido. Quedan por comprobar lectores de pantalla y el recorrido con un dispositivo físico.
+## Evidencia del 10 de diciembre
+
+Se completó la revisión de la sesión interrumpida. npm test terminó con 16 pruebas aprobadas y cero omitidas. El recorrido Chrome terminó correctamente a 390 y 1280 px, incluyendo carga de TC-010.pdf, recuperación de promedio 78, idioma y ayuda local. Se corrigió el cierre del navegador de prueba para evitar el bloqueo de archivos temporales. La exportación final se reabrió con un lector XLSX y se comprobaron datos numéricos, encabezados blancos, filtros, filas inmovilizadas y seis preselecciones. Los diez PDF tienen una página. Se inspeccionó el render de TC-004. write-excel-file quedó fijado en 4.1.1 y npm informó cero vulnerabilidades tras instalar esa versión.
