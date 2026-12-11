@@ -34,3 +34,9 @@ PR documental #1 en borrador. Dirk autorizó subir las ramas de ejecución y QA:
 5. Medir créditos antes/después de otra prueba. Las capturas del plan no acreditan consumo por ejecución ni acceso ilimitado.
 
 Estimación orientativa del alcance ampliado: 85%. La ejecución nominal está validada; el porcentaje no representa aprobación del reto ni precisión sobre CV arbitrarios. El recorrido integrado de PDF y asistente ya está listo para la revisión de Dirk en http://127.0.0.1:8122/documentos.html. Los cambios nuevos tienen commits locales; requieren autorización antes de otro push.
+
+## Cierre solicitado antes de la prueba de Dirk
+
+Dirk pide cerrar el alcance sin módulos nuevos y confirma que no se añada una BD si no hace falta. La demo no la necesita: SQL continúa como habilidad del CV, sin introducir una BD SQL. Vercel y controles de producción se plantean solo si después se acuerda una versión pública; no bloquean el video. Acceso actual: demostración sin credenciales. Movimiento actual: saludo escrito y apariciones breves con reducir movimiento. No hay sonidos activos; la recomendación es no añadirlos para este cierre.
+
+README y docs/recorrido-de-revision.md se revisaron para quitar referencias antiguas a 16 pruebas, repos pendientes y ejecución real pendiente. docs/cierre-demo.md concreta el cierre y distingue estado actual de propuestas. Un formulario generador de CV es una posibilidad futura; no se implementa en este bloque. La prueba puede empezar con cualquiera de los diez CV completos y el asistente, o cargar un PDF ficticio propio. El siguiente paso es recoger los comentarios de Dirk y corregir el recorrido antes de grabar.

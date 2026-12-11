@@ -8,13 +8,16 @@ Al revisar las integraciones del chat, Runway quedó habilitado y expone operaci
 
 | Tiempo propuesto | Qué debe verse | Qué explicar |
 |---|---|---|
-| 00:00–00:15 | Nombre de cuenta Community Edition, lienzo Maestro Automate y título | Problema universitario y principio de integridad. |
-| 00:15–00:35 | Entrada de diez candidatos sintéticos y criterios de la vacante | Qué campos son simulados y por qué existe un ID estable. |
-| 00:35–01:30 | Iniciar y seguir la ejecución real. Mostrar Loop y Agent | El agente extrae evidencia del resumen. La regla decide con criterios explícitos. |
-| 01:30–02:05 | Caso con SQL acreditado y caso que solo menciona Excel | Una habilidad ausente conserva su lugar con estado de revisión. |
-| 02:05–02:35 | Lista y comparación de IDs, con resultado de la ejecución visible | Contabilizar diez no implica preseleccionar diez. Si se omite uno o se duplica, se bloquea el cierre. |
-| 02:35–02:50 | Resumen de salidas y fin de la ejecución | Identificar la lista y los casos pendientes. |
+| 00:00–00:15 | Cuenta, lienzo Maestro Automate y título | Problema universitario y datos ficticios. |
+| 00:15–00:30 | Entrada de diez candidatos y criterios | Identificador, promedio, egreso y evidencia SQL. |
+| 00:30–02:10 | Ejecución real de principio a fin, con Loop y Agent | El agente extrae evidencia; las reglas calculan el resultado. Reservar hasta 100 segundos y ajustar al ensayo. |
+| 02:10–02:35 | Diez resultados y casos TC-004/TC-010 | Balance 6/2/2, motivos e integridad por ID. |
+| 02:35–02:50 | Breve vista del PDF revisado, fuentes o asistente | Ampliación local conectada a UiPath; no confundirla con la simulación visual. |
+| 02:50–02:58 | Cierre con lista y alcance | Resultado demostrado y fin de ejecución. |
 
 Ensayar con diez registros para medir la duración real y ajustar el encuadre. Reservar margen bajo los 3:00. Revisar legibilidad de los nodos, duración, volumen, principio y fin del flujo y visibilidad del nombre de cuenta. Evitar mostrar correo, contraseñas, claves o notificaciones. Al compartir, verificar reproducción por enlace sin permisos previos. El mockup sirve para explicar el diseño; la evidencia del certamen debe mostrar Maestro en ejecución.
 
 [Guía de OBS](https://obsproject.com/kb/quick-start-guide) · [Formulario del certamen](https://automatecampusquest.com/submit)
+
+
+El cierre local y la revisión de Dirk preceden a la grabación. BD, Vercel, login de producción, OCR, generador de CV y sonidos nuevos no son dependencias del video. El Flow normal comprobado terminó en 71 segundos; el ensayo decide el encuadre y el margen real. El audio narrado del video es independiente de los sonidos de la interfaz, que actualmente no están activos.

@@ -3,10 +3,10 @@
 | Bloque | Tarea y criterio para cerrar | Estado |
 |---|---|---|
 | A · Descubrimiento y diseño | A1 registrar alcance y decisiones. A2 construir un recorrido operable ES/EN que conecte las vistas con el mismo lote. A3 contrastar las pantallas con RF-01 a RF-09 y documentar pendientes. | Mockup y primera batería local listos. Falta elección final de Dirk y revisión de accesibilidad en dispositivos objetivo. |
-| B · Contrato y QA | B1 fijar diez expectativas independientes del generador. B2 ejecutar pruebas normales, revisión por ausencia, duplicado con pérdida, cita sin respaldo y fallo técnico. B3 mantener suite de regresión del mockup. | Repositorio público y suite operativos; 17 pruebas aprobadas con el producto presente. |
-| C · Flujo real | C1 confirmar cuenta, tenant, Flow y créditos de Community Edition. C2 probar Agent con un caso. C3 agregar Loop, validación, evidencia y rutas de error. C4 conciliar el lote y comparar salida exportada con el contrato. | Ejecución nominal real en Automate y contraste adaptado comprobados. Recuperación de fallos por ID pendiente. |
+| B · Contrato y QA | B1 fijar diez expectativas independientes del generador. B2 ejecutar pruebas normales, revisión por ausencia, duplicado con pérdida, cita sin respaldo y fallo técnico. B3 mantener suite de regresión del mockup. | Repositorio público y suite operativos; 22 pruebas aprobadas con el producto presente. |
+| C · Flujo real | C1 confirmar cuenta, tenant, Flow y créditos de Community Edition. C2 probar Agent con un caso. C3 agregar Loop, validación, evidencia y rutas de error. C4 conciliar el lote y comparar salida exportada con el contrato. | Ejecución nominal y recuperación sintética por ID comprobadas en Cloud. Revisión final de Dirk pendiente. |
 | D · Entrega | D1 revisar el resultado de cada ID. D2 grabar una ejecución real con cuenta visible. D3 comprobar duración, permisos del enlace y entrega individual. | Pendiente. |
-| E · Portafolio | Evaluar panel Next.js, persistencia con unicidad lote/ID, Vercel, instalación PWA y proveedor Gemma según valor y cuotas. | Propuesto, posterior al recorrido real. |
+| E · Portafolio | Evaluar persistencia, hosting y autenticación si se solicita una versión pública. Gemma queda apartado. | Fuera del cierre local y del video. Solo con un alcance posterior acordado. |
 
 ## Evidencia del 9 de diciembre
 
