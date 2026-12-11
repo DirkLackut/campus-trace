@@ -1,0 +1,34 @@
+{
+  "alcance": "Respuesta real del prompt final, revalidada con equivalencias cerradas de nivel ES/EN; citas del PDF inglés.",
+  "campos": {
+    "nombre": "Sofía Castillo",
+    "promedio": 87,
+    "egreso": 2026
+  },
+  "sql": {
+    "nivel": "ambiguo",
+    "evidencia": {
+      "pagina": 1,
+      "texto": "I accompanied the team during an SQL migration."
+    }
+  },
+  "respuesta": "The résumé presents a candidate profile with education and experience. The name is Sofía Castillo. The average grade is 87/100, and the graduation year is 2026. There is evidence of SQL use, but it is ambiguous because the candidate only accompanied the team during an SQL migration without explicit personal SQL task execution. The profile meets the criteria for education and graduation year but does not clearly demonstrate personal SQL use. The fields are supported by the quoted excerpts from the résumé.",
+  "fuentes": [
+    {
+      "pagina": 1,
+      "texto": "Sofía Castillo"
+    },
+    {
+      "pagina": 1,
+      "texto": "Average: 87/100 · Graduation: 2026"
+    },
+    {
+      "pagina": 1,
+      "texto": "Average: 87/100 · Graduation: 2026"
+    },
+    {
+      "pagina": 1,
+      "texto": "I accompanied the team during an SQL migration."
+    }
+  ]
+}

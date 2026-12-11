@@ -44,7 +44,7 @@ For feedback, identify the screen, the action you tried, the result you expected
 
 ## Documents and exports
 
-The landing page links to ten fictional résumés. Each has a one-page PDF in diseno/cv. The upload accepts text PDFs up to 10 MB and 20 pages. It preserves page text and suggests explicitly labelled averages and graduation years. Scanned PDFs are marked for OCR. Semantic AI extraction and adding reviewed uploads to the batch are pending. The assistant currently offers local explanations and usage guidance. UiPath conversation integration is pending.
+The landing page links to ten fictional résumés. Each has a one-page PDF in diseno/cv. The upload accepts text PDFs up to 10 MB and 20 pages. It preserves page text and suggests explicitly labelled averages and graduation years. Scanned PDFs are marked for OCR. UiPath now analyzes the full extracted document and proposes fields with source quotations. Human review creates a separate normalized record and enables its Excel export. The contextual assistant calls UiPath using the selected document and a bounded conversation history. It requires a valid local CLI session. [PDF and assistant guide](docs/pdf-asistente.md).
 
 The sample XLSX contains Criteria, Register and Shortlist sheets, with formatted headings, filters and frozen rows. Results are clearly marked as simulated. [Challenge and account verification](docs/verificacion-reto.md) records the remaining requirements.
 

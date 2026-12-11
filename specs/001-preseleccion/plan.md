@@ -27,3 +27,9 @@ C1, C2 y C4 comprobados con la ejecución #4 en Automate: Loop y Agent reales, d
 La entrega D continúa pendiente de grabación. El alcance aprobado incluye RF-11 a RF-16: documentos bilingües y Excel están comprobados localmente; extracción semántica, incorporación de PDF y conversación IA siguen pendientes. Gemma queda apartado por decisión de Dirk. Estimación orientativa del alcance completo: 70%, basada en recorrido nominal validado y estas integraciones pendientes.
 
 RF-07 · implementación acotada: rutas de error dentro de ambos Loops, incidencias por ID, nueve resultados preservados y reintento solo de faltantes. Cloud #5 completado en 78,562 segundos con fallo sintético previo a TC-007 y recuperación al final; balance adaptado 6/2/2. Suite 19/19. Persistencia externa y caída real del proveedor no comprobadas.
+
+Bloque PDF/asistente: 1) fijar contrato y pruebas de citas, campos ausentes, documento ajeno y límites; 2) Flow manual con entrada de texto y agente contextual; 3) puente local CLI sin credenciales en navegador; 4) revisión humana y ficha normalizada; 5) chat con historial por expediente; 6) probar los diez PDF con IA, ambos idiomas y recorrido móvil/escritorio. Los datos continúan sintéticos. Errores de proveedor no generan respuestas de sustitución.
+
+## PDF y asistente · bloque integrado
+
+Flow AsistenteDocumental añadido a la solución existente, compilado y validado. Texto completo, extracción con fuentes, confirmación humana, ficha normalizada y Excel propio. Chat con historial por documento mediante CLI local. Diez PDF españoles reales contrastados; inglés, dos consultas HTTP y rechazo de documento ajeno probados. Suite 22/22; navegador ES/EN, 390/1280 px y teclado con proveedor controlado. Alcance y límites en docs/pdf-asistente.md. Pendientes: revisión de Dirk, OCR, persistencia externa, endpoint de producción y video.

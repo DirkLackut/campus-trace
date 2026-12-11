@@ -41,3 +41,7 @@ Hay fechas diferentes en los materiales. El PDF original dice 22 de noviembre de
 La prueba #4 terminó en Maestro Automate con diez lecturas y evaluaciones en 92,389 segundos. El contraste de respuestas reales adaptadas dio seis preselecciones, dos revisiones y dos fuera, sin discrepancias. Esto acredita el recorrido nominal y el límite temporal para esta muestra. [Método, archivos y límites](evidencia-maestro.md).
 
 La gestión de errores del Flow, la grabación y las integraciones ampliadas permanecen pendientes. El acceso y el saldo Community fueron mostrados por Dirk; no se midió el consumo de esta ejecución.
+
+## Actualización documental integrada
+
+La interpretación de los diez PDF completos y la ayuda contextual ya están conectadas a UiPath mediante el puente local de depuración. Campos, citas y reglas se validan antes de confirmar una ficha independiente. El asistente incluye consulta, historial y fuentes. Ver docs/pdf-asistente.md para la evidencia y sus límites. OCR, persistencia externa, endpoint de producción y video siguen pendientes; estas ampliaciones no reemplazan la grabación del Loop principal del reto.
