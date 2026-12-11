@@ -75,7 +75,7 @@ The main Flow reconciles IDs before closing. An uploaded PDF receives its own re
 
 ## Verification
 
-**22 local tests passed, zero failed and zero skipped.** The automated suite uses controlled provider responses and does not spend UiPath credits.
+**23 local tests passed, zero failed and zero skipped.** The automated suite uses controlled provider responses and does not spend UiPath credits.
 
 ```powershell
 npm test --prefix campus-trace-qa

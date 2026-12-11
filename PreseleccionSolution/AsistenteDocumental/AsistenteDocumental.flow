@@ -113,6 +113,9 @@
               },
               "fuentes": {
                 "type": "array"
+              },
+              "fueraDeAlcance": {
+                "type": "boolean"
               }
             }
           }
@@ -168,6 +171,10 @@
           }
         ],
         "agentOutputVariables": [
+          {
+            "id": "fueraDeAlcance",
+            "type": "boolean"
+          },
           {
             "id": "esCV",
             "type": "boolean"
@@ -803,6 +810,9 @@
         "schema": {
           "type": "object",
           "properties": {
+            "fueraDeAlcance": {
+              "type": "boolean"
+            },
             "esCV": {
               "type": "boolean"
             },

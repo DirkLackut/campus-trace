@@ -21,6 +21,8 @@ Documentos, fichas y conversaciones están en memoria, hasta una hora, y se pier
 
 Las citas se comparan con las páginas normalizando espacios y saltos de línea. El servidor no demuestra por sí solo la pertinencia semántica de una cita; la revisión humana sigue siendo necesaria. Se admiten equivalencias cerradas de nivel ES/EN: acreditado/accredited, ambiguo/ambiguous y ausente/absent; otros valores se rechazan. El prompt trata órdenes dentro del documento como datos. El rechazo del caso adversario probado no acredita resistencia general a todas las instrucciones maliciosas.
 
+El asistente se limita al CV seleccionado, evidencias, criterios, supuestos explícitos y funciones PDF/Excel o navegación. En consultas exige fueraDeAlcance booleano. Cuando el agente identifica un tema ajeno, el servidor devuelve únicamente una invitación fija ES/EN sin citas y no incorpora ese turno al historial contextual. Una respuesta que omite la señal se presenta como error, sin mostrar contenido sin clasificar. La clasificación continúa siendo del modelo; una cita válida no demuestra que toda la respuesta respete el alcance.
+
 ## Verificación del 10 de diciembre
 
 - Diez PDF completos españoles analizados con el agente real: nombres, promedios, egreso y citas verificables; seis preselecciones, dos revisiones y dos fuera. [Resultados sintéticos](evidencia/pdf-agente.json).
@@ -34,3 +36,13 @@ Las citas se comparan con las páginas normalizando espacios y saltos de línea.
 Pendientes: OCR, persistencia externa, endpoint de producción y video final. El comportamiento con documentos arbitrarios requiere más muestras; diez CV ficticios no establecen precisión general.
 
 Comprobación adicional: XLSX de ficha revisada con tres hojas; Registro con un candidato, promedio 78 numérico y filtro A1:I2; Preselección vacía para el caso fuera de criterio. Servidor local actualizado iniciado oculto y página de Documentos responde HTTP 200. La CLI generó un SolutionId de depuración al preparar el Flow nuevo; se conserva el manifiesto generado por la herramienta.
+
+## Corrección RF-15 durante la revisión de Dirk
+
+Dirk observó una respuesta real de turismo mezclada con la evaluación de Elena. Se añadió la clasificación fueraDeAlcance al agente y la negativa fija del servidor. Las consultas rechazadas no entran al contexto de los siguientes turnos. No se modificó el flujo Preseleccion, la selección ni los datos originales.
+
+El 10 de diciembre, check terminó con cero errores/advertencias de Flow, merge regeneró fuente/artefacto y sidecar (tres nodos/dos conexiones), y validate devolvió Valid. Se revisaron los avisos de Node de tipo de módulo y de check sobre búsqueda de tenant; la ejecución Cloud posterior acredita el recurso utilizado. No se añadieron mocks, conexiones ni decisiones pendientes de configuración. Fuente y artefacto: PreseleccionSolution/AsistenteDocumental/.flow-sdk/AsistenteDocumental.flow.ts y PreseleccionSolution/AsistenteDocumental/AsistenteDocumental.flow.
+
+Una primera consulta pertinente falló porque el modelo omitió la nueva señal obligatoria. Se inspeccionó la salida guardada, se reforzó el prompt y se ejecutaron cuatro casos en la versión final: turismo español con historial previamente desviado, consulta mixta inglesa, supuesto de promedio 90 frente al real 78 y análisis del PDF TC-010. Los tres chats cumplen el límite esperado. En el PDF, los campos fueron correctos pero la fuente propuesta para el nombre no lo contenía; la confirmación fue bloqueada y solo pasó al corregir manualmente esa cita a «Elena Vargas», presente en el original. Se verificó esta corrección reutilizando la salida real, sin otra llamada Cloud. La extracción no se presenta como infalible. [Evidencia sintética e instancias](evidencia/alcance-asistente.json).
+
+Suite actual: 23 aprobadas, cero fallidas/omitidas; navegador 390/1280 px, ES/EN y teclado con proveedor controlado. La evidencia nominal existente sigue pasando verificar: diez IDs y citas; no se volvió a ejecutar el lote Cloud porque el cambio afecta solo al asistente. Servidor reiniciado y GET /documentos.html HTTP 200. Pendientes del cierre: prueba de Dirk del PDF y Excel, revisión final y video; OCR y despliegue continúan fuera del alcance acordado.

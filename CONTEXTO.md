@@ -20,7 +20,7 @@ PR documental #1 en borrador. Dirk autorizó subir las ramas de ejecución y QA:
 
 - Servidor local: npm start desde campus-trace, puerto 8122. Tras reiniciar el equipo hay que iniciarlo de nuevo. La interfaz demuestra el recorrido con lecturas simuladas.
 - Diez CV españoles y diez traducciones inglesas de una página. Extracción PDF con texto y campos académicos explícitos. Excel bilingüe con tres hojas, filtros, números y filas inmovilizadas.
-- Suite: 22 aprobadas, cero fallidas y cero omitidas. Navegador verificado previamente a 390 y 1280 px en ambos idiomas.
+- Suite: 23 aprobadas, cero fallidas y cero omitidas. Navegador verificado previamente a 390 y 1280 px en ambos idiomas.
 - Ejecución real #4 en Maestro Automate completada el 10 de diciembre, 18:23:00–18:24:33 de Guatemala: diez lecturas, diez evaluaciones y conciliación completada. GPT-4.1 mini. Balance adaptado: 6 preselecciones, 2 revisiones, 2 fuera; cero diferencias con la referencia. Ver docs/evidencia-maestro.md.
 - Se aclaró la instrucción SQL: desarrollar un tablero con consultas SQL acredita uso personal; acompañar al equipo en una migración sigue ambiguo. Ejecutar solo lectura falló porque la entrada depende del Loop; el flujo completo sí funciona.
 - Se convirtió el diseñador de Orchestrate a Automate. Conservar .maestro_automate y perfil Lite al recompilar desde SDK.
@@ -48,3 +48,9 @@ Dirk aportó el texto completo visible del formulario y decidió mantener el pro
 El formulario aportado pide datos personales/académicos, correo de Community verificado por código, condición de estudiante, reto elegido y enlace al video de hasta tres minutos con cuenta visible y ejecución completa. Termina con tres preguntas cronometradas: tres minutos desde Iniciar, guardado automático y respuestas no modificables tras enviar. No se inició ese bloque ni se envió el formulario. No aparece un campo obligatorio de demo web, GitHub o descripción en el texto aportado.
 
 Avance orientativo del alcance local: 85%. El siguiente paso es la prueba de Dirk, corrección de problemas observados, revisión final y grabación/montaje del video. OCR, persistencia externa y despliegue quedan fuera del cierre acordado.
+
+## Revisión guiada de Dirk · asistente
+
+Dirk recorrió el lote 10/10 y derivó TC-004 y TC-008. El chat explicó correctamente TC-010 y el supuesto de promedio 90 manteniendo el real 78. La pregunta de turismo mostró una desviación de alcance. Se corrigió RF-15 en la spec, prompt y servidor: clasificación booleana obligatoria, negativa fija ES/EN sin citas y turnos rechazados fuera del historial. Tres consultas reales finales pasaron (turismo, mixta EN, supuesto pertinente). PDF TC-010 extrajo los campos correctos, propuso una fuente de nombre incorrecta y la confirmación la bloqueó; corrección humana a la cita «Elena Vargas» comprobada con la misma salida real. No esconder esta necesidad de revisión. Hubo antes un fallo de esquema por señal omitida; prompt reforzado y nueva versión comprobada. Evidencia: docs/evidencia/alcance-asistente.json y docs/pdf-asistente.md.
+
+23 pruebas locales aprobadas; navegador ES/EN 390/1280 y teclado. Preseleccion no cambió; lote guardado verificado sin repetir la ejecución real. Servidor actualizado PID 18724, http://127.0.0.1:8122/documentos.html HTTP 200. El reinicio perdió el historial temporal del servidor; refrescar la página. Siguiente paso para Dirk: cargar el PDF ficticio, analizar, revisar campos y citas, confirmar ficha y descargar Excel. Commits locales de esta corrección aún no publicados; no hacer push ni merge sin la autorización específica.

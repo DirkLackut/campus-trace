@@ -9,10 +9,16 @@ function fuente(doc,cita){
  }
  throw Error('La cita no coincide con una fuente del documento.');
 }
-function validarConsulta(raw,doc){
+function validarConsulta(raw,doc,{exigirAlcance=false,idioma='es'}={}){
+ if(exigirAlcance&&typeof raw.fueraDeAlcance!=='boolean')throw Error('El agente no indicó un alcance válido para la consulta.');
+ if(exigirAlcance&&raw.fueraDeAlcance)return {
+  fueraDeAlcance:true,
+  respuesta:idioma==='en'?'I can help with the selected résumé, its evidence and criteria, or PDF and Excel features in Campus Trace. Please ask about one of those topics.':'Puedo ayudarte con el currículo seleccionado, sus evidencias y criterios, o el uso de PDF y Excel en Traza Campus. Hazme una consulta sobre alguno de esos temas.',
+  fuentes:[]
+ };
  if(typeof raw.respuesta!=='string'||!raw.respuesta.trim()||raw.respuesta.length>8000)throw Error('Respuesta del agente inválida.');
  if(!Array.isArray(raw.fuentes)||raw.fuentes.length>12)throw Error('Fuentes del agente inválidas.');
- return {respuesta:raw.respuesta,fuentes:raw.fuentes.map(s=>fuente(doc,s)).filter(Boolean)};
+ return {respuesta:raw.respuesta,fuentes:raw.fuentes.map(s=>fuente(doc,s)).filter(Boolean),...(exigirAlcance?{fueraDeAlcance:false}:{})};
 }
 function numero(raw,min,max){
  if(raw==='')return null;

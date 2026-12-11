@@ -38,7 +38,7 @@ function servicioDocumental(runner=ejecutar){
     const solicitud={accion:input.accion,idioma:input.lang==='en'?'en':'es',paginas:doc.paginas,pregunta:pregunta||(input.lang==='en'?'Analyze the full résumé and propose fields supported by quotes. Respond in English.':'Analiza el CV completo y propone campos con citas.'),historial:doc.history.slice(-6),criterios:{promedioMinimo:80,egreso:2026,habilidad:'SQL con uso personal'},fichaConfirmada:doc.ficha??null};
     Promise.resolve().then(()=>runner(solicitud)).then(raw=>{
      if(input.accion==='analizar'){doc.analisis=validarAnalisis(raw,doc);job.resultado=doc.analisis;}
-     else{job.resultado=validarConsulta(raw,doc);doc.history.push({rol:'usuario',texto:pregunta},{rol:'asistente',texto:job.resultado.respuesta});doc.history=doc.history.slice(-6);}
+     else{job.resultado=validarConsulta(raw,doc,{exigirAlcance:true,idioma:solicitud.idioma});if(!job.resultado.fueraDeAlcance){doc.history.push({rol:'usuario',texto:pregunta},{rol:'asistente',texto:job.resultado.respuesta});doc.history=doc.history.slice(-6);}}
      job.estado='completado';job.proveedor='UiPath · GPT-4.1 mini';
     }).catch(e=>{job.estado='error';job.error=e.message;}).finally(()=>{running=false;});
     json(res,202,{jobId:id});return true;
