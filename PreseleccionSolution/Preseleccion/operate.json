@@ -6,6 +6,6 @@
   "runtimeOptions": {
     "requiresUserInteraction": false,
     "isAttended": false,
-    "profile": "Standard"
+    "profile": "Lite"
   }
 }

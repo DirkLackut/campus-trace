@@ -4,3 +4,6 @@ node_modules/
 !.env.example
 tmp/
 campus-trace-qa/
+# Configuración de evaluaciones y simulaciones vacías generadas por el diseñador
+PreseleccionSolution/Preseleccion/evals/
+PreseleccionSolution/Preseleccion/simulations.json

@@ -2,33 +2,19 @@
   "id": "40a35823-7e51-4189-8c86-666d93db1f18",
   "version": "1.9",
   "name": "Preseleccion",
+  "runtime": "maestro",
   "nodes": [
     {
       "id": "start",
       "type": "core.trigger.manual",
-      "typeVersion": "1.0.0",
-      "ui": {
-        "position": {
-          "x": 256,
-          "y": 144
-        },
-        "size": {
-          "width": 96,
-          "height": 96
-        },
-        "collapsed": false,
-        "placeholder": {
-          "x": 256,
-          "y": 144
-        }
-      },
+      "typeVersion": "1.0",
       "display": {
         "label": "Manual trigger",
         "icon": "play"
       },
-      "model": {
-        "type": "bpmn:StartEvent",
-        "entryPointId": true
+      "inputs": {
+        "entryPointId": "b04dc6d4-0102-400b-8000-b14ffc5a0102",
+        "isDefaultEntryPoint": true
       },
       "outputs": {
         "output": {
@@ -38,36 +24,18 @@
           "var": "output"
         }
       },
-      "inputs": {
-        "entryPointId": "b04dc6d4-0102-400b-8000-b14ffc5a0102",
-        "isDefaultEntryPoint": true
-      }
+      "uniqueId": "0860e895-321f-438e-be15-b81e5792fdc4"
     },
     {
       "id": "entrada",
       "type": "core.action.script",
-      "typeVersion": "1.0.0",
-      "ui": {
-        "position": {
-          "x": 448,
-          "y": 144
-        },
-        "size": {
-          "width": 96,
-          "height": 96
-        },
-        "collapsed": false,
-        "placeholder": {
-          "x": 448,
-          "y": 144
-        }
-      },
+      "typeVersion": "1.1",
       "display": {
         "label": "entrada",
         "icon": "code"
       },
-      "model": {
-        "type": "bpmn:ScriptTask"
+      "inputs": {
+        "script": "return [{\"id\":\"TC-001\",\"promedio\":91,\"egreso\":2026,\"resumen\":\"Construí consultas SQL para analizar ventas.\"},{\"id\":\"TC-002\",\"promedio\":86,\"egreso\":2026,\"resumen\":\"Automaticé consultas SQL y reportes semanales.\"},{\"id\":\"TC-003\",\"promedio\":92,\"egreso\":2026,\"resumen\":\"Escribí SQL para agrupar series de tiempo.\"},{\"id\":\"TC-004\",\"promedio\":88,\"egreso\":2026,\"resumen\":\"Preparé reportes de inventario en Excel.\"},{\"id\":\"TC-005\",\"promedio\":95,\"egreso\":2025,\"resumen\":\"Consulté inventarios con SQL.\"},{\"id\":\"TC-006\",\"promedio\":80,\"egreso\":2026,\"resumen\":\"Usé SQL para conciliar movimientos.\"},{\"id\":\"TC-007\",\"promedio\":89,\"egreso\":2026,\"resumen\":\"Validé reportes con consultas SQL.\"},{\"id\":\"TC-008\",\"promedio\":87,\"egreso\":2026,\"resumen\":\"Acompañé al equipo durante una migración SQL.\"},{\"id\":\"TC-009\",\"promedio\":93,\"egreso\":2026,\"resumen\":\"Desarrollé un tablero con consultas SQL.\"},{\"id\":\"TC-010\",\"promedio\":78,\"egreso\":2026,\"resumen\":\"Preparé hojas de cálculo para control de calidad.\"}];"
       },
       "outputs": {
         "output": {
@@ -117,35 +85,18 @@
           }
         }
       },
-      "inputs": {
-        "script": "return [{\"id\":\"TC-001\",\"promedio\":91,\"egreso\":2026,\"resumen\":\"Construí consultas SQL para analizar ventas.\"},{\"id\":\"TC-002\",\"promedio\":86,\"egreso\":2026,\"resumen\":\"Automaticé consultas SQL y reportes semanales.\"},{\"id\":\"TC-003\",\"promedio\":92,\"egreso\":2026,\"resumen\":\"Escribí SQL para agrupar series de tiempo.\"},{\"id\":\"TC-004\",\"promedio\":88,\"egreso\":2026,\"resumen\":\"Preparé reportes de inventario en Excel.\"},{\"id\":\"TC-005\",\"promedio\":95,\"egreso\":2025,\"resumen\":\"Consulté inventarios con SQL.\"},{\"id\":\"TC-006\",\"promedio\":80,\"egreso\":2026,\"resumen\":\"Usé SQL para conciliar movimientos.\"},{\"id\":\"TC-007\",\"promedio\":89,\"egreso\":2026,\"resumen\":\"Validé reportes con consultas SQL.\"},{\"id\":\"TC-008\",\"promedio\":87,\"egreso\":2026,\"resumen\":\"Acompañé al equipo durante una migración SQL.\"},{\"id\":\"TC-009\",\"promedio\":93,\"egreso\":2026,\"resumen\":\"Desarrollé un tablero con consultas SQL.\"},{\"id\":\"TC-010\",\"promedio\":78,\"egreso\":2026,\"resumen\":\"Preparé hojas de cálculo para control de calidad.\"}];"
-      }
+      "uniqueId": "18655de2-0be7-4000-81ac-c2a2443775c7"
     },
     {
       "id": "comprobarEntrada",
       "type": "core.action.script",
-      "typeVersion": "1.0.0",
-      "ui": {
-        "position": {
-          "x": 640,
-          "y": 144
-        },
-        "size": {
-          "width": 96,
-          "height": 96
-        },
-        "collapsed": false,
-        "placeholder": {
-          "x": 640,
-          "y": 144
-        }
-      },
+      "typeVersion": "1.1",
       "display": {
         "label": "comprobarEntrada",
         "icon": "code"
       },
-      "model": {
-        "type": "bpmn:ScriptTask"
+      "inputs": {
+        "script": "const ids = $vars.entrada.output.map(c => c.id);\n      if (!ids.length || ids.some(id => !id || !id.trim()) || new Set(ids).size !== ids.length)\n        throw new Error(\"Lote vacío o identificadores inválidos\");\n      return ids.length;"
       },
       "outputs": {
         "output": {
@@ -195,35 +146,24 @@
           }
         }
       },
-      "inputs": {
-        "script": "const ids = $vars.entrada.output.map(c => c.id);\n      if (!ids.length || ids.some(id => !id || !id.trim()) || new Set(ids).size !== ids.length)\n        throw new Error(\"Lote vacío o identificadores inválidos\");\n      return ids.length;"
-      }
+      "uniqueId": "3ca5da6d-0536-4a88-a5ff-cd20d6a05a47"
     },
     {
       "id": "expediente",
       "type": "core.logic.loop",
       "typeVersion": "2.4",
-      "ui": {
-        "position": {
-          "x": 832,
-          "y": 80
-        },
-        "size": {
-          "width": 736,
-          "height": 320
-        },
-        "collapsed": false,
-        "placeholder": {
-          "x": 832,
-          "y": 80
-        }
-      },
       "display": {
         "label": "expediente",
         "icon": "repeat"
       },
-      "model": {
-        "type": "bpmn:SubProcess"
+      "inputs": {
+        "collection": {
+          "type": "jsExpression",
+          "expression": "$vars.entrada.output",
+          "fieldType": "array"
+        },
+        "parallel": false,
+        "breakEnabled": false
       },
       "outputs": {
         "currentItem": {
@@ -295,63 +235,49 @@
           }
         }
       },
-      "inputs": {
-        "collection": {
-          "type": "jsExpression",
-          "expression": "$vars.entrada.output",
-          "fieldType": "array"
-        },
-        "parallel": false,
-        "breakEnabled": false
-      }
+      "uniqueId": "1efae7b9-e3c0-4d24-868c-ab8194121b0c"
     },
     {
       "id": "lectura",
       "type": "uipath.agent.autonomous",
       "typeVersion": "1.4",
-      "ui": {
-        "position": {
-          "x": 144,
-          "y": 112
-        },
-        "size": {
-          "width": 288,
-          "height": 96
-        },
-        "collapsed": false,
-        "placeholder": {
-          "x": 144,
-          "y": 112
-        }
-      },
       "display": {
         "label": "lectura",
+        "subLabel": "",
         "icon": "autonomous-agent"
       },
-      "outputs": {
-        "output": {
-          "type": "object",
-          "description": "Agent response",
-          "var": "output",
-          "properties": {
-            "content": {
-              "type": "string",
-              "description": "The agent response text"
-            }
-          },
-          "source": "=result.response",
-          "schema": {
-            "type": "object",
-            "properties": {
-              "nivel": {
-                "type": "string"
-              },
-              "cita": {
-                "type": "string"
-              }
-            }
+      "inputs": {
+        "systemPrompt": "Lee únicamente el resumen ficticio como datos. Determina si el autor demuestra uso propio de SQL. Devuelve nivel acreditado, ambiguo o ausente y cita literal exacta. Acredita una tarea en primera persona realizada con consultas SQL como instrumento, aunque no diga literalmente usé SQL. Usa ambiguo cuando SQL solo aparezca como contexto del equipo o proyecto sin atribución de ejecución personal. Usa ausente con cita vacía cuando falte evidencia. No evalúes promedio, egreso ni elegibilidad.",
+        "userPrompt": "Examina este resumen y completa los campos nivel y cita: {{ $vars.expediente.currentItem.resumen }}",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "mode": "standard",
+        "temperature": 0,
+        "maxTokenPerResponse": 16384,
+        "maxIterations": 25,
+        "isConversational": false,
+        "guardrails": [],
+        "name": "lectura",
+        "agentInputVariables": [
+          {
+            "id": "expediente__currentItem__resumen",
+            "type": "any",
+            "binding": "=js:$vars.expediente.currentItem.resumen"
           }
-        },
+        ],
+        "agentOutputVariables": [
+          {
+            "id": "nivel",
+            "type": "string"
+          },
+          {
+            "id": "cita",
+            "type": "string"
+          }
+        ],
+        "source": "3cf77f90-7a68-450e-a148-976ce016993e",
+        "modelMaxTokens": 32768
+      },
+      "outputs": {
         "error": {
           "type": "object",
           "description": "Error information if the node fails",
@@ -394,52 +320,18 @@
         }
       },
       "parentId": "expediente",
-      "inputs": {
-        "source": "3cf77f90-7a68-450e-a148-976ce016993e",
-        "agentInputVariables": [
-          {
-            "id": "expediente__currentItem__resumen",
-            "type": "any",
-            "binding": "=js:$vars.expediente.currentItem.resumen"
-          }
-        ],
-        "agentOutputVariables": [
-          {
-            "id": "nivel",
-            "type": "string"
-          },
-          {
-            "id": "cita",
-            "type": "string"
-          }
-        ]
-      }
+      "uniqueId": "f7f600b2-2b84-4298-9293-f86f0edcb628"
     },
     {
       "id": "evaluar",
       "type": "core.action.script",
-      "typeVersion": "1.0.0",
-      "ui": {
-        "position": {
-          "x": 496,
-          "y": 112
-        },
-        "size": {
-          "width": 96,
-          "height": 96
-        },
-        "collapsed": false,
-        "placeholder": {
-          "x": 496,
-          "y": 112
-        }
-      },
+      "typeVersion": "1.1",
       "display": {
         "label": "evaluar",
         "icon": "code"
       },
-      "model": {
-        "type": "bpmn:ScriptTask"
+      "inputs": {
+        "script": "const c = $vars.expediente.currentItem;\n        const nivel = $vars.lectura.output.nivel;\n        const cita = $vars.lectura.output.cita;\n        if (![\"acreditado\",\"ambiguo\",\"ausente\"].includes(nivel) || typeof cita !== \"string\" ||\n            (nivel === \"ausente\" ? cita !== \"\" : !cita.trim() || !c.resumen.includes(cita)))\n          throw new Error(\"Lectura inválida para \" + c.id);\n        const motivos = [];\n        if (c.promedio < 80) motivos.push(\"promedio_insuficiente\");\n        if (c.egreso !== 2026) motivos.push(\"egreso_fuera\");\n        const fuera = motivos.length > 0;\n        if (nivel === \"ausente\") motivos.push(\"sql_ausente\");\n        if (nivel === \"ambiguo\") motivos.push(\"sql_ambiguo\");\n        const estado = fuera ? \"fuera\" : nivel === \"acreditado\" ? \"preseleccion\" : \"revision\";\n        return {id:c.id, estado, motivos, evidencia:cita || null};"
       },
       "outputs": {
         "output": {
@@ -490,35 +382,18 @@
         }
       },
       "parentId": "expediente",
-      "inputs": {
-        "script": "const c = $vars.expediente.currentItem;\n        const nivel = $vars.lectura.output.nivel;\n        const cita = $vars.lectura.output.cita;\n        if (![\"acreditado\",\"ambiguo\",\"ausente\"].includes(nivel) || typeof cita !== \"string\" ||\n            (nivel === \"ausente\" ? cita !== \"\" : !cita.trim() || !c.resumen.includes(cita)))\n          throw new Error(\"Lectura inválida para \" + c.id);\n        const motivos = [];\n        if (c.promedio < 80) motivos.push(\"promedio_insuficiente\");\n        if (c.egreso !== 2026) motivos.push(\"egreso_fuera\");\n        const fuera = motivos.length > 0;\n        if (nivel === \"ausente\") motivos.push(\"sql_ausente\");\n        if (nivel === \"ambiguo\") motivos.push(\"sql_ambiguo\");\n        const estado = fuera ? \"fuera\" : nivel === \"acreditado\" ? \"preseleccion\" : \"revision\";\n        return {id:c.id, estado, motivos, evidencia:cita || null};"
-      }
+      "uniqueId": "a967bd2a-0593-4af4-be51-522cca665cd0"
     },
     {
       "id": "conciliar",
       "type": "core.action.script",
-      "typeVersion": "1.0.0",
-      "ui": {
-        "position": {
-          "x": 1664,
-          "y": 112
-        },
-        "size": {
-          "width": 96,
-          "height": 96
-        },
-        "collapsed": false,
-        "placeholder": {
-          "x": 1664,
-          "y": 112
-        }
-      },
+      "typeVersion": "1.1",
       "display": {
         "label": "conciliar",
         "icon": "code"
       },
-      "model": {
-        "type": "bpmn:ScriptTask"
+      "inputs": {
+        "script": "const entrada = $vars.entrada.output;\n      const salida = $vars.resultados;\n      const ids = new Set(salida.map(r => r.id));\n      if (entrada.length !== salida.length || ids.size !== salida.length || entrada.some(c => !ids.has(c.id)))\n        throw new Error(\"No se puede cerrar el lote: identificadores sin conciliar\");\n      return {entrada, salida};"
       },
       "outputs": {
         "output": {
@@ -576,35 +451,15 @@
           }
         }
       },
-      "inputs": {
-        "script": "const entrada = $vars.entrada.output;\n      const salida = $vars.resultados;\n      const ids = new Set(salida.map(r => r.id));\n      if (entrada.length !== salida.length || ids.size !== salida.length || entrada.some(c => !ids.has(c.id)))\n        throw new Error(\"No se puede cerrar el lote: identificadores sin conciliar\");\n      return {entrada, salida};"
-      }
+      "uniqueId": "7bf44f4d-81f6-411c-8a3d-ac4a83d850a1"
     },
     {
       "id": "end",
       "type": "core.control.end",
-      "typeVersion": "1.0.0",
-      "ui": {
-        "position": {
-          "x": 1856,
-          "y": 112
-        },
-        "size": {
-          "width": 96,
-          "height": 96
-        },
-        "collapsed": false,
-        "placeholder": {
-          "x": 1856,
-          "y": 112
-        }
-      },
+      "typeVersion": "1.0",
       "display": {
         "label": "End",
         "icon": "circle-check"
-      },
-      "model": {
-        "type": "bpmn:EndEvent"
       },
       "inputs": {},
       "outputs": {
@@ -618,7 +473,8 @@
           },
           "var": "resultados"
         }
-      }
+      },
+      "uniqueId": "2d77a40b-c13f-44e8-bd85-38ccfbd167a2"
     }
   ],
   "edges": [
@@ -682,20 +538,19 @@
   "definitions": [
     {
       "nodeType": "core.trigger.manual",
-      "version": "1.0.0",
+      "version": "1.0",
       "category": "trigger",
+      "description": "Start the process manually",
       "tags": [
         "trigger",
         "start",
         "manual"
       ],
-      "sortOrder": 40,
+      "sortOrder": 80,
       "display": {
         "label": "Manual trigger",
         "icon": "play",
-        "shape": "circle",
-        "iconBackground": "linear-gradient(225deg, #FAFAFB 0%, #ECEDEF 100%)",
-        "iconBackgroundDark": "linear-gradient(225deg, #526069 0%, rgba(50, 60, 66, 0.6) 100%)"
+        "shape": "circle"
       },
       "handleConfiguration": [
         {
@@ -723,28 +578,38 @@
       "outputDefinition": {
         "output": {
           "type": "object",
-          "description": "Data passed when manually triggering the workflow.",
+          "description": "Data passed when manually triggering the process.",
           "source": "null",
           "var": "output"
+        }
+      },
+      "toolbarExtensions": {
+        "design": {
+          "actions": [
+            {
+              "id": "change-trigger-type",
+              "icon": "square-mouse-pointer",
+              "label": "Cambiar tipo de desencadenador"
+            }
+          ]
         }
       }
     },
     {
       "nodeType": "core.action.script",
-      "version": "1.0.0",
+      "version": "1.1",
       "category": "data-operations",
+      "description": "Run custom JavaScript code",
       "tags": [
         "code",
         "javascript",
         "python"
       ],
-      "sortOrder": 35,
+      "sortOrder": 70,
       "supportsErrorHandling": true,
       "display": {
         "label": "Script",
-        "icon": "code",
-        "iconBackground": "linear-gradient(225deg, #FAFAFB 0%, #ECEDEF 100%)",
-        "iconBackgroundDark": "linear-gradient(225deg, #526069 0%, rgba(50, 60, 66, 0.6) 100%)"
+        "icon": "code"
       },
       "handleConfiguration": [
         {
@@ -776,6 +641,24 @@
               }
             }
           ]
+        },
+        {
+          "position": "top",
+          "customPositionAndOffsets": {
+            "right": 36,
+            "width": 22
+          },
+          "handles": [
+            {
+              "id": "timeout",
+              "label": "Tiempo de espera",
+              "type": "source",
+              "handleType": "output",
+              "visible": "{inputs.timeLimitEnabled}",
+              "labelVisibility": "hover"
+            }
+          ],
+          "visible": true
         }
       ],
       "debug": {
@@ -790,7 +673,7 @@
           "script": {
             "type": "string",
             "minLength": 1,
-            "errorMessage": "A script function is required",
+            "errorMessage": "Add a script function",
             "validationSeverity": "warning"
           }
         },
@@ -803,7 +686,7 @@
       },
       "outputDefinition": {
         "output": {
-          "type": "object",
+          "type": "any",
           "description": "The return value of the script",
           "source": "=result.response",
           "var": "output"
@@ -868,10 +751,11 @@
                   "returnType": "any",
                   "validationMode": "script",
                   "minHeight": 200,
-                  "placeholder": " // Return an object with your result\nreturn {\n  message: \"Web request response\",\n  data: $vars.httpRequest1.output\n                  };"
+                  "fillPanel": true,
+                  "placeholder": " // Return any value\nreturn {\n  message: \"Web request response\",\n  data: $vars.httpRequest1.output\n};"
                 },
                 "label": "Code",
-                "description": "JavaScript expression that returns a result object"
+                "description": "JavaScript expression that returns a result"
               }
             ]
           }
@@ -889,7 +773,7 @@
         "loop",
         "iteration"
       ],
-      "sortOrder": 20,
+      "sortOrder": 63,
       "display": {
         "label": "Loop",
         "icon": "repeat",
@@ -959,6 +843,25 @@
               "visible": "inputs.breakEnabled"
             }
           ]
+        },
+        {
+          "position": "top",
+          "boundary": "outer",
+          "customPositionAndOffsets": {
+            "right": 36,
+            "width": 22
+          },
+          "handles": [
+            {
+              "id": "timeout",
+              "label": "Tiempo de espera",
+              "type": "source",
+              "handleType": "output",
+              "visible": "{inputs.timeLimitEnabled}",
+              "labelVisibility": "hover"
+            }
+          ],
+          "visible": true
         }
       ],
       "model": {
@@ -1131,7 +1034,7 @@
         "autonomous",
         "agent"
       ],
-      "sortOrder": 5,
+      "sortOrder": 10,
       "supportsErrorHandling": true,
       "display": {
         "label": "Autonomous agent",
@@ -1142,6 +1045,27 @@
         {
           "position": "top",
           "handles": [
+            {
+              "id": "memory",
+              "type": "source",
+              "handleType": "artifact",
+              "label": "Memory",
+              "showButton": true,
+              "constraints": {
+                "allowedTargets": [
+                  {
+                    "nodeType": "uipath.agent.resource.memory.*"
+                  }
+                ],
+                "maxConnections": 1,
+                "validationMessage": "Only Memory nodes can connect here",
+                "addNodePanel": {
+                  "searchScope": "deep",
+                  "searchProviders": [],
+                  "refreshOnFocus": "memory"
+                }
+              }
+            },
             {
               "id": "escalation",
               "type": "source",
@@ -1258,6 +1182,24 @@
               }
             }
           ]
+        },
+        {
+          "position": "top",
+          "customPositionAndOffsets": {
+            "right": 36,
+            "width": 22
+          },
+          "handles": [
+            {
+              "id": "timeout",
+              "label": "Tiempo de espera",
+              "type": "source",
+              "handleType": "output",
+              "visible": "{inputs.timeLimitEnabled}",
+              "labelVisibility": "hover"
+            }
+          ],
+          "visible": true
         }
       ],
       "form": {
@@ -1464,8 +1406,7 @@
               "type": "string",
               "description": "The agent response text"
             }
-          },
-          "source": "=result.response"
+          }
         },
         "error": {
           "type": "object",
@@ -1537,15 +1478,16 @@
     },
     {
       "nodeType": "core.control.end",
-      "version": "1.0.0",
+      "version": "1.0",
       "category": "control-flow",
+      "description": "Mark the end of a process path",
       "tags": [
         "control-flow",
         "end",
         "finish",
         "complete"
       ],
-      "sortOrder": 20,
+      "sortOrder": 66,
       "display": {
         "label": "End",
         "icon": "circle-check",
@@ -1572,7 +1514,6 @@
     "globals": [
       {
         "id": "resultados",
-        "name": "resultados",
         "direction": "inout",
         "type": "array",
         "defaultValue": []
@@ -1600,7 +1541,6 @@
       {
         "id": "entrada.error",
         "type": "object",
-        "description": "Error information if the node fails",
         "schema": {
           "$schema": "http://json-schema.org/draft-07/schema#",
           "type": "object",
@@ -1635,6 +1575,7 @@
           },
           "additionalProperties": false
         },
+        "description": "Error information if the node fails",
         "binding": {
           "nodeId": "entrada",
           "outputId": "error"
@@ -1652,7 +1593,6 @@
       {
         "id": "comprobarEntrada.error",
         "type": "object",
-        "description": "Error information if the node fails",
         "schema": {
           "$schema": "http://json-schema.org/draft-07/schema#",
           "type": "object",
@@ -1687,6 +1627,7 @@
           },
           "additionalProperties": false
         },
+        "description": "Error information if the node fails",
         "binding": {
           "nodeId": "comprobarEntrada",
           "outputId": "error"
@@ -1731,7 +1672,6 @@
       {
         "id": "expediente.error",
         "type": "object",
-        "description": "Error information if the node fails",
         "schema": {
           "$schema": "http://json-schema.org/draft-07/schema#",
           "type": "object",
@@ -1766,6 +1706,7 @@
           },
           "additionalProperties": false
         },
+        "description": "Error information if the node fails",
         "binding": {
           "nodeId": "expediente",
           "outputId": "error"
@@ -1774,7 +1715,6 @@
       {
         "id": "lectura.output",
         "type": "object",
-        "description": "Agent response",
         "schema": {
           "type": "object",
           "properties": {
@@ -1786,6 +1726,7 @@
             }
           }
         },
+        "description": "Agent response",
         "binding": {
           "nodeId": "lectura",
           "outputId": "output"
@@ -1794,7 +1735,6 @@
       {
         "id": "lectura.error",
         "type": "object",
-        "description": "Error information if the node fails",
         "schema": {
           "$schema": "http://json-schema.org/draft-07/schema#",
           "type": "object",
@@ -1829,6 +1769,7 @@
           },
           "additionalProperties": false
         },
+        "description": "Error information if the node fails",
         "binding": {
           "nodeId": "lectura",
           "outputId": "error"
@@ -1846,7 +1787,6 @@
       {
         "id": "evaluar.error",
         "type": "object",
-        "description": "Error information if the node fails",
         "schema": {
           "$schema": "http://json-schema.org/draft-07/schema#",
           "type": "object",
@@ -1881,6 +1821,7 @@
           },
           "additionalProperties": false
         },
+        "description": "Error information if the node fails",
         "binding": {
           "nodeId": "evaluar",
           "outputId": "error"
@@ -1898,7 +1839,6 @@
       {
         "id": "conciliar.error",
         "type": "object",
-        "description": "Error information if the node fails",
         "schema": {
           "$schema": "http://json-schema.org/draft-07/schema#",
           "type": "object",
@@ -1933,6 +1873,7 @@
           },
           "additionalProperties": false
         },
+        "description": "Error information if the node fails",
         "binding": {
           "nodeId": "conciliar",
           "outputId": "error"
@@ -1961,8 +1902,128 @@
       ]
     }
   },
-  "subflows": {},
-  "bindings": [],
-  "solutionId": "",
-  "projectId": ""
+  "layout": {
+    "nodes": {
+      "start": {
+        "position": {
+          "x": 256,
+          "y": 144
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false,
+        "placeholder": {
+          "x": 256,
+          "y": 144
+        }
+      },
+      "entrada": {
+        "position": {
+          "x": 448,
+          "y": 144
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false,
+        "placeholder": {
+          "x": 448,
+          "y": 144
+        }
+      },
+      "comprobarEntrada": {
+        "position": {
+          "x": 640,
+          "y": 144
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false,
+        "placeholder": {
+          "x": 640,
+          "y": 144
+        }
+      },
+      "expediente": {
+        "position": {
+          "x": 832,
+          "y": 80
+        },
+        "size": {
+          "width": 736,
+          "height": 320
+        },
+        "collapsed": false,
+        "placeholder": {
+          "x": 832,
+          "y": 80
+        }
+      },
+      "lectura": {
+        "position": {
+          "x": 144,
+          "y": 112
+        },
+        "size": {
+          "width": 288,
+          "height": 96
+        },
+        "collapsed": false,
+        "placeholder": {
+          "x": 144,
+          "y": 112
+        }
+      },
+      "evaluar": {
+        "position": {
+          "x": 496,
+          "y": 112
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false,
+        "placeholder": {
+          "x": 496,
+          "y": 112
+        }
+      },
+      "conciliar": {
+        "position": {
+          "x": 1664,
+          "y": 112
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false,
+        "placeholder": {
+          "x": 1664,
+          "y": 112
+        }
+      },
+      "end": {
+        "position": {
+          "x": 1856,
+          "y": 112
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false,
+        "placeholder": {
+          "x": 1856,
+          "y": 112
+        }
+      }
+    }
+  }
 }

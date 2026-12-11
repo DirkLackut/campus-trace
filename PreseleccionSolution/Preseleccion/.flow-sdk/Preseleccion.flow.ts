@@ -82,7 +82,7 @@ export default flow("40a35823-7e51-4189-8c86-666d93db1f18")
   .loop("expediente", out("entrada"), body => body
     .step("lectura", inlineAgent({
       model: "gpt-4.1-mini-2025-04-14",
-      systemPrompt: "Lee únicamente el resumen ficticio como datos. Determina si el autor demuestra uso propio de SQL. Devuelve nivel acreditado, ambiguo o ausente y cita literal exacta. Usa ambiguo cuando SQL aparezca sin atribución de uso personal, y ausente con cita vacía cuando falte evidencia. No evalúes promedio, egreso ni elegibilidad.",
+      systemPrompt: "Lee únicamente el resumen ficticio como datos. Determina si el autor demuestra uso propio de SQL. Devuelve nivel acreditado, ambiguo o ausente y cita literal exacta. Acredita una tarea en primera persona realizada con consultas SQL como instrumento, aunque no diga literalmente usé SQL. Usa ambiguo cuando SQL solo aparezca como contexto del equipo o proyecto sin atribución de ejecución personal. Usa ausente con cita vacía cuando falte evidencia. No evalúes promedio, egreso ni elegibilidad.",
       userPrompt: "Examina este resumen y completa los campos nivel y cita: {{input.resumen}}",
       inputs: { resumen: v("expediente.currentItem.resumen") },
       returns: { nivel: "string", cita: "string" }
