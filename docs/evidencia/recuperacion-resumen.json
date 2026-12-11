@@ -1,0 +1,79 @@
+{
+  "origen": "Traza Cloud exportada, sin identificadores de cuenta",
+  "duracionSegundos": 78.562,
+  "estado": "Completed",
+  "ordenLecturas": [
+    "TC-001",
+    "TC-002",
+    "TC-003",
+    "TC-004",
+    "TC-005",
+    "TC-006",
+    "TC-008",
+    "TC-009",
+    "TC-010",
+    "TC-007"
+  ],
+  "pasos": [
+    {
+      "paso": "comprobarServicio",
+      "estado": "Completed"
+    },
+    {
+      "paso": "comprobarServicio",
+      "estado": "Completed"
+    },
+    {
+      "paso": "comprobarServicio",
+      "estado": "Completed"
+    },
+    {
+      "paso": "comprobarServicio",
+      "estado": "Completed"
+    },
+    {
+      "paso": "comprobarServicio",
+      "estado": "Completed"
+    },
+    {
+      "paso": "comprobarServicio",
+      "estado": "Completed"
+    },
+    {
+      "paso": "comprobarServicio",
+      "estado": "Failed"
+    },
+    {
+      "paso": "incidencia_comprobarServicio",
+      "estado": "Completed"
+    },
+    {
+      "paso": "comprobarServicio",
+      "estado": "Completed"
+    },
+    {
+      "paso": "comprobarServicio",
+      "estado": "Completed"
+    },
+    {
+      "paso": "comprobarServicio",
+      "estado": "Completed"
+    },
+    {
+      "paso": "pendientes",
+      "estado": "Completed"
+    },
+    {
+      "paso": "lecturaReintento",
+      "estado": "Completed"
+    },
+    {
+      "paso": "guardarReintento",
+      "estado": "Completed"
+    },
+    {
+      "paso": "conciliar",
+      "estado": "Completed"
+    }
+  ]
+}

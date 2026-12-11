@@ -12,7 +12,7 @@ Revisión del 10 de diciembre de 2026. Se contrastó el PDF original de Download
 | Agente que lea cada resumen e identifique habilidades | Nodo lectura con modelo provisional gpt-4.1-mini-2025-04-14 | Diez respuestas reales revisadas |
 | Elaborar preselección | Resultado por ID y conciliación; referencia de seis preselecciones | Balance adaptado 6/2/2 comprobado |
 | Cada ejecución termina en 24 horas como máximo | Diseño breve, sin esperar respuestas durante varios días | 92,389 segundos en la muestra |
-| Gestionar errores | Bloqueo y recuperación en prototipo | Falta ruta explícita y recuperación por ID en Maestro |
+| Gestionar errores | Bloqueo y recuperación en prototipo | Rutas y reintento por ID implementados; fallo sintético recuperado en Cloud. Persistencia y caída real pendientes |
 | Video de principio a fin, nombre de cuenta visible y datos ficticios explicados | Guion documentado | Pendiente de grabación |
 
 El video de tres minutos como máximo procede del correo aportado por Dirk. El PDF pide que la ejecución sea visible de principio a fin. Carga PDF, Excel, portada y asistente son ampliaciones aprobadas por Dirk. La interpretación de PDF sigue pendiente de integración con el agente. La extracción local disponible recupera texto y propone campos explícitos para revisión.

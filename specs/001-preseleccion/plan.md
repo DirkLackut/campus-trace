@@ -25,3 +25,5 @@ Se completó la revisión de la sesión interrumpida. npm test terminó con 16 p
 C1, C2 y C4 comprobados con la ejecución #4 en Automate: Loop y Agent reales, diez resultados adaptados 6/2/2, sin diferencias. C3 continúa parcial: recuperación por ID pendiente. Suite actual: 17 aprobadas, cero fallidas, cero omitidas. Detalles en docs/evidencia-maestro.md.
 
 La entrega D continúa pendiente de grabación. El alcance aprobado incluye RF-11 a RF-16: documentos bilingües y Excel están comprobados localmente; extracción semántica, incorporación de PDF y conversación IA siguen pendientes. Gemma queda apartado por decisión de Dirk. Estimación orientativa del alcance completo: 70%, basada en recorrido nominal validado y estas integraciones pendientes.
+
+RF-07 · implementación acotada: rutas de error dentro de ambos Loops, incidencias por ID, nueve resultados preservados y reintento solo de faltantes. Cloud #5 completado en 78,562 segundos con fallo sintético previo a TC-007 y recuperación al final; balance adaptado 6/2/2. Suite 19/19. Persistencia externa y caída real del proveedor no comprobadas.

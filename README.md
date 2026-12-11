@@ -22,7 +22,7 @@ Campus Trace helps a university internship coordinator review a batch of candida
 | Decision rules | Specification and local automated checks | Nominal comparison passed; verify PDF integration next |
 | Maestro | Real Automate run completed with ten agent readings | Implement recovery per record |
 | UiPath access | Signed-in Cloud execution completed in 92 seconds | Measure credit consumption |
-| Recovery | The interface demonstrates recovery after a missing or duplicated result | Implement and verify recovery per record in Maestro |
+| Recovery | Automate preserves valid results and retries missing IDs once; a synthetic fault was recovered in Cloud | Verify provider failures and persistence across cancelled runs |
 | Video | Storyboard and editing options documented | Record the verified execution and produce English narration |
 | Authentication and storage | Demo access and temporary interface state | Define production requirements when the integrated workflow is verified |
 

@@ -33,3 +33,7 @@ El diseñador y la prueba #4 se ejecutaron en Maestro Automate, con GPT-4.1 mini
 Para repetir: abrir el Flow completo y usar Ejecutar depuración. No iniciar lectura aisladamente: su variable de entrada pertenece al Loop. Conservar el archivo .maestro_automate y runtimeOptions.profile Lite de operate.json. La fuente SDK conserva la lógica y el prompt; tras recompilar comprobar estos ajustes del diseñador antes de ejecutar.
 
 La prueba nominal cierra la comprobación inicial de acceso. Continúan pendientes recuperación por ID, PDF completo y asistente. Los archivos predeterminados evals no representan evaluaciones ejecutadas.
+
+## Recuperación por expediente
+
+La segunda pasada se limita a candidatos sin resultado. Un fallo de lectura o validación registra ID y etapa y continúa el Loop. Si falla de nuevo, conciliar bloquea el cierre y conserva los resultados e incidencias de la ejecución. falloDemo=false en la versión normal; true provoca un fallo sintético antes de leer TC-007. La variable no cambia criterios ni respuestas del agente. No hay persistencia externa ni recuperación tras cancelar la instancia. Ver docs/evidencia-maestro.md para el alcance de la prueba Cloud.

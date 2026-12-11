@@ -41,3 +41,7 @@ La primera implementación de RF-12 admite PDF con capa de texto. OCR para escan
 RF-11, RF-12 y RF-14 se amplían para ofrecer los diez CV ficticios completos en español e inglés. El cambio de idioma traduce contenido y encabezados, conserva ID, nombre, contactos y datos académicos, y no agrega habilidades. La versión inglesa se identifica como traducción de la muestra española. El CV original y sus citas permanecen disponibles.
 
 La descarga Excel respeta el idioma activo: nombres de hojas, encabezados, estados y motivos legibles. Conserva las citas originales; en inglés añade su traducción en una columna identificada. Ambas variantes mantienen diez registros y seis preselecciones, filtros, números y filas inmovilizadas. La extracción PDF reconoce las etiquetas explícitas Promedio/Average y Egreso/Graduation sin convertir campos desconocidos en valores inventados.
+
+## RF-07 · recuperación acotada
+
+El Flow registra ID y etapa ante fallo de lectura o validación, continúa con el siguiente expediente y conserva los resultados correctos. Al terminar la primera pasada, calcula los IDs sin resultado y los reintenta una vez. Guardar sustituye por ID para evitar duplicados. La conciliación estricta bloquea el cierre si aún falta alguien. La prueba falloDemo, desactivada por defecto, provoca una excepción sintética antes de leer TC-007 y permite observar nueve resultados antes del reintento. No simula una caída real del proveedor ni conserva progreso entre ejecuciones canceladas.
