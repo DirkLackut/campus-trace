@@ -45,3 +45,9 @@ La descarga Excel respeta el idioma activo: nombres de hojas, encabezados, estad
 ## RF-07 · recuperación acotada
 
 El Flow registra ID y etapa ante fallo de lectura o validación, continúa con el siguiente expediente y conserva los resultados correctos. Al terminar la primera pasada, calcula los IDs sin resultado y los reintenta una vez. Guardar sustituye por ID para evitar duplicados. La conciliación estricta bloquea el cierre si aún falta alguien. La prueba falloDemo, desactivada por defecto, provoca una excepción sintética antes de leer TC-007 y permite observar nueve resultados antes del reintento. No simula una caída real del proveedor ni conserva progreso entre ejecuciones canceladas.
+
+## RF-12/13/15 · contrato de integración documental
+
+La app local envía el texto extraído de un PDF ficticio al Flow AsistenteDocumental de la solución existente. El agente propone si es un CV, nombre y datos académicos con citas, nivel de SQL y una explicación; el servidor valida las citas contra las páginas originales. Un documento ajeno o sin texto no se incorpora. La revisión humana confirma nombre, promedio y egreso apoyados en fuentes antes de producir una ficha normalizada con ID propio y resultado calculado por reglas. Esa ficha no se mezcla silenciosamente con los diez ejemplos de PR-01.
+
+El asistente ofrece campo de consulta e historial por expediente. Cada consulta llama al agente con el documento, los criterios y un historial acotado. Muestra proveedor, respuesta y fuentes verificadas; los errores de conexión se presentan como errores y nunca como respuestas de IA. El transporte inicial es depuración Cloud mediante la sesión local de la CLI: una operación simultánea, resultados en memoria y archivos temporales ignorados. Cada análisis o consulta consume tiempo y cuota del plan. Es una integración local de demostración, pendiente de sustituir por un endpoint desplegado para producción.

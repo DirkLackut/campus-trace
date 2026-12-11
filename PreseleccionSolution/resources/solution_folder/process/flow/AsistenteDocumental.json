@@ -1,0 +1,39 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "AsistenteDocumental",
+    "kind": "process",
+    "type": "flow",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "63d19d0d-62d3-483a-af67-f48be54140c6",
+    "dependencies": [
+      {
+        "kind": "package",
+        "name": "AsistenteDocumental"
+      }
+    ],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "runtimeProfile": "Standard",
+      "type": "Flow",
+      "name": "AsistenteDocumental",
+      "package": {
+        "key": "31efae27-c709-48e8-8e51-1157710cc4d6"
+      },
+      "packageName": "PreseleccionSolution.flow.AsistenteDocumental",
+      "targetFrameworkValue": "Portable",
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180
+    },
+    "locks": [],
+    "key": "a0c04145-a578-4c45-ad42-957c08454f40",
+    "files": []
+  }
+}
