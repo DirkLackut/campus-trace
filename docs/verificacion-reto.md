@@ -15,7 +15,7 @@ Revisión del 10 de diciembre de 2026. Se contrastó el PDF original de Download
 | Gestionar errores | Bloqueo y recuperación en prototipo | Rutas y reintento por ID implementados; fallo sintético recuperado en Cloud. Persistencia y caída real pendientes |
 | Video de principio a fin, nombre de cuenta visible y datos ficticios explicados | Guion documentado | Pendiente de grabación |
 
-El video de tres minutos como máximo procede del correo aportado por Dirk. El PDF pide que la ejecución sea visible de principio a fin. Carga PDF, Excel, portada y asistente son ampliaciones aprobadas por Dirk. La interpretación de PDF sigue pendiente de integración con el agente. La extracción local disponible recupera texto y propone campos explícitos para revisión.
+El límite de tres minutos está confirmado también en la página oficial del evento, apartado Step 3: Submit your Flow. El PDF pide que la ejecución sea visible de principio a fin. Carga PDF, Excel, portada y asistente son ampliaciones aprobadas por Dirk. La interpretación de PDF y las consultas al agente ya están integradas mediante la CLI local; ver docs/pdf-asistente.md para la evidencia.
 
 ## Cuota Community
 
@@ -40,8 +40,16 @@ Hay fechas diferentes en los materiales. El PDF original dice 22 de noviembre de
 
 La prueba #4 terminó en Maestro Automate con diez lecturas y evaluaciones en 92,389 segundos. El contraste de respuestas reales adaptadas dio seis preselecciones, dos revisiones y dos fuera, sin discrepancias. Esto acredita el recorrido nominal y el límite temporal para esta muestra. [Método, archivos y límites](evidencia-maestro.md).
 
-La gestión de errores del Flow, la grabación y las integraciones ampliadas permanecen pendientes. El acceso y el saldo Community fueron mostrados por Dirk; no se midió el consumo de esta ejecución.
+La recuperación sintética y las integraciones documentales ya se comprobaron; la grabación y una demo pública desplegada permanecen pendientes. El acceso y el saldo Community fueron mostrados por Dirk; no se midió el consumo de esta ejecución.
 
 ## Actualización documental integrada
 
 La interpretación de los diez PDF completos y la ayuda contextual ya están conectadas a UiPath mediante el puente local de depuración. Campos, citas y reglas se validan antes de confirmar una ficha independiente. El asistente incluye consulta, historial y fuentes. Ver docs/pdf-asistente.md para la evidencia y sus límites. OCR, persistencia externa, endpoint de producción y video siguen pendientes; estas ampliaciones no reemplazan la grabación del Loop principal del reto.
+
+## Requisitos de entrega contrastados
+
+El PDF exige todos los pasos obligatorios del reto elegido, Maestro Automate Community Edition, al menos un agente, ejecuciones de hasta 24 horas y un video con el flujo completo y nombre de cuenta visible, explicando los datos de ejemplo. La página oficial Step 3 añade explícitamente video de hasta tres minutos, descripción breve y respuestas a tres preguntas. Fuentes: docs/Automate_Campus_Quest_ES.md y https://community.uipath.com/events/details/uipath-global-student-developer-presents-automate-campus-quest/.
+
+En estas listas no se exige una web pública, un repositorio GitHub, Vercel o una BD. El formulario https://automatecampusquest.com/submit solo expuso su título a la herramienta web; no se verificaron sus campos internos ni se asegura que tenga un campo de demo o repositorio. Si admite enlaces adicionales, se puede aportar la demo y el código en el campo correspondiente o en la descripción. El video debe tener acceso de visualización para quien recibe el enlace.
+
+Dirk desea además que otras personas prueben la app desde un enlace. Ese objetivo requiere una demo alojada: localhost solo sirve en el equipo donde corre. El cierre mínimo del reto no sustituye ese objetivo. Antes de publicar una demo funcional hay que comprobar el endpoint y la autenticación de UiPath disponibles en la cuenta, sustituir el puente CLI local y verificar acceso externo, separación de sesiones y límites de consumo. No implica por sí mismo añadir una BD SQL o cuentas de usuario de producción.
