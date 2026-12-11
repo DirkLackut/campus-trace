@@ -40,7 +40,7 @@ Hay fechas diferentes en los materiales. El PDF original dice 22 de noviembre de
 
 La prueba #4 terminó en Maestro Automate con diez lecturas y evaluaciones en 92,389 segundos. El contraste de respuestas reales adaptadas dio seis preselecciones, dos revisiones y dos fuera, sin discrepancias. Esto acredita el recorrido nominal y el límite temporal para esta muestra. [Método, archivos y límites](evidencia-maestro.md).
 
-La recuperación sintética y las integraciones documentales ya se comprobaron; la grabación y una demo pública desplegada permanecen pendientes. El acceso y el saldo Community fueron mostrados por Dirk; no se midió el consumo de esta ejecución.
+La recuperación sintética y las integraciones documentales ya se comprobaron; la grabación permanece pendiente. La demo pública queda fuera del cierre acordado. El acceso y el saldo Community fueron mostrados por Dirk; no se midió el consumo de esta ejecución.
 
 ## Actualización documental integrada
 
@@ -50,6 +50,8 @@ La interpretación de los diez PDF completos y la ayuda contextual ya están con
 
 El PDF exige todos los pasos obligatorios del reto elegido, Maestro Automate Community Edition, al menos un agente, ejecuciones de hasta 24 horas y un video con el flujo completo y nombre de cuenta visible, explicando los datos de ejemplo. La página oficial Step 3 añade explícitamente video de hasta tres minutos, descripción breve y respuestas a tres preguntas. Fuentes: docs/Automate_Campus_Quest_ES.md y https://community.uipath.com/events/details/uipath-global-student-developer-presents-automate-campus-quest/.
 
-En estas listas no se exige una web pública, un repositorio GitHub, Vercel o una BD. El formulario https://automatecampusquest.com/submit solo expuso su título a la herramienta web; no se verificaron sus campos internos ni se asegura que tenga un campo de demo o repositorio. Si admite enlaces adicionales, se puede aportar la demo y el código en el campo correspondiente o en la descripción. El video debe tener acceso de visualización para quien recibe el enlace.
+El formulario no era legible más allá del título mediante la herramienta web. Dirk aportó después su texto visible completo: datos personales/académicos, verificación del correo Community mediante código, confirmación de condición estudiantil, selección del reto, enlace al video y procedencia de la participación. El video debe durar hasta tres minutos, mostrar nombre de cuenta y ejecución completa; no debe mostrar contraseña y se recomienda evitar mostrar correo. El enlace debe abrir sin permisos previos en las modalidades de YouTube/Drive/OneDrive indicadas.
 
-Dirk desea además que otras personas prueben la app desde un enlace. Ese objetivo requiere una demo alojada: localhost solo sirve en el equipo donde corre. El cierre mínimo del reto no sustituye ese objetivo. Antes de publicar una demo funcional hay que comprobar el endpoint y la autenticación de UiPath disponibles en la cuenta, sustituir el puente CLI local y verificar acceso externo, separación de sesiones y límites de consumo. No implica por sí mismo añadir una BD SQL o cuentas de usuario de producción.
+El texto aportado no pide web desplegada, Vercel, BD, repositorio ni un campo de descripción. La página del evento menciona descripción breve, pero no se inventa un campo que el formulario aportado no muestra. La verificación de conocimientos tiene tres preguntas y tres minutos desde Iniciar; sigue contando tras cerrar o actualizar y las respuestas no se modifican tras enviar. No se inició ni se envió nada.
+
+Dirk decide por ello mantener la entrega local con UiPath Cloud y preparar el video accesible por enlace. El objetivo anterior de demo pública queda retirado de este cierre. Las fechas contradictorias del PDF/evento/correo siguen documentadas; el texto aportado del formulario no muestra fecha de cierre.

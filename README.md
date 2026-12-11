@@ -118,4 +118,4 @@ Simple visual feedback respects reduced motion. There are no active interface so
 
 Work follows the owner's adaptation of specification-driven development. Changes are committed in reviewable groups on `codex/` branches and proposed through draft pull requests. A draft PR contains real commits; merging it is a separate step that updates the target branch. The latest PDF/assistant changes currently have local commits on `codex/pdf-asistente` and await authorization to publish.
 
-Public demo goal: the owner wants other people to try the app from a shared link. Localhost does not provide that access. A hosted demo requires replacing the local CLI bridge with a deployable authenticated UiPath integration and checking access, session separation and usage limits. That deployment is not yet implemented. The challenge submission requirements and this additional goal are tracked separately in [delivery verification](docs/verificacion-reto.md).
+Delivery decision: after reviewing the submission form, the owner confirmed the local demo as the closing scope. A publicly viewable video is required; a hosted app is not. Public deployment remains outside this delivery.

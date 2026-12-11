@@ -41,6 +41,10 @@ Dirk pide cerrar el alcance sin módulos nuevos y confirma que no se añada una 
 
 README y docs/recorrido-de-revision.md se revisaron para quitar referencias antiguas a 16 pruebas, repos pendientes y ejecución real pendiente. docs/cierre-demo.md concreta el cierre y distingue estado actual de propuestas. Un formulario generador de CV es una posibilidad futura; no se implementa en este bloque. La prueba puede empezar con cualquiera de los diez CV completos y el asistente, o cargar un PDF ficticio propio. El siguiente paso es recoger los comentarios de Dirk y corregir el recorrido antes de grabar.
 
-## Objetivo de acceso público aclarado por Dirk
+## Decisión vigente tras revisar el formulario
 
-Dirk quiere que otras personas prueben la app desde un enlace. La recomendación de cierre local cubría el mínimo del reto, pero no esa expectativa. Hay que distinguir video/requisitos de elegibilidad de una demo pública funcional. Publicarla requiere verificar endpoint/autenticación de UiPath, sustituir el puente CLI local y comprobar acceso externo, aislamiento y límites de cuota. No implica por sí mismo BD SQL o registro de usuarios. No se desplegó ni se autorizó un proveedor nuevo en esta aclaración. Los requisitos de entrega y la limitación de lectura del formulario están en docs/verificacion-reto.md.
+Dirk aportó el texto completo visible del formulario y decidió mantener el proyecto local al no exigirse una app pública. Esta decisión sustituye el objetivo anterior de preparar una demo alojada. No añadir Vercel, BD, login de producción ni endpoint público a este cierre. El enlace compartible requerido es el video, no localhost. GitHub conserva código y evidencias como apoyo.
+
+El formulario aportado pide datos personales/académicos, correo de Community verificado por código, condición de estudiante, reto elegido y enlace al video de hasta tres minutos con cuenta visible y ejecución completa. Termina con tres preguntas cronometradas: tres minutos desde Iniciar, guardado automático y respuestas no modificables tras enviar. No se inició ese bloque ni se envió el formulario. No aparece un campo obligatorio de demo web, GitHub o descripción en el texto aportado.
+
+Avance orientativo del alcance local: 85%. El siguiente paso es la prueba de Dirk, corrección de problemas observados, revisión final y grabación/montaje del video. OCR, persistencia externa y despliegue quedan fuera del cierre acordado.

@@ -37,8 +37,8 @@ Los pasos esenciales deben estar visibles en la interfaz y en la guía local, pa
 
 El video se apoya en lo que existe y fue verificado. Una prueba local y una llamada real a UiPath no equivalen a un despliegue de producción. La duración y condiciones de entrega se revisan con el material vigente antes del envío.
 
-## Aclaración tras la revisión de Dirk: demo compartible
+## Alcance confirmado al revisar el formulario
 
-Dirk señala que quiere permitir una prueba desde un enlace público. La recomendación anterior describía el mínimo para entregar el reto; no cubría esa expectativa. Una demo pública funcional queda como objetivo a preparar y verificar, con su despliegue sujeto a autorización. No se considera terminada por disponer de localhost, GitHub o una portada estática.
+Dirk decidió conservar la demo local tras aportar las instrucciones y campos del formulario. La propuesta anterior de demo pública queda fuera de este cierre. Se prepara un video accesible por enlace y se mantiene el código en GitHub; no se necesita Vercel ni una BD. El video se graba sobre la automatización real, con el nombre de la cuenta visible y datos ficticios explicados.
 
-Propuesta: conservar los diez ejemplos y datos ficticios, alojar la interfaz, conectar un backend con un endpoint autenticado de UiPath y limitar consultas y subidas. Las sesiones pueden ser temporales y separadas, sin añadir una BD SQL ni registro de usuarios solo para una demostración. Primero se debe verificar qué endpoint y permisos permite la cuenta. Los enlaces se identificarían como Demo, Video y Código en el README; en el formulario se usarán los campos disponibles, sin asumir que existen campos todavía no comprobados.
+No abrir la verificación de conocimientos hasta disponer del video y de los datos de envío: el texto aportado indica que el temporizador de tres minutos sigue corriendo aunque se cierre o actualice la página, y que las respuestas no pueden modificarse después de enviar.
