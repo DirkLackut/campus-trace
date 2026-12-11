@@ -10,7 +10,7 @@ Revisión del 9 de diciembre de 2026. Fuentes inspeccionadas en lectura: histori
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Ocho skills coinciden por nombre y contienen atribución a Emil Kowalski: animation-vocabulary, ask-sonner, break-ui, emil-design-eng, find-animation-opportunities, mobile-native, pick-ui-library y review-animations. El historial versiona las copias. No quedó identificada la revisión upstream exacta. | Especialmente pertinentes break-ui y mobile-native para excepciones, etiquetas largas y pantallas pequeñas. Su presencia histórica no instala herramientas en Traza Campus. |
 | [ehmo/platform-design-skills](https://github.com/ehmo/platform-design-skills) | El NOTICE de Impeccable acredita sus referencias de iOS y Android. Procedencia indirecta. | Referencia de patrones móviles. |
 | [github/spec-kit](https://github.com/github/spec-kit) | Referente público de SDD. En los archivos inspeccionados faltan huellas que demuestren una instalación o importación formal. La plantilla que sí aparece es spec-generator. | Candidato opcional si Dirk confirma que lo usó o aporta otro flujo. El SDD local ya se puede ejecutar. |
-| campus-trace-qa | Nuevo repositorio Git independiente, local y sin publicar. | Contrato de lotes, oráculo sintético, pruebas de regresión y política de ejecución por tarea. |
+| campus-trace-qa | Repositorio Git independiente y público: https://github.com/DirkLackut/campus-trace-qa. | Contrato de lotes, oráculo sintético, pruebas de regresión y política de ejecución por tarea. |
 
 ### Menciones de catálogo y dependencias
 

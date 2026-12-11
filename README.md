@@ -19,14 +19,14 @@ Campus Trace helps a university internship coordinator review a batch of candida
 | Area | Current evidence | Next milestone |
 | --- | --- | --- |
 | Interface | Local interactive prototype with synthetic records, language switching, an animated greeting, and demo access | Review the experience with the project owner |
-| Decision rules | Specification and local automated checks | Compare actual agent output against the reference batch |
-| Maestro | Native Flow compiled and validated with eight nodes | Complete and inspect a Community execution |
-| UiPath access | The owner's VS Code screenshot shows a signed-in session and a detected solution | Open the Flow and inspect the runtime |
+| Decision rules | Specification and local automated checks | Nominal comparison passed; verify PDF integration next |
+| Maestro | Real Automate run completed with ten agent readings | Implement recovery per record |
+| UiPath access | Signed-in Cloud execution completed in 92 seconds | Measure credit consumption |
 | Recovery | The interface demonstrates recovery after a missing or duplicated result | Implement and verify recovery per record in Maestro |
 | Video | Storyboard and editing options documented | Record the verified execution and produce English narration |
 | Authentication and storage | Demo access and temporary interface state | Define production requirements when the integrated workflow is verified |
 
-The web prototype simulates the agent. The native Flow contains an agent inside a loop. Runtime verification in Community is pending.
+The web prototype simulates the agent. The native Flow contains an agent inside a loop. The nominal Automate run is verified: ten agent readings and a reconstructed 6/2/2 result. See [runtime evidence and limits](docs/evidencia-maestro.md).
 
 ## Try the interface
 

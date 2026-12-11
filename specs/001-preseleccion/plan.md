@@ -3,8 +3,8 @@
 | Bloque | Tarea y criterio para cerrar | Estado |
 |---|---|---|
 | A · Descubrimiento y diseño | A1 registrar alcance y decisiones. A2 construir un recorrido operable ES/EN que conecte las vistas con el mismo lote. A3 contrastar las pantallas con RF-01 a RF-09 y documentar pendientes. | Mockup y primera batería local listos. Falta elección final de Dirk y revisión de accesibilidad en dispositivos objetivo. |
-| B · Contrato y QA | B1 fijar diez expectativas independientes del generador. B2 ejecutar pruebas normales, revisión por ausencia, duplicado con pérdida, cita sin respaldo y fallo técnico. B3 mantener suite de regresión del mockup. | Repositorio local y suite operativos. CI preparada para cuando se publique. |
-| C · Flujo real | C1 confirmar cuenta, tenant, Flow y créditos de Community Edition. C2 probar Agent con un caso. C3 agregar Loop, validación, evidencia y rutas de error. C4 conciliar el lote y comparar salida exportada con el contrato. | Flow compilado y válido localmente. Quedan la prueba en Community, recuperación de fallos por ID y contraste de la salida real. |
+| B · Contrato y QA | B1 fijar diez expectativas independientes del generador. B2 ejecutar pruebas normales, revisión por ausencia, duplicado con pérdida, cita sin respaldo y fallo técnico. B3 mantener suite de regresión del mockup. | Repositorio público y suite operativos; 17 pruebas aprobadas con el producto presente. |
+| C · Flujo real | C1 confirmar cuenta, tenant, Flow y créditos de Community Edition. C2 probar Agent con un caso. C3 agregar Loop, validación, evidencia y rutas de error. C4 conciliar el lote y comparar salida exportada con el contrato. | Ejecución nominal real en Automate y contraste adaptado comprobados. Recuperación de fallos por ID pendiente. |
 | D · Entrega | D1 revisar el resultado de cada ID. D2 grabar una ejecución real con cuenta visible. D3 comprobar duración, permisos del enlace y entrega individual. | Pendiente. |
 | E · Portafolio | Evaluar panel Next.js, persistencia con unicidad lote/ID, Vercel, instalación PWA y proveedor Gemma según valor y cuotas. | Propuesto, posterior al recorrido real. |
 
@@ -19,3 +19,9 @@ Segunda verificación del 9 de diciembre. Se fijó la precedencia académica en 
 ## Evidencia del 10 de diciembre
 
 Se completó la revisión de la sesión interrumpida. npm test terminó con 16 pruebas aprobadas y cero omitidas. El recorrido Chrome terminó correctamente a 390 y 1280 px, incluyendo carga de TC-010.pdf, recuperación de promedio 78, idioma y ayuda local. Se corrigió el cierre del navegador de prueba para evitar el bloqueo de archivos temporales. La exportación final se reabrió con un lector XLSX y se comprobaron datos numéricos, encabezados blancos, filtros, filas inmovilizadas y seis preselecciones. Los diez PDF tienen una página. Se inspeccionó el render de TC-004. write-excel-file quedó fijado en 4.1.1 y npm informó cero vulnerabilidades tras instalar esa versión.
+
+## Cierre del bloque C nominal · 10 de diciembre
+
+C1, C2 y C4 comprobados con la ejecución #4 en Automate: Loop y Agent reales, diez resultados adaptados 6/2/2, sin diferencias. C3 continúa parcial: recuperación por ID pendiente. Suite actual: 17 aprobadas, cero fallidas, cero omitidas. Detalles en docs/evidencia-maestro.md.
+
+La entrega D continúa pendiente de grabación. El alcance aprobado incluye RF-11 a RF-16: documentos bilingües y Excel están comprobados localmente; extracción semántica, incorporación de PDF y conversación IA siguen pendientes. Gemma queda apartado por decisión de Dirk. Estimación orientativa del alcance completo: 70%, basada en recorrido nominal validado y estas integraciones pendientes.

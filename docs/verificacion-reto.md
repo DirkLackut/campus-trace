@@ -7,11 +7,11 @@ Revisión del 10 de diciembre de 2026. Se contrastó el PDF original de Download
 | Regla del brief | Evidencia disponible | Estado |
 |---|---|---|
 | Unos diez candidatos de ejemplo | TC-001 a TC-010 y diez CV ficticios completos | Preparado y comprobado localmente |
-| Recorrerlos uno por uno con Loop | Nodo expediente del Flow nativo | Compilado; falta traza real |
+| Recorrerlos uno por uno con Loop | Nodo expediente del Flow nativo | Diez iteraciones reales comprobadas |
 | Comprobar promedio, año y habilidades | Script evaluar y pruebas de precedencia | Comprobado con respuestas controladas |
-| Agente que lea cada resumen e identifique habilidades | Nodo lectura con modelo provisional gpt-4.1-mini-2025-04-14 | Falta comprobar respuesta real en Community |
-| Elaborar preselección | Resultado por ID y conciliación; referencia de seis preselecciones | Falta contrastar la salida real |
-| Cada ejecución termina en 24 horas como máximo | Diseño breve, sin esperar respuestas durante varios días | Falta medir ejecución |
+| Agente que lea cada resumen e identifique habilidades | Nodo lectura con modelo provisional gpt-4.1-mini-2025-04-14 | Diez respuestas reales revisadas |
+| Elaborar preselección | Resultado por ID y conciliación; referencia de seis preselecciones | Balance adaptado 6/2/2 comprobado |
+| Cada ejecución termina en 24 horas como máximo | Diseño breve, sin esperar respuestas durante varios días | 92,389 segundos en la muestra |
 | Gestionar errores | Bloqueo y recuperación en prototipo | Falta ruta explícita y recuperación por ID en Maestro |
 | Video de principio a fin, nombre de cuenta visible y datos ficticios explicados | Guion documentado | Pendiente de grabación |
 
@@ -35,3 +35,9 @@ Para mostrar el estado de la cuenta basta una captura de la licencia y los consu
 ## Fecha de entrega
 
 Hay fechas diferentes en los materiales. El PDF original dice 22 de noviembre de 2026. El correo aportado indica 12 de diciembre a las 17:59, hora de Nicaragua. La cabecera del evento oficial muestra 12 de diciembre a las 23:59 UTC, equivalente a las 17:59 locales, mientras que su texto conserva una fecha anterior. El formulario no pudo verificarse con la herramienta de lectura web. Conviene confirmar el cierre vigente en el propio formulario antes de enviar. [Evento oficial](https://community.uipath.com/events/details/uipath-global-student-developer-presents-automate-campus-quest/)
+
+## Evidencia real del 10 de diciembre
+
+La prueba #4 terminó en Maestro Automate con diez lecturas y evaluaciones en 92,389 segundos. El contraste de respuestas reales adaptadas dio seis preselecciones, dos revisiones y dos fuera, sin discrepancias. Esto acredita el recorrido nominal y el límite temporal para esta muestra. [Método, archivos y límites](evidencia-maestro.md).
+
+La gestión de errores del Flow, la grabación y las integraciones ampliadas permanecen pendientes. El acceso y el saldo Community fueron mostrados por Dirk; no se midió el consumo de esta ejecución.
