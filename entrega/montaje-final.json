@@ -180,7 +180,7 @@
       ]
     }
   ],
-  "status": "Owner approved both final videos; English Google Drive guest access and initial playback verified; Spanish public link and submission pending",
+  "status": "Owner approved and published both final videos; Google Drive guest access and initial playback verified for both; owner will complete and submit the form",
   "publicVideos": {
     "en": {
       "url": "https://drive.google.com/file/d/17xUxlMVzZCvrkG4FuGDSTmWNF97LV8Jt/view?usp=drive_link",
@@ -188,7 +188,12 @@
       "verification": "Guest access without signing in; filename Campus-Trace-final-en.mp4; player duration 2:55; playback observed through 0:05 with English subtitles",
       "limits": "Full remote playback and remote hash not checked"
     },
-    "es": null
+    "es": {
+      "url": "https://drive.google.com/file/d/1uMX4mIl2h0wd8NTesDHdBwfWrpwtC8jw/view?usp=drive_link",
+      "verifiedDate": "2026-12-11",
+      "verification": "Guest access without signing in; filename Campus-Trace-final-es.mp4; player duration 2:55; playback observed through 0:15 with Spanish subtitles",
+      "limits": "Full remote playback and remote hash not checked"
+    }
   },
   "verification": {
     "qa": {

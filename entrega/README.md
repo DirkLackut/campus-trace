@@ -7,9 +7,9 @@
 | Español · Laura · subtítulos ES | `Campus-Trace-final-es.mp4` | 2:55.00 |
 | Inglés · Zira · subtítulos EN | `Campus-Trace-final-en.mp4` | 2:55.00 |
 
-**[Video final inglés en Google Drive · 2:55](https://drive.google.com/file/d/17xUxlMVzZCvrkG4FuGDSTmWNF97LV8Jt/view?usp=drive_link).** Este es el enlace recomendado para el campo de video del formulario. El enlace público español está pendiente de recibir.
+**[Video final inglés en Google Drive · 2:55](https://drive.google.com/file/d/17xUxlMVzZCvrkG4FuGDSTmWNF97LV8Jt/view?usp=drive_link).** Este es el enlace recomendado para el campo de video del formulario. **[Video final español · 2:55](https://drive.google.com/file/d/1uMX4mIl2h0wd8NTesDHdBwfWrpwtC8jw/view?usp=drive_link)** disponible como alternativa.
 
-Comprobado el 11 de diciembre de 2026 sin iniciar sesión: nombre Campus-Trace-final-en.mp4, duración visible 2:55 y reproducción hasta 0:05 con subtítulos ingleses. No se comprobó toda la reproducción remota ni el hash del archivo remoto.
+Comprobado el 11 de diciembre de 2026 sin iniciar sesión: nombres Campus-Trace-final-en.mp4 y Campus-Trace-final-es.mp4, duración visible 2:55 en ambos y reproducción hasta 0:05 (EN) y 0:15 (ES), con subtítulos en el idioma correspondiente. No se comprobó toda la reproducción remota ni el hash de los archivos remotos.
 
 Ambos: 1080p, 30 fps, música instrumental original baja, logo animado al inicio/final, ejecución completa de Maestro, app, PDF y asistente reales. Los subtítulos están incorporados a la imagen; los SRT y guiones se guardan por separado. Metadatos y SHA-256 locales en montaje-final.json. MP4 locales ignorados por Git. Sus nombres no son enlaces de descarga en GitHub.
 
