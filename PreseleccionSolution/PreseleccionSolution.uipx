@@ -1,12 +1,17 @@
 {
   "DocVersion": "1.0.0",
   "StudioMinVersion": "2025.10.0",
-  "SolutionId": "0cf740e6-1cff-4b84-905b-2149577e114a",
+  "SolutionId": "07c74ce6-6a59-4c78-fc46-08df56b81be6",
   "Projects": [
     {
       "Type": "Flow",
       "ProjectRelativePath": "Preseleccion/project.uiproj",
       "Id": "bd5181e3-4568-42ad-b597-f471dca31bb2"
+    },
+    {
+      "Type": "Flow",
+      "ProjectRelativePath": "AsistenteDocumental/project.uiproj",
+      "Id": "63d19d0d-62d3-483a-af67-f48be54140c6"
     }
   ]
 }

@@ -1,0 +1,13 @@
+Traza Campus: un flujo de preselección para prácticas profesionales basado en evidencia.
+
+Desarrollado con UiPath Maestro Automate, edición Community. Esta es mi cuenta de Community. Los diez candidatos y sus currículos son ficticios.
+
+La vacante exige un promedio mínimo de ochenta sobre cien, egreso en dos mil veintiséis y evidencia de uso personal de SQL. Un bucle secuencial procesa a cada candidato. El agente de inteligencia artificial lee el resumen del currículo y extrae evidencia de SQL con una cita exacta. Las reglas explícitas comprueban los criterios académicos y calculan el resultado. La evidencia de SQL ausente o ambigua pasa a revisión humana cuando se cumplen los criterios académicos. La grabación muestra la ejecución real de Maestro, no la simulación visual de la aplicación complementaria.
+
+Aquí, la vista se centra en el progreso de la ejecución en vivo. El agente interpreta el currículo. El flujo aplica los criterios por separado y conserva el identificador del candidato y la evidencia. Un error técnico se registra sin considerarlo un incumplimiento de los requisitos del candidato.
+
+Los resultados válidos se conservan. El flujo puede reintentar una vez el procesamiento de los candidatos que faltan. Después comprueba que no haya identificadores ausentes o duplicados antes de cerrar. Los casos que requieren revisión permanecen en el registro con sus motivos. Esto mantiene completo el lote y permite explicar cada resultado.
+
+Esta ejecución terminó con diez resultados: seis preseleccionados, dos que requieren revisión y dos fuera de criterio. La candidata número diez tiene un promedio de setenta y ocho y no presenta evidencia de SQL, por lo que se conservan ambos motivos. Los resultados finales se copiaron directamente de esta instancia y se contrastaron con la referencia de pruebas.
+
+Cada expediente conserva un resultado, un motivo y evidencia rastreable.

@@ -1,0 +1,61 @@
+{
+  "duration": 176,
+  "rawFile": "tmp/video/2026-12-11 19-15-10.mp4",
+  "rawRunStartSeconds": 27,
+  "rawRunEndSeconds": 111,
+  "continuousExecutionFootage": [
+    14,
+    143
+  ],
+  "voice": "Microsoft Zira Desktop (local synthesis)",
+  "counts": {
+    "preseleccion": 6,
+    "revision": 2,
+    "fuera": 2
+  },
+  "parts": [
+    {
+      "id": "intro",
+      "duration": 6
+    },
+    {
+      "id": "cuenta",
+      "start": 3,
+      "duration": 11
+    },
+    {
+      "id": "ejecucion-a",
+      "start": 14,
+      "duration": 66
+    },
+    {
+      "id": "progreso",
+      "start": 80,
+      "duration": 25
+    },
+    {
+      "id": "ejecucion-b",
+      "start": 105,
+      "duration": 38
+    },
+    {
+      "id": "resultado",
+      "start": 225,
+      "duration": 24
+    },
+    {
+      "id": "cierre",
+      "duration": 6
+    }
+  ],
+  "archivo": "Campus-Trace-demo-en.mp4",
+  "duracionContenedorSegundos": 176.02,
+  "resolucion": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "bytes": 5533791,
+  "sha256": "75323ce5d5f076e64a51a883a2170ce861fad5643caa4707bb084baf0c49742a",
+  "estado": "Pendiente de aprobación del propietario y publicación externa"
+}

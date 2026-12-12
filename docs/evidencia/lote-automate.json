@@ -1,0 +1,135 @@
+{
+  "entrada": [
+    {
+      "id": "TC-001",
+      "promedio": 91,
+      "egreso": 2026,
+      "resumen": "Construí consultas SQL para analizar ventas."
+    },
+    {
+      "id": "TC-002",
+      "promedio": 86,
+      "egreso": 2026,
+      "resumen": "Automaticé consultas SQL y reportes semanales."
+    },
+    {
+      "id": "TC-003",
+      "promedio": 92,
+      "egreso": 2026,
+      "resumen": "Escribí SQL para agrupar series de tiempo."
+    },
+    {
+      "id": "TC-004",
+      "promedio": 88,
+      "egreso": 2026,
+      "resumen": "Preparé reportes de inventario en Excel."
+    },
+    {
+      "id": "TC-005",
+      "promedio": 95,
+      "egreso": 2025,
+      "resumen": "Consulté inventarios con SQL."
+    },
+    {
+      "id": "TC-006",
+      "promedio": 80,
+      "egreso": 2026,
+      "resumen": "Usé SQL para conciliar movimientos."
+    },
+    {
+      "id": "TC-007",
+      "promedio": 89,
+      "egreso": 2026,
+      "resumen": "Validé reportes con consultas SQL."
+    },
+    {
+      "id": "TC-008",
+      "promedio": 87,
+      "egreso": 2026,
+      "resumen": "Acompañé al equipo durante una migración SQL."
+    },
+    {
+      "id": "TC-009",
+      "promedio": 93,
+      "egreso": 2026,
+      "resumen": "Desarrollé un tablero con consultas SQL."
+    },
+    {
+      "id": "TC-010",
+      "promedio": 78,
+      "egreso": 2026,
+      "resumen": "Preparé hojas de cálculo para control de calidad."
+    }
+  ],
+  "salida": [
+    {
+      "id": "TC-001",
+      "estado": "preseleccion",
+      "motivos": [],
+      "evidencia": "Construí consultas SQL para analizar ventas."
+    },
+    {
+      "id": "TC-002",
+      "estado": "preseleccion",
+      "motivos": [],
+      "evidencia": "Automaticé consultas SQL y reportes semanales."
+    },
+    {
+      "id": "TC-003",
+      "estado": "preseleccion",
+      "motivos": [],
+      "evidencia": "Escribí SQL para agrupar series de tiempo."
+    },
+    {
+      "id": "TC-004",
+      "estado": "revision",
+      "motivos": [
+        "sql_ausente"
+      ],
+      "evidencia": null
+    },
+    {
+      "id": "TC-005",
+      "estado": "fuera",
+      "motivos": [
+        "egreso_fuera"
+      ],
+      "evidencia": "Consulté inventarios con SQL."
+    },
+    {
+      "id": "TC-006",
+      "estado": "preseleccion",
+      "motivos": [],
+      "evidencia": "Usé SQL para conciliar movimientos."
+    },
+    {
+      "id": "TC-007",
+      "estado": "preseleccion",
+      "motivos": [],
+      "evidencia": "Validé reportes con consultas SQL."
+    },
+    {
+      "id": "TC-008",
+      "estado": "revision",
+      "motivos": [
+        "sql_ambiguo"
+      ],
+      "evidencia": "Acompañé al equipo durante una migración SQL."
+    },
+    {
+      "id": "TC-009",
+      "estado": "preseleccion",
+      "motivos": [],
+      "evidencia": "Desarrollé un tablero con consultas SQL."
+    },
+    {
+      "id": "TC-010",
+      "estado": "fuera",
+      "motivos": [
+        "promedio_insuficiente",
+        "sql_ausente"
+      ],
+      "evidencia": null
+    }
+  ]
+}

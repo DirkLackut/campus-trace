@@ -1,0 +1,116 @@
+{
+  "origen": "Resultados reales copiados desde las variables finales de Maestro, ejecución #7 del 11 de diciembre de 2026",
+  "entrada": [
+    {
+      "id": "TC-001",
+      "resumen": "Construí consultas SQL para analizar ventas."
+    },
+    {
+      "id": "TC-002",
+      "resumen": "Automaticé consultas SQL y reportes semanales."
+    },
+    {
+      "id": "TC-003",
+      "resumen": "Escribí SQL para agrupar series de tiempo."
+    },
+    {
+      "id": "TC-004",
+      "resumen": "Preparé reportes de inventario en Excel."
+    },
+    {
+      "id": "TC-005",
+      "resumen": "Consulté inventarios con SQL."
+    },
+    {
+      "id": "TC-006",
+      "resumen": "Usé SQL para conciliar movimientos."
+    },
+    {
+      "id": "TC-007",
+      "resumen": "Validé reportes con consultas SQL."
+    },
+    {
+      "id": "TC-008",
+      "resumen": "Acompañé al equipo durante una migración SQL."
+    },
+    {
+      "id": "TC-009",
+      "resumen": "Desarrollé un tablero con consultas SQL."
+    },
+    {
+      "id": "TC-010",
+      "resumen": "Preparé hojas de cálculo para control de calidad."
+    }
+  ],
+  "salida": [
+    {
+      "id": "TC-001",
+      "estado": "preseleccion",
+      "motivos": [],
+      "evidencia": "Construí consultas SQL para analizar ventas."
+    },
+    {
+      "id": "TC-002",
+      "estado": "preseleccion",
+      "motivos": [],
+      "evidencia": "Automaticé consultas SQL y reportes semanales."
+    },
+    {
+      "id": "TC-003",
+      "estado": "preseleccion",
+      "motivos": [],
+      "evidencia": "Escribí SQL para agrupar series de tiempo."
+    },
+    {
+      "id": "TC-004",
+      "estado": "revision",
+      "motivos": [
+        "sql_ausente"
+      ],
+      "evidencia": null
+    },
+    {
+      "id": "TC-005",
+      "estado": "fuera",
+      "motivos": [
+        "egreso_fuera"
+      ],
+      "evidencia": "Consulté inventarios con SQL."
+    },
+    {
+      "id": "TC-006",
+      "estado": "preseleccion",
+      "motivos": [],
+      "evidencia": "Usé SQL para conciliar movimientos."
+    },
+    {
+      "id": "TC-007",
+      "estado": "preseleccion",
+      "motivos": [],
+      "evidencia": "Validé reportes con consultas SQL."
+    },
+    {
+      "id": "TC-008",
+      "estado": "revision",
+      "motivos": [
+        "sql_ambiguo"
+      ],
+      "evidencia": "Acompañé al equipo durante una migración SQL."
+    },
+    {
+      "id": "TC-009",
+      "estado": "preseleccion",
+      "motivos": [],
+      "evidencia": "Desarrollé un tablero con consultas SQL."
+    },
+    {
+      "id": "TC-010",
+      "estado": "fuera",
+      "motivos": [
+        "promedio_insuficiente",
+        "sql_ausente"
+      ],
+      "evidencia": null
+    }
+  ]
+}

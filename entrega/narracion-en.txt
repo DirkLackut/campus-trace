@@ -1,0 +1,13 @@
+Campus Trace: an evidence-based internship screening workflow.
+
+Built with UiPath Maestro Automate Community Edition. Here is my Community account. All ten candidates and their resumes are fictional.
+
+The vacancy requires an average of at least eighty out of one hundred, graduation in twenty twenty-six, and evidence of personal SQL use. A sequential loop processes each candidate. The AI agent reads the resume summary and extracts SQL evidence with an exact quote. Explicit rules check the academic criteria and calculate the outcome. Missing or ambiguous SQL evidence goes to human review when the academic criteria are met. The recording shows the real Maestro execution, not the companion app's visual simulation.
+
+Here, the view focuses on live execution progress. The agent interprets the resume. The workflow applies the criteria separately, keeping the candidate identifier and the evidence. A technical error is recorded without treating it as a candidate's failure to qualify.
+
+Valid results are preserved. The workflow can retry missing candidates once, then checks for missing or duplicate identifiers before closing. Review cases remain in the record with their reasons. This keeps the batch complete and makes each outcome explainable.
+
+This run completed with ten outcomes: six shortlisted, two requiring review, and two outside the criteria. Candidate ten has an average of seventy-eight and no SQL evidence, so both reasons are retained. The final results were copied directly from this instance and checked against the test reference.
+
+Every record keeps an outcome, a reason, and traceable evidence.

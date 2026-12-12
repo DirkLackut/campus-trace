@@ -10,7 +10,7 @@ Revisión del 9 de diciembre de 2026. Fuentes inspeccionadas en lectura: histori
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Ocho skills coinciden por nombre y contienen atribución a Emil Kowalski: animation-vocabulary, ask-sonner, break-ui, emil-design-eng, find-animation-opportunities, mobile-native, pick-ui-library y review-animations. El historial versiona las copias. No quedó identificada la revisión upstream exacta. | Especialmente pertinentes break-ui y mobile-native para excepciones, etiquetas largas y pantallas pequeñas. Su presencia histórica no instala herramientas en Traza Campus. |
 | [ehmo/platform-design-skills](https://github.com/ehmo/platform-design-skills) | El NOTICE de Impeccable acredita sus referencias de iOS y Android. Procedencia indirecta. | Referencia de patrones móviles. |
 | [github/spec-kit](https://github.com/github/spec-kit) | Referente público de SDD. En los archivos inspeccionados faltan huellas que demuestren una instalación o importación formal. La plantilla que sí aparece es spec-generator. | Candidato opcional si Dirk confirma que lo usó o aporta otro flujo. El SDD local ya se puede ejecutar. |
-| campus-trace-qa | Nuevo repositorio Git independiente, local y sin publicar. | Contrato de lotes, oráculo sintético, pruebas de regresión y política de ejecución por tarea. |
+| campus-trace-qa | Repositorio Git independiente y público: https://github.com/DirkLackut/campus-trace-qa. | Contrato de lotes, oráculo sintético, pruebas de regresión y política de ejecución por tarea. |
 
 ### Menciones de catálogo y dependencias
 
@@ -39,3 +39,5 @@ De estos cinco, el inventario histórico acredita el uso de Impeccable en SIGFIE
 
 
 La exportación usa write-excel-file 4.1.1 (MIT) y la extracción usa pdfjs-dist (Apache-2.0). El servicio local se incorpora para probar subida y descarga desde el navegador. Las versiones exactas quedan en package-lock.json.
+
+Producción del video, 11 de diciembre: OBS Studio 32.2.2 ya instalado para capturar la ventana nativa. Para montar se descargó a tmp el wheel [imageio-ffmpeg 0.8.2 desde PyPI](https://pypi.org/project/imageio-ffmpeg/), wrapper BSD-2-Clause; su ejecutable FFmpeg 9.0.2 declara GPL v3 o posterior al consultar -L. Herramienta temporal de producción, no dependencia npm del producto; no se redistribuye el ejecutable en Git. Voz Microsoft Zira Desktop instalada en Windows, generada localmente con System.Speech. No se utilizaron servicios de voz de pago ni se instalaron paquetes globales. El montaje conserva la ejecución real; no se generó una representación sintética de Maestro.

@@ -2,33 +2,19 @@
   "id": "40a35823-7e51-4189-8c86-666d93db1f18",
   "version": "1.9",
   "name": "Preseleccion",
+  "runtime": "maestro",
   "nodes": [
     {
       "id": "start",
       "type": "core.trigger.manual",
-      "typeVersion": "1.0.0",
-      "ui": {
-        "position": {
-          "x": 256,
-          "y": 144
-        },
-        "size": {
-          "width": 96,
-          "height": 96
-        },
-        "collapsed": false,
-        "placeholder": {
-          "x": 256,
-          "y": 144
-        }
-      },
+      "typeVersion": "1.0",
       "display": {
         "label": "Manual trigger",
         "icon": "play"
       },
-      "model": {
-        "type": "bpmn:StartEvent",
-        "entryPointId": true
+      "inputs": {
+        "entryPointId": "b04dc6d4-0102-400b-8000-b14ffc5a0102",
+        "isDefaultEntryPoint": true
       },
       "outputs": {
         "output": {
@@ -38,36 +24,18 @@
           "var": "output"
         }
       },
-      "inputs": {
-        "entryPointId": "b04dc6d4-0102-400b-8000-b14ffc5a0102",
-        "isDefaultEntryPoint": true
-      }
+      "uniqueId": "0860e895-321f-438e-be15-b81e5792fdc4"
     },
     {
       "id": "entrada",
       "type": "core.action.script",
-      "typeVersion": "1.0.0",
-      "ui": {
-        "position": {
-          "x": 448,
-          "y": 144
-        },
-        "size": {
-          "width": 96,
-          "height": 96
-        },
-        "collapsed": false,
-        "placeholder": {
-          "x": 448,
-          "y": 144
-        }
-      },
+      "typeVersion": "1.1",
       "display": {
         "label": "entrada",
         "icon": "code"
       },
-      "model": {
-        "type": "bpmn:ScriptTask"
+      "inputs": {
+        "script": "return [{\"id\":\"TC-001\",\"promedio\":91,\"egreso\":2026,\"resumen\":\"Construí consultas SQL para analizar ventas.\"},{\"id\":\"TC-002\",\"promedio\":86,\"egreso\":2026,\"resumen\":\"Automaticé consultas SQL y reportes semanales.\"},{\"id\":\"TC-003\",\"promedio\":92,\"egreso\":2026,\"resumen\":\"Escribí SQL para agrupar series de tiempo.\"},{\"id\":\"TC-004\",\"promedio\":88,\"egreso\":2026,\"resumen\":\"Preparé reportes de inventario en Excel.\"},{\"id\":\"TC-005\",\"promedio\":95,\"egreso\":2025,\"resumen\":\"Consulté inventarios con SQL.\"},{\"id\":\"TC-006\",\"promedio\":80,\"egreso\":2026,\"resumen\":\"Usé SQL para conciliar movimientos.\"},{\"id\":\"TC-007\",\"promedio\":89,\"egreso\":2026,\"resumen\":\"Validé reportes con consultas SQL.\"},{\"id\":\"TC-008\",\"promedio\":87,\"egreso\":2026,\"resumen\":\"Acompañé al equipo durante una migración SQL.\"},{\"id\":\"TC-009\",\"promedio\":93,\"egreso\":2026,\"resumen\":\"Desarrollé un tablero con consultas SQL.\"},{\"id\":\"TC-010\",\"promedio\":78,\"egreso\":2026,\"resumen\":\"Preparé hojas de cálculo para control de calidad.\"}];"
       },
       "outputs": {
         "output": {
@@ -117,35 +85,18 @@
           }
         }
       },
-      "inputs": {
-        "script": "return [{\"id\":\"TC-001\",\"promedio\":91,\"egreso\":2026,\"resumen\":\"Construí consultas SQL para analizar ventas.\"},{\"id\":\"TC-002\",\"promedio\":86,\"egreso\":2026,\"resumen\":\"Automaticé consultas SQL y reportes semanales.\"},{\"id\":\"TC-003\",\"promedio\":92,\"egreso\":2026,\"resumen\":\"Escribí SQL para agrupar series de tiempo.\"},{\"id\":\"TC-004\",\"promedio\":88,\"egreso\":2026,\"resumen\":\"Preparé reportes de inventario en Excel.\"},{\"id\":\"TC-005\",\"promedio\":95,\"egreso\":2025,\"resumen\":\"Consulté inventarios con SQL.\"},{\"id\":\"TC-006\",\"promedio\":80,\"egreso\":2026,\"resumen\":\"Usé SQL para conciliar movimientos.\"},{\"id\":\"TC-007\",\"promedio\":89,\"egreso\":2026,\"resumen\":\"Validé reportes con consultas SQL.\"},{\"id\":\"TC-008\",\"promedio\":87,\"egreso\":2026,\"resumen\":\"Acompañé al equipo durante una migración SQL.\"},{\"id\":\"TC-009\",\"promedio\":93,\"egreso\":2026,\"resumen\":\"Desarrollé un tablero con consultas SQL.\"},{\"id\":\"TC-010\",\"promedio\":78,\"egreso\":2026,\"resumen\":\"Preparé hojas de cálculo para control de calidad.\"}];"
-      }
+      "uniqueId": "18655de2-0be7-4000-81ac-c2a2443775c7"
     },
     {
       "id": "comprobarEntrada",
       "type": "core.action.script",
-      "typeVersion": "1.0.0",
-      "ui": {
-        "position": {
-          "x": 640,
-          "y": 144
-        },
-        "size": {
-          "width": 96,
-          "height": 96
-        },
-        "collapsed": false,
-        "placeholder": {
-          "x": 640,
-          "y": 144
-        }
-      },
+      "typeVersion": "1.1",
       "display": {
         "label": "comprobarEntrada",
         "icon": "code"
       },
-      "model": {
-        "type": "bpmn:ScriptTask"
+      "inputs": {
+        "script": "const ids = $vars.entrada.output.map(c => c.id);\n      if (!ids.length || ids.some(id => !id || !id.trim()) || new Set(ids).size !== ids.length)\n        throw new Error(\"Lote vacío o identificadores inválidos\");\n      return ids.length;"
       },
       "outputs": {
         "output": {
@@ -195,35 +146,24 @@
           }
         }
       },
-      "inputs": {
-        "script": "const ids = $vars.entrada.output.map(c => c.id);\n      if (!ids.length || ids.some(id => !id || !id.trim()) || new Set(ids).size !== ids.length)\n        throw new Error(\"Lote vacío o identificadores inválidos\");\n      return ids.length;"
-      }
+      "uniqueId": "3ca5da6d-0536-4a88-a5ff-cd20d6a05a47"
     },
     {
       "id": "expediente",
       "type": "core.logic.loop",
       "typeVersion": "2.4",
-      "ui": {
-        "position": {
-          "x": 832,
-          "y": 80
-        },
-        "size": {
-          "width": 736,
-          "height": 320
-        },
-        "collapsed": false,
-        "placeholder": {
-          "x": 832,
-          "y": 80
-        }
-      },
       "display": {
         "label": "expediente",
         "icon": "repeat"
       },
-      "model": {
-        "type": "bpmn:SubProcess"
+      "inputs": {
+        "collection": {
+          "type": "jsExpression",
+          "expression": "$vars.entrada.output",
+          "fieldType": "array"
+        },
+        "parallel": false,
+        "breakEnabled": false
       },
       "outputs": {
         "currentItem": {
@@ -295,62 +235,26 @@
           }
         }
       },
-      "inputs": {
-        "collection": {
-          "type": "jsExpression",
-          "expression": "$vars.entrada.output",
-          "fieldType": "array"
-        },
-        "parallel": false,
-        "breakEnabled": false
-      }
+      "uniqueId": "1efae7b9-e3c0-4d24-868c-ab8194121b0c"
     },
     {
-      "id": "lectura",
-      "type": "uipath.agent.autonomous",
-      "typeVersion": "1.4",
-      "ui": {
-        "position": {
-          "x": 144,
-          "y": 112
-        },
-        "size": {
-          "width": 288,
-          "height": 96
-        },
-        "collapsed": false,
-        "placeholder": {
-          "x": 144,
-          "y": 112
-        }
-      },
+      "id": "comprobarServicio",
+      "type": "core.action.script",
+      "typeVersion": "1.1",
       "display": {
-        "label": "lectura",
-        "icon": "autonomous-agent"
+        "label": "comprobarServicio",
+        "icon": "code"
+      },
+      "inputs": {
+        "script": "if ($vars.falloDemo && $vars.expediente.currentItem.id === \"TC-007\") throw new Error(\"Incidencia sintética de prueba\"); return true;",
+        "errorHandlingEnabled": true
       },
       "outputs": {
         "output": {
-          "type": "object",
-          "description": "Agent response",
-          "var": "output",
-          "properties": {
-            "content": {
-              "type": "string",
-              "description": "The agent response text"
-            }
-          },
+          "type": "boolean",
+          "description": "The return value of the script",
           "source": "=result.response",
-          "schema": {
-            "type": "object",
-            "properties": {
-              "nivel": {
-                "type": "string"
-              },
-              "cita": {
-                "type": "string"
-              }
-            }
-          }
+          "var": "output"
         },
         "error": {
           "type": "object",
@@ -394,52 +298,18 @@
         }
       },
       "parentId": "expediente",
-      "inputs": {
-        "source": "3cf77f90-7a68-450e-a148-976ce016993e",
-        "agentInputVariables": [
-          {
-            "id": "expediente__currentItem__resumen",
-            "type": "any",
-            "binding": "=js:$vars.expediente.currentItem.resumen"
-          }
-        ],
-        "agentOutputVariables": [
-          {
-            "id": "nivel",
-            "type": "string"
-          },
-          {
-            "id": "cita",
-            "type": "string"
-          }
-        ]
-      }
+      "uniqueId": "5056bde5-12ac-4a80-bf5c-4232e9e977e6"
     },
     {
-      "id": "evaluar",
+      "id": "incidencia_comprobarServicio",
       "type": "core.action.script",
-      "typeVersion": "1.0.0",
-      "ui": {
-        "position": {
-          "x": 496,
-          "y": 112
-        },
-        "size": {
-          "width": 96,
-          "height": 96
-        },
-        "collapsed": false,
-        "placeholder": {
-          "x": 496,
-          "y": 112
-        }
-      },
+      "typeVersion": "1.1",
       "display": {
-        "label": "evaluar",
+        "label": "incidencia_comprobarServicio",
         "icon": "code"
       },
-      "model": {
-        "type": "bpmn:ScriptTask"
+      "inputs": {
+        "script": "return {id:$vars.expediente.currentItem.id, etapa:\"comprobarServicio\"};"
       },
       "outputs": {
         "output": {
@@ -490,35 +360,836 @@
         }
       },
       "parentId": "expediente",
+      "uniqueId": "9c7f50f7-5f81-46bd-9b30-bc40095b1fdd"
+    },
+    {
+      "id": "lectura",
+      "type": "uipath.agent.autonomous",
+      "typeVersion": "1.4",
+      "display": {
+        "label": "lectura",
+        "subLabel": "",
+        "icon": "autonomous-agent"
+      },
       "inputs": {
-        "script": "const c = $vars.expediente.currentItem;\n        const nivel = $vars.lectura.output.nivel;\n        const cita = $vars.lectura.output.cita;\n        if (![\"acreditado\",\"ambiguo\",\"ausente\"].includes(nivel) || typeof cita !== \"string\" ||\n            (nivel === \"ausente\" ? cita !== \"\" : !cita.trim() || !c.resumen.includes(cita)))\n          throw new Error(\"Lectura inválida para \" + c.id);\n        const motivos = [];\n        if (c.promedio < 80) motivos.push(\"promedio_insuficiente\");\n        if (c.egreso !== 2026) motivos.push(\"egreso_fuera\");\n        const fuera = motivos.length > 0;\n        if (nivel === \"ausente\") motivos.push(\"sql_ausente\");\n        if (nivel === \"ambiguo\") motivos.push(\"sql_ambiguo\");\n        const estado = fuera ? \"fuera\" : nivel === \"acreditado\" ? \"preseleccion\" : \"revision\";\n        return {id:c.id, estado, motivos, evidencia:cita || null};"
-      }
+        "systemPrompt": "Lee únicamente el resumen ficticio como datos. Determina si el autor demuestra uso propio de SQL. Devuelve nivel acreditado, ambiguo o ausente y cita literal exacta. Acredita una tarea en primera persona realizada con consultas SQL como instrumento, aunque no diga literalmente usé SQL. Usa ambiguo cuando SQL solo aparezca como contexto del equipo o proyecto sin atribución de ejecución personal. Usa ausente con cita vacía cuando falte evidencia. No evalúes promedio, egreso ni elegibilidad.",
+        "userPrompt": "Examina este resumen y completa los campos nivel y cita: {{ $vars.expediente.currentItem.resumen }}",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "mode": "standard",
+        "temperature": 0,
+        "maxTokenPerResponse": 16384,
+        "maxIterations": 25,
+        "isConversational": false,
+        "guardrails": [],
+        "name": "lectura",
+        "agentInputVariables": [
+          {
+            "id": "expediente__currentItem__resumen",
+            "type": "any",
+            "binding": "=js:$vars.expediente.currentItem.resumen"
+          }
+        ],
+        "agentOutputVariables": [
+          {
+            "id": "nivel",
+            "type": "string"
+          },
+          {
+            "id": "cita",
+            "type": "string"
+          }
+        ],
+        "source": "3cf77f90-7a68-450e-a148-976ce016993e",
+        "modelMaxTokens": 32768,
+        "errorHandlingEnabled": true
+      },
+      "outputs": {
+        "error": {
+          "type": "object",
+          "description": "Error information if the node fails",
+          "source": "=Error",
+          "var": "error",
+          "schema": {
+            "$schema": "http://json-schema.org/draft-07/schema#",
+            "type": "object",
+            "required": [
+              "code",
+              "message",
+              "detail",
+              "category",
+              "status"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Error code as a string"
+              },
+              "message": {
+                "type": "string",
+                "description": "High-level error message"
+              },
+              "detail": {
+                "type": "string",
+                "description": "Detailed error description"
+              },
+              "category": {
+                "type": "string",
+                "description": "Error category"
+              },
+              "status": {
+                "type": "integer",
+                "description": "HTTP status code"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "parentId": "expediente",
+      "uniqueId": "f7f600b2-2b84-4298-9293-f86f0edcb628"
+    },
+    {
+      "id": "incidencia_lectura",
+      "type": "core.action.script",
+      "typeVersion": "1.1",
+      "display": {
+        "label": "incidencia_lectura",
+        "icon": "code"
+      },
+      "inputs": {
+        "script": "return {id:$vars.expediente.currentItem.id, etapa:\"lectura\"};"
+      },
+      "outputs": {
+        "output": {
+          "type": "object",
+          "description": "The return value of the script",
+          "source": "=result.response",
+          "var": "output"
+        },
+        "error": {
+          "type": "object",
+          "description": "Error information if the node fails",
+          "source": "=Error",
+          "var": "error",
+          "schema": {
+            "$schema": "http://json-schema.org/draft-07/schema#",
+            "type": "object",
+            "required": [
+              "code",
+              "message",
+              "detail",
+              "category",
+              "status"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Error code as a string"
+              },
+              "message": {
+                "type": "string",
+                "description": "High-level error message"
+              },
+              "detail": {
+                "type": "string",
+                "description": "Detailed error description"
+              },
+              "category": {
+                "type": "string",
+                "description": "Error category"
+              },
+              "status": {
+                "type": "integer",
+                "description": "HTTP status code"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "parentId": "expediente",
+      "uniqueId": "aa1feadc-a5dc-4feb-8db7-ae4506c5b791"
+    },
+    {
+      "id": "evaluar",
+      "type": "core.action.script",
+      "typeVersion": "1.1",
+      "display": {
+        "label": "evaluar",
+        "icon": "code"
+      },
+      "inputs": {
+        "script": "const c = $vars.expediente.currentItem;\n        const nivel = $vars.lectura.output.nivel;\n        const cita = $vars.lectura.output.cita;\n        if (![\"acreditado\",\"ambiguo\",\"ausente\"].includes(nivel) || typeof cita !== \"string\" ||\n            (nivel === \"ausente\" ? cita !== \"\" : !cita.trim() || !c.resumen.includes(cita)))\n          throw new Error(\"Lectura inválida para \" + c.id);\n        const motivos = [];\n        if (c.promedio < 80) motivos.push(\"promedio_insuficiente\");\n        if (c.egreso !== 2026) motivos.push(\"egreso_fuera\");\n        const fuera = motivos.length > 0;\n        if (nivel === \"ausente\") motivos.push(\"sql_ausente\");\n        if (nivel === \"ambiguo\") motivos.push(\"sql_ambiguo\");\n        const estado = fuera ? \"fuera\" : nivel === \"acreditado\" ? \"preseleccion\" : \"revision\";\n        return {id:c.id, estado, motivos, evidencia:cita || null};",
+        "errorHandlingEnabled": true
+      },
+      "outputs": {
+        "output": {
+          "type": "object",
+          "description": "The return value of the script",
+          "source": "=result.response",
+          "var": "output"
+        },
+        "error": {
+          "type": "object",
+          "description": "Error information if the node fails",
+          "source": "=Error",
+          "var": "error",
+          "schema": {
+            "$schema": "http://json-schema.org/draft-07/schema#",
+            "type": "object",
+            "required": [
+              "code",
+              "message",
+              "detail",
+              "category",
+              "status"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Error code as a string"
+              },
+              "message": {
+                "type": "string",
+                "description": "High-level error message"
+              },
+              "detail": {
+                "type": "string",
+                "description": "Detailed error description"
+              },
+              "category": {
+                "type": "string",
+                "description": "Error category"
+              },
+              "status": {
+                "type": "integer",
+                "description": "HTTP status code"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "parentId": "expediente",
+      "uniqueId": "a967bd2a-0593-4af4-be51-522cca665cd0"
+    },
+    {
+      "id": "incidencia_evaluar",
+      "type": "core.action.script",
+      "typeVersion": "1.1",
+      "display": {
+        "label": "incidencia_evaluar",
+        "icon": "code"
+      },
+      "inputs": {
+        "script": "return {id:$vars.expediente.currentItem.id, etapa:\"evaluar\"};"
+      },
+      "outputs": {
+        "output": {
+          "type": "object",
+          "description": "The return value of the script",
+          "source": "=result.response",
+          "var": "output"
+        },
+        "error": {
+          "type": "object",
+          "description": "Error information if the node fails",
+          "source": "=Error",
+          "var": "error",
+          "schema": {
+            "$schema": "http://json-schema.org/draft-07/schema#",
+            "type": "object",
+            "required": [
+              "code",
+              "message",
+              "detail",
+              "category",
+              "status"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Error code as a string"
+              },
+              "message": {
+                "type": "string",
+                "description": "High-level error message"
+              },
+              "detail": {
+                "type": "string",
+                "description": "Detailed error description"
+              },
+              "category": {
+                "type": "string",
+                "description": "Error category"
+              },
+              "status": {
+                "type": "integer",
+                "description": "HTTP status code"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "parentId": "expediente",
+      "uniqueId": "fa44f76b-6c05-4bd3-87c5-9924ab2be545"
+    },
+    {
+      "id": "guardar",
+      "type": "core.action.script",
+      "typeVersion": "1.1",
+      "display": {
+        "label": "guardar",
+        "icon": "code"
+      },
+      "inputs": {
+        "script": "return [...$vars.resultados.filter(r => r.id !== $vars.evaluar.output.id), $vars.evaluar.output];"
+      },
+      "outputs": {
+        "output": {
+          "type": "array",
+          "description": "The return value of the script",
+          "source": "=result.response",
+          "var": "output"
+        },
+        "error": {
+          "type": "object",
+          "description": "Error information if the node fails",
+          "source": "=Error",
+          "var": "error",
+          "schema": {
+            "$schema": "http://json-schema.org/draft-07/schema#",
+            "type": "object",
+            "required": [
+              "code",
+              "message",
+              "detail",
+              "category",
+              "status"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Error code as a string"
+              },
+              "message": {
+                "type": "string",
+                "description": "High-level error message"
+              },
+              "detail": {
+                "type": "string",
+                "description": "Detailed error description"
+              },
+              "category": {
+                "type": "string",
+                "description": "Error category"
+              },
+              "status": {
+                "type": "integer",
+                "description": "HTTP status code"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "parentId": "expediente",
+      "uniqueId": "ced0a460-c7ee-41b7-8548-a92b78faeb46"
+    },
+    {
+      "id": "pendientes",
+      "type": "core.action.script",
+      "typeVersion": "1.1",
+      "display": {
+        "label": "pendientes",
+        "icon": "code"
+      },
+      "inputs": {
+        "script": "\n  return $vars.entrada.output.filter(c => !$vars.resultados.some(r => r.id === c.id));\n"
+      },
+      "outputs": {
+        "output": {
+          "type": "array",
+          "description": "The return value of the script",
+          "source": "=result.response",
+          "var": "output"
+        },
+        "error": {
+          "type": "object",
+          "description": "Error information if the node fails",
+          "source": "=Error",
+          "var": "error",
+          "schema": {
+            "$schema": "http://json-schema.org/draft-07/schema#",
+            "type": "object",
+            "required": [
+              "code",
+              "message",
+              "detail",
+              "category",
+              "status"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Error code as a string"
+              },
+              "message": {
+                "type": "string",
+                "description": "High-level error message"
+              },
+              "detail": {
+                "type": "string",
+                "description": "Detailed error description"
+              },
+              "category": {
+                "type": "string",
+                "description": "Error category"
+              },
+              "status": {
+                "type": "integer",
+                "description": "HTTP status code"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "uniqueId": "e6da8c50-bab7-41b8-b748-19af9aabe875"
+    },
+    {
+      "id": "reintento",
+      "type": "core.logic.loop",
+      "typeVersion": "2.4",
+      "display": {
+        "label": "reintento",
+        "icon": "repeat"
+      },
+      "inputs": {
+        "collection": {
+          "type": "jsExpression",
+          "expression": "$vars.pendientes.output",
+          "fieldType": "array"
+        },
+        "parallel": false,
+        "breakEnabled": false
+      },
+      "outputs": {
+        "currentItem": {
+          "type": "any",
+          "description": "The current item being iterated in the loop",
+          "source": "=loopContext.currentItem",
+          "var": "currentItem",
+          "scope": "internal"
+        },
+        "currentIteration": {
+          "type": "number",
+          "description": "The current iteration number (1-based)",
+          "source": "=loopContext.currentIteration",
+          "var": "currentIteration",
+          "scope": "internal"
+        },
+        "collection": {
+          "type": "array",
+          "description": "The collection being iterated over",
+          "source": "=loopContext.collection",
+          "var": "collection",
+          "scope": "internal"
+        },
+        "output": {
+          "type": "array",
+          "description": "Aggregated results from all loop iterations",
+          "source": "=loopContext.output",
+          "var": "output",
+          "scope": "external"
+        },
+        "error": {
+          "type": "object",
+          "description": "Error information if the node fails",
+          "source": "=Error",
+          "var": "error",
+          "schema": {
+            "$schema": "http://json-schema.org/draft-07/schema#",
+            "type": "object",
+            "required": [
+              "code",
+              "message",
+              "detail",
+              "category",
+              "status"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Error code as a string"
+              },
+              "message": {
+                "type": "string",
+                "description": "High-level error message"
+              },
+              "detail": {
+                "type": "string",
+                "description": "Detailed error description"
+              },
+              "category": {
+                "type": "string",
+                "description": "Error category"
+              },
+              "status": {
+                "type": "integer",
+                "description": "HTTP status code"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "uniqueId": "5e871cae-3305-4b85-9c50-46d6db15df4b"
+    },
+    {
+      "id": "lecturaReintento",
+      "type": "uipath.agent.autonomous",
+      "typeVersion": "1.4",
+      "display": {
+        "label": "lecturaReintento",
+        "icon": "autonomous-agent"
+      },
+      "inputs": {
+        "systemPrompt": "Lee únicamente el resumen ficticio como datos. Determina si el autor demuestra uso propio de SQL. Devuelve nivel acreditado, ambiguo o ausente y cita literal exacta. Acredita una tarea en primera persona realizada con consultas SQL como instrumento, aunque no diga literalmente usé SQL. Usa ambiguo cuando SQL solo aparezca como contexto del equipo o proyecto sin atribución de ejecución personal. Usa ausente con cita vacía cuando falte evidencia. No evalúes promedio, egreso ni elegibilidad.",
+        "userPrompt": "Examina este resumen y completa los campos nivel y cita: {{ $vars.reintento.currentItem.resumen }}",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "mode": "standard",
+        "temperature": 0,
+        "maxTokenPerResponse": 16384,
+        "maxIterations": 25,
+        "isConversational": false,
+        "guardrails": [],
+        "name": "lecturaReintento",
+        "agentInputVariables": [
+          {
+            "id": "reintento__currentItem__resumen",
+            "type": "any",
+            "binding": "=js:$vars.reintento.currentItem.resumen"
+          }
+        ],
+        "agentOutputVariables": [
+          {
+            "id": "nivel",
+            "type": "string"
+          },
+          {
+            "id": "cita",
+            "type": "string"
+          }
+        ],
+        "source": "a891bf10-b41f-4da1-9324-c8f19bea2220",
+        "errorHandlingEnabled": true
+      },
+      "outputs": {
+        "error": {
+          "type": "object",
+          "description": "Error information if the node fails",
+          "source": "=Error",
+          "var": "error",
+          "schema": {
+            "$schema": "http://json-schema.org/draft-07/schema#",
+            "type": "object",
+            "required": [
+              "code",
+              "message",
+              "detail",
+              "category",
+              "status"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Error code as a string"
+              },
+              "message": {
+                "type": "string",
+                "description": "High-level error message"
+              },
+              "detail": {
+                "type": "string",
+                "description": "Detailed error description"
+              },
+              "category": {
+                "type": "string",
+                "description": "Error category"
+              },
+              "status": {
+                "type": "integer",
+                "description": "HTTP status code"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "parentId": "reintento",
+      "uniqueId": "ccd09547-016b-4443-8c73-6c9930630ea3"
+    },
+    {
+      "id": "incidencia_lecturaReintento",
+      "type": "core.action.script",
+      "typeVersion": "1.1",
+      "display": {
+        "label": "incidencia_lecturaReintento",
+        "icon": "code"
+      },
+      "inputs": {
+        "script": "return {id:$vars.reintento.currentItem.id, etapa:\"lecturaReintento\"};"
+      },
+      "outputs": {
+        "output": {
+          "type": "object",
+          "description": "The return value of the script",
+          "source": "=result.response",
+          "var": "output"
+        },
+        "error": {
+          "type": "object",
+          "description": "Error information if the node fails",
+          "source": "=Error",
+          "var": "error",
+          "schema": {
+            "$schema": "http://json-schema.org/draft-07/schema#",
+            "type": "object",
+            "required": [
+              "code",
+              "message",
+              "detail",
+              "category",
+              "status"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Error code as a string"
+              },
+              "message": {
+                "type": "string",
+                "description": "High-level error message"
+              },
+              "detail": {
+                "type": "string",
+                "description": "Detailed error description"
+              },
+              "category": {
+                "type": "string",
+                "description": "Error category"
+              },
+              "status": {
+                "type": "integer",
+                "description": "HTTP status code"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "parentId": "reintento",
+      "uniqueId": "427a5408-1d01-4a29-aa4c-e49228731ece"
+    },
+    {
+      "id": "evaluarReintento",
+      "type": "core.action.script",
+      "typeVersion": "1.1",
+      "display": {
+        "label": "evaluarReintento",
+        "icon": "code"
+      },
+      "inputs": {
+        "script": "const c = $vars.reintento.currentItem;\n        const nivel = $vars.lecturaReintento.output.nivel;\n        const cita = $vars.lecturaReintento.output.cita;\n        if (![\"acreditado\",\"ambiguo\",\"ausente\"].includes(nivel) || typeof cita !== \"string\" ||\n            (nivel === \"ausente\" ? cita !== \"\" : !cita.trim() || !c.resumen.includes(cita)))\n          throw new Error(\"Lectura inválida para \" + c.id);\n        const motivos = [];\n        if (c.promedio < 80) motivos.push(\"promedio_insuficiente\");\n        if (c.egreso !== 2026) motivos.push(\"egreso_fuera\");\n        const fuera = motivos.length > 0;\n        if (nivel === \"ausente\") motivos.push(\"sql_ausente\");\n        if (nivel === \"ambiguo\") motivos.push(\"sql_ambiguo\");\n        const estado = fuera ? \"fuera\" : nivel === \"acreditado\" ? \"preseleccion\" : \"revision\";\n        return {id:c.id, estado, motivos, evidencia:cita || null};",
+        "errorHandlingEnabled": true
+      },
+      "outputs": {
+        "output": {
+          "type": "object",
+          "description": "The return value of the script",
+          "source": "=result.response",
+          "var": "output"
+        },
+        "error": {
+          "type": "object",
+          "description": "Error information if the node fails",
+          "source": "=Error",
+          "var": "error",
+          "schema": {
+            "$schema": "http://json-schema.org/draft-07/schema#",
+            "type": "object",
+            "required": [
+              "code",
+              "message",
+              "detail",
+              "category",
+              "status"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Error code as a string"
+              },
+              "message": {
+                "type": "string",
+                "description": "High-level error message"
+              },
+              "detail": {
+                "type": "string",
+                "description": "Detailed error description"
+              },
+              "category": {
+                "type": "string",
+                "description": "Error category"
+              },
+              "status": {
+                "type": "integer",
+                "description": "HTTP status code"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "parentId": "reintento",
+      "uniqueId": "c690ecde-6abb-4aae-9d56-30b10f5b7f94"
+    },
+    {
+      "id": "incidencia_evaluarReintento",
+      "type": "core.action.script",
+      "typeVersion": "1.1",
+      "display": {
+        "label": "incidencia_evaluarReintento",
+        "icon": "code"
+      },
+      "inputs": {
+        "script": "return {id:$vars.reintento.currentItem.id, etapa:\"evaluarReintento\"};"
+      },
+      "outputs": {
+        "output": {
+          "type": "object",
+          "description": "The return value of the script",
+          "source": "=result.response",
+          "var": "output"
+        },
+        "error": {
+          "type": "object",
+          "description": "Error information if the node fails",
+          "source": "=Error",
+          "var": "error",
+          "schema": {
+            "$schema": "http://json-schema.org/draft-07/schema#",
+            "type": "object",
+            "required": [
+              "code",
+              "message",
+              "detail",
+              "category",
+              "status"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Error code as a string"
+              },
+              "message": {
+                "type": "string",
+                "description": "High-level error message"
+              },
+              "detail": {
+                "type": "string",
+                "description": "Detailed error description"
+              },
+              "category": {
+                "type": "string",
+                "description": "Error category"
+              },
+              "status": {
+                "type": "integer",
+                "description": "HTTP status code"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "parentId": "reintento",
+      "uniqueId": "b89fc2b2-4228-43b2-b94c-b4cc4a8f2703"
+    },
+    {
+      "id": "guardarReintento",
+      "type": "core.action.script",
+      "typeVersion": "1.1",
+      "display": {
+        "label": "guardarReintento",
+        "icon": "code"
+      },
+      "inputs": {
+        "script": "return [...$vars.resultados.filter(r => r.id !== $vars.evaluarReintento.output.id), $vars.evaluarReintento.output];"
+      },
+      "outputs": {
+        "output": {
+          "type": "array",
+          "description": "The return value of the script",
+          "source": "=result.response",
+          "var": "output"
+        },
+        "error": {
+          "type": "object",
+          "description": "Error information if the node fails",
+          "source": "=Error",
+          "var": "error",
+          "schema": {
+            "$schema": "http://json-schema.org/draft-07/schema#",
+            "type": "object",
+            "required": [
+              "code",
+              "message",
+              "detail",
+              "category",
+              "status"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Error code as a string"
+              },
+              "message": {
+                "type": "string",
+                "description": "High-level error message"
+              },
+              "detail": {
+                "type": "string",
+                "description": "Detailed error description"
+              },
+              "category": {
+                "type": "string",
+                "description": "Error category"
+              },
+              "status": {
+                "type": "integer",
+                "description": "HTTP status code"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "parentId": "reintento",
+      "uniqueId": "71df9f3f-8a07-44ec-afdf-e162376753b7"
     },
     {
       "id": "conciliar",
       "type": "core.action.script",
-      "typeVersion": "1.0.0",
-      "ui": {
-        "position": {
-          "x": 1664,
-          "y": 112
-        },
-        "size": {
-          "width": 96,
-          "height": 96
-        },
-        "collapsed": false,
-        "placeholder": {
-          "x": 1664,
-          "y": 112
-        }
-      },
+      "typeVersion": "1.1",
       "display": {
         "label": "conciliar",
         "icon": "code"
       },
-      "model": {
-        "type": "bpmn:ScriptTask"
+      "inputs": {
+        "script": "const entrada = $vars.entrada.output;\n      const salida = $vars.resultados;\n      const ids = new Set(salida.map(r => r.id));\n      if (entrada.length !== salida.length || ids.size !== salida.length || entrada.some(c => !ids.has(c.id)))\n        throw new Error(\"No se puede cerrar el lote: identificadores sin conciliar\");\n      return {entrada, salida};"
       },
       "outputs": {
         "output": {
@@ -576,35 +1247,15 @@
           }
         }
       },
-      "inputs": {
-        "script": "const entrada = $vars.entrada.output;\n      const salida = $vars.resultados;\n      const ids = new Set(salida.map(r => r.id));\n      if (entrada.length !== salida.length || ids.size !== salida.length || entrada.some(c => !ids.has(c.id)))\n        throw new Error(\"No se puede cerrar el lote: identificadores sin conciliar\");\n      return {entrada, salida};"
-      }
+      "uniqueId": "7bf44f4d-81f6-411c-8a3d-ac4a83d850a1"
     },
     {
       "id": "end",
       "type": "core.control.end",
-      "typeVersion": "1.0.0",
-      "ui": {
-        "position": {
-          "x": 1856,
-          "y": 112
-        },
-        "size": {
-          "width": 96,
-          "height": 96
-        },
-        "collapsed": false,
-        "placeholder": {
-          "x": 1856,
-          "y": 112
-        }
-      },
+      "typeVersion": "1.0",
       "display": {
         "label": "End",
         "icon": "circle-check"
-      },
-      "model": {
-        "type": "bpmn:EndEvent"
       },
       "inputs": {},
       "outputs": {
@@ -617,8 +1268,29 @@
             "fieldType": "array"
           },
           "var": "resultados"
+        },
+        "incidencias": {
+          "type": "array",
+          "description": "",
+          "source": {
+            "type": "jsExpression",
+            "expression": "$vars.incidencias",
+            "fieldType": "array"
+          },
+          "var": "incidencias"
+        },
+        "falloDemo": {
+          "type": "boolean",
+          "description": "",
+          "source": {
+            "type": "jsExpression",
+            "expression": "$vars.falloDemo",
+            "fieldType": "boolean"
+          },
+          "var": "falloDemo"
         }
-      }
+      },
+      "uniqueId": "2d77a40b-c13f-44e8-bd85-38ccfbd167a2"
     }
   ],
   "edges": [
@@ -647,32 +1319,158 @@
       "id": "edge_3",
       "sourceNodeId": "expediente",
       "sourcePort": "start",
-      "targetNodeId": "lectura",
+      "targetNodeId": "comprobarServicio",
       "targetPort": "input"
     },
     {
       "id": "edge_4",
-      "sourceNodeId": "lectura",
-      "sourcePort": "success",
-      "targetNodeId": "evaluar",
+      "sourceNodeId": "comprobarServicio",
+      "sourcePort": "error",
+      "targetNodeId": "incidencia_comprobarServicio",
       "targetPort": "input"
     },
     {
       "id": "edge_5",
-      "sourceNodeId": "evaluar",
+      "sourceNodeId": "incidencia_comprobarServicio",
       "sourcePort": "success",
       "targetNodeId": "expediente",
       "targetPort": "continue"
     },
     {
       "id": "edge_6",
+      "sourceNodeId": "comprobarServicio",
+      "sourcePort": "success",
+      "targetNodeId": "lectura",
+      "targetPort": "input"
+    },
+    {
+      "id": "edge_7",
+      "sourceNodeId": "lectura",
+      "sourcePort": "error",
+      "targetNodeId": "incidencia_lectura",
+      "targetPort": "input"
+    },
+    {
+      "id": "edge_8",
+      "sourceNodeId": "incidencia_lectura",
+      "sourcePort": "success",
+      "targetNodeId": "expediente",
+      "targetPort": "continue"
+    },
+    {
+      "id": "edge_9",
+      "sourceNodeId": "lectura",
+      "sourcePort": "success",
+      "targetNodeId": "evaluar",
+      "targetPort": "input"
+    },
+    {
+      "id": "edge_10",
+      "sourceNodeId": "evaluar",
+      "sourcePort": "error",
+      "targetNodeId": "incidencia_evaluar",
+      "targetPort": "input"
+    },
+    {
+      "id": "edge_11",
+      "sourceNodeId": "incidencia_evaluar",
+      "sourcePort": "success",
+      "targetNodeId": "expediente",
+      "targetPort": "continue"
+    },
+    {
+      "id": "edge_12",
+      "sourceNodeId": "evaluar",
+      "sourcePort": "success",
+      "targetNodeId": "guardar",
+      "targetPort": "input"
+    },
+    {
+      "id": "edge_13",
+      "sourceNodeId": "guardar",
+      "sourcePort": "success",
+      "targetNodeId": "expediente",
+      "targetPort": "continue"
+    },
+    {
+      "id": "edge_14",
       "sourceNodeId": "expediente",
+      "sourcePort": "success",
+      "targetNodeId": "pendientes",
+      "targetPort": "input"
+    },
+    {
+      "id": "edge_15",
+      "sourceNodeId": "pendientes",
+      "sourcePort": "success",
+      "targetNodeId": "reintento",
+      "targetPort": "input"
+    },
+    {
+      "id": "edge_16",
+      "sourceNodeId": "reintento",
+      "sourcePort": "start",
+      "targetNodeId": "lecturaReintento",
+      "targetPort": "input"
+    },
+    {
+      "id": "edge_17",
+      "sourceNodeId": "lecturaReintento",
+      "sourcePort": "error",
+      "targetNodeId": "incidencia_lecturaReintento",
+      "targetPort": "input"
+    },
+    {
+      "id": "edge_18",
+      "sourceNodeId": "incidencia_lecturaReintento",
+      "sourcePort": "success",
+      "targetNodeId": "reintento",
+      "targetPort": "continue"
+    },
+    {
+      "id": "edge_19",
+      "sourceNodeId": "lecturaReintento",
+      "sourcePort": "success",
+      "targetNodeId": "evaluarReintento",
+      "targetPort": "input"
+    },
+    {
+      "id": "edge_20",
+      "sourceNodeId": "evaluarReintento",
+      "sourcePort": "error",
+      "targetNodeId": "incidencia_evaluarReintento",
+      "targetPort": "input"
+    },
+    {
+      "id": "edge_21",
+      "sourceNodeId": "incidencia_evaluarReintento",
+      "sourcePort": "success",
+      "targetNodeId": "reintento",
+      "targetPort": "continue"
+    },
+    {
+      "id": "edge_22",
+      "sourceNodeId": "evaluarReintento",
+      "sourcePort": "success",
+      "targetNodeId": "guardarReintento",
+      "targetPort": "input"
+    },
+    {
+      "id": "edge_23",
+      "sourceNodeId": "guardarReintento",
+      "sourcePort": "success",
+      "targetNodeId": "reintento",
+      "targetPort": "continue"
+    },
+    {
+      "id": "edge_24",
+      "sourceNodeId": "reintento",
       "sourcePort": "success",
       "targetNodeId": "conciliar",
       "targetPort": "input"
     },
     {
-      "id": "edge_7",
+      "id": "edge_25",
       "sourceNodeId": "conciliar",
       "sourcePort": "success",
       "targetNodeId": "end",
@@ -682,20 +1480,19 @@
   "definitions": [
     {
       "nodeType": "core.trigger.manual",
-      "version": "1.0.0",
+      "version": "1.0",
       "category": "trigger",
+      "description": "Start the process manually",
       "tags": [
         "trigger",
         "start",
         "manual"
       ],
-      "sortOrder": 40,
+      "sortOrder": 80,
       "display": {
         "label": "Manual trigger",
         "icon": "play",
-        "shape": "circle",
-        "iconBackground": "linear-gradient(225deg, #FAFAFB 0%, #ECEDEF 100%)",
-        "iconBackgroundDark": "linear-gradient(225deg, #526069 0%, rgba(50, 60, 66, 0.6) 100%)"
+        "shape": "circle"
       },
       "handleConfiguration": [
         {
@@ -723,28 +1520,38 @@
       "outputDefinition": {
         "output": {
           "type": "object",
-          "description": "Data passed when manually triggering the workflow.",
+          "description": "Data passed when manually triggering the process.",
           "source": "null",
           "var": "output"
+        }
+      },
+      "toolbarExtensions": {
+        "design": {
+          "actions": [
+            {
+              "id": "change-trigger-type",
+              "icon": "square-mouse-pointer",
+              "label": "Cambiar tipo de desencadenador"
+            }
+          ]
         }
       }
     },
     {
       "nodeType": "core.action.script",
-      "version": "1.0.0",
+      "version": "1.1",
       "category": "data-operations",
+      "description": "Run custom JavaScript code",
       "tags": [
         "code",
         "javascript",
         "python"
       ],
-      "sortOrder": 35,
+      "sortOrder": 70,
       "supportsErrorHandling": true,
       "display": {
         "label": "Script",
-        "icon": "code",
-        "iconBackground": "linear-gradient(225deg, #FAFAFB 0%, #ECEDEF 100%)",
-        "iconBackgroundDark": "linear-gradient(225deg, #526069 0%, rgba(50, 60, 66, 0.6) 100%)"
+        "icon": "code"
       },
       "handleConfiguration": [
         {
@@ -776,6 +1583,24 @@
               }
             }
           ]
+        },
+        {
+          "position": "top",
+          "customPositionAndOffsets": {
+            "right": 36,
+            "width": 22
+          },
+          "handles": [
+            {
+              "id": "timeout",
+              "label": "Tiempo de espera",
+              "type": "source",
+              "handleType": "output",
+              "visible": "{inputs.timeLimitEnabled}",
+              "labelVisibility": "hover"
+            }
+          ],
+          "visible": true
         }
       ],
       "debug": {
@@ -790,7 +1615,7 @@
           "script": {
             "type": "string",
             "minLength": 1,
-            "errorMessage": "A script function is required",
+            "errorMessage": "Add a script function",
             "validationSeverity": "warning"
           }
         },
@@ -803,7 +1628,7 @@
       },
       "outputDefinition": {
         "output": {
-          "type": "object",
+          "type": "any",
           "description": "The return value of the script",
           "source": "=result.response",
           "var": "output"
@@ -868,10 +1693,11 @@
                   "returnType": "any",
                   "validationMode": "script",
                   "minHeight": 200,
-                  "placeholder": " // Return an object with your result\nreturn {\n  message: \"Web request response\",\n  data: $vars.httpRequest1.output\n                  };"
+                  "fillPanel": true,
+                  "placeholder": " // Return any value\nreturn {\n  message: \"Web request response\",\n  data: $vars.httpRequest1.output\n};"
                 },
                 "label": "Code",
-                "description": "JavaScript expression that returns a result object"
+                "description": "JavaScript expression that returns a result"
               }
             ]
           }
@@ -889,7 +1715,7 @@
         "loop",
         "iteration"
       ],
-      "sortOrder": 20,
+      "sortOrder": 63,
       "display": {
         "label": "Loop",
         "icon": "repeat",
@@ -959,6 +1785,25 @@
               "visible": "inputs.breakEnabled"
             }
           ]
+        },
+        {
+          "position": "top",
+          "boundary": "outer",
+          "customPositionAndOffsets": {
+            "right": 36,
+            "width": 22
+          },
+          "handles": [
+            {
+              "id": "timeout",
+              "label": "Tiempo de espera",
+              "type": "source",
+              "handleType": "output",
+              "visible": "{inputs.timeLimitEnabled}",
+              "labelVisibility": "hover"
+            }
+          ],
+          "visible": true
         }
       ],
       "model": {
@@ -1131,7 +1976,7 @@
         "autonomous",
         "agent"
       ],
-      "sortOrder": 5,
+      "sortOrder": 10,
       "supportsErrorHandling": true,
       "display": {
         "label": "Autonomous agent",
@@ -1142,6 +1987,27 @@
         {
           "position": "top",
           "handles": [
+            {
+              "id": "memory",
+              "type": "source",
+              "handleType": "artifact",
+              "label": "Memory",
+              "showButton": true,
+              "constraints": {
+                "allowedTargets": [
+                  {
+                    "nodeType": "uipath.agent.resource.memory.*"
+                  }
+                ],
+                "maxConnections": 1,
+                "validationMessage": "Only Memory nodes can connect here",
+                "addNodePanel": {
+                  "searchScope": "deep",
+                  "searchProviders": [],
+                  "refreshOnFocus": "memory"
+                }
+              }
+            },
             {
               "id": "escalation",
               "type": "source",
@@ -1258,6 +2124,24 @@
               }
             }
           ]
+        },
+        {
+          "position": "top",
+          "customPositionAndOffsets": {
+            "right": 36,
+            "width": 22
+          },
+          "handles": [
+            {
+              "id": "timeout",
+              "label": "Tiempo de espera",
+              "type": "source",
+              "handleType": "output",
+              "visible": "{inputs.timeLimitEnabled}",
+              "labelVisibility": "hover"
+            }
+          ],
+          "visible": true
         }
       ],
       "form": {
@@ -1464,8 +2348,7 @@
               "type": "string",
               "description": "The agent response text"
             }
-          },
-          "source": "=result.response"
+          }
         },
         "error": {
           "type": "object",
@@ -1537,15 +2420,16 @@
     },
     {
       "nodeType": "core.control.end",
-      "version": "1.0.0",
+      "version": "1.0",
       "category": "control-flow",
+      "description": "Mark the end of a process path",
       "tags": [
         "control-flow",
         "end",
         "finish",
         "complete"
       ],
-      "sortOrder": 20,
+      "sortOrder": 66,
       "display": {
         "label": "End",
         "icon": "circle-check",
@@ -1572,10 +2456,21 @@
     "globals": [
       {
         "id": "resultados",
-        "name": "resultados",
         "direction": "inout",
         "type": "array",
         "defaultValue": []
+      },
+      {
+        "id": "incidencias",
+        "direction": "inout",
+        "type": "array",
+        "defaultValue": []
+      },
+      {
+        "id": "falloDemo",
+        "direction": "inout",
+        "type": "boolean",
+        "defaultValue": false
       }
     ],
     "nodes": [
@@ -1600,7 +2495,6 @@
       {
         "id": "entrada.error",
         "type": "object",
-        "description": "Error information if the node fails",
         "schema": {
           "$schema": "http://json-schema.org/draft-07/schema#",
           "type": "object",
@@ -1635,6 +2529,7 @@
           },
           "additionalProperties": false
         },
+        "description": "Error information if the node fails",
         "binding": {
           "nodeId": "entrada",
           "outputId": "error"
@@ -1652,7 +2547,6 @@
       {
         "id": "comprobarEntrada.error",
         "type": "object",
-        "description": "Error information if the node fails",
         "schema": {
           "$schema": "http://json-schema.org/draft-07/schema#",
           "type": "object",
@@ -1687,6 +2581,7 @@
           },
           "additionalProperties": false
         },
+        "description": "Error information if the node fails",
         "binding": {
           "nodeId": "comprobarEntrada",
           "outputId": "error"
@@ -1731,7 +2626,6 @@
       {
         "id": "expediente.error",
         "type": "object",
-        "description": "Error information if the node fails",
         "schema": {
           "$schema": "http://json-schema.org/draft-07/schema#",
           "type": "object",
@@ -1766,15 +2660,119 @@
           },
           "additionalProperties": false
         },
+        "description": "Error information if the node fails",
         "binding": {
           "nodeId": "expediente",
           "outputId": "error"
         }
       },
       {
+        "id": "comprobarServicio.output",
+        "type": "boolean",
+        "description": "The return value of the script",
+        "binding": {
+          "nodeId": "comprobarServicio",
+          "outputId": "output"
+        }
+      },
+      {
+        "id": "comprobarServicio.error",
+        "type": "object",
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "required": [
+            "code",
+            "message",
+            "detail",
+            "category",
+            "status"
+          ],
+          "properties": {
+            "code": {
+              "type": "string",
+              "description": "Error code as a string"
+            },
+            "message": {
+              "type": "string",
+              "description": "High-level error message"
+            },
+            "detail": {
+              "type": "string",
+              "description": "Detailed error description"
+            },
+            "category": {
+              "type": "string",
+              "description": "Error category"
+            },
+            "status": {
+              "type": "integer",
+              "description": "HTTP status code"
+            }
+          },
+          "additionalProperties": false
+        },
+        "description": "Error information if the node fails",
+        "binding": {
+          "nodeId": "comprobarServicio",
+          "outputId": "error"
+        }
+      },
+      {
+        "id": "incidencia_comprobarServicio.output",
+        "type": "object",
+        "description": "The return value of the script",
+        "binding": {
+          "nodeId": "incidencia_comprobarServicio",
+          "outputId": "output"
+        }
+      },
+      {
+        "id": "incidencia_comprobarServicio.error",
+        "type": "object",
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "required": [
+            "code",
+            "message",
+            "detail",
+            "category",
+            "status"
+          ],
+          "properties": {
+            "code": {
+              "type": "string",
+              "description": "Error code as a string"
+            },
+            "message": {
+              "type": "string",
+              "description": "High-level error message"
+            },
+            "detail": {
+              "type": "string",
+              "description": "Detailed error description"
+            },
+            "category": {
+              "type": "string",
+              "description": "Error category"
+            },
+            "status": {
+              "type": "integer",
+              "description": "HTTP status code"
+            }
+          },
+          "additionalProperties": false
+        },
+        "description": "Error information if the node fails",
+        "binding": {
+          "nodeId": "incidencia_comprobarServicio",
+          "outputId": "error"
+        }
+      },
+      {
         "id": "lectura.output",
         "type": "object",
-        "description": "Agent response",
         "schema": {
           "type": "object",
           "properties": {
@@ -1786,6 +2784,7 @@
             }
           }
         },
+        "description": "Agent response",
         "binding": {
           "nodeId": "lectura",
           "outputId": "output"
@@ -1794,7 +2793,6 @@
       {
         "id": "lectura.error",
         "type": "object",
-        "description": "Error information if the node fails",
         "schema": {
           "$schema": "http://json-schema.org/draft-07/schema#",
           "type": "object",
@@ -1829,8 +2827,61 @@
           },
           "additionalProperties": false
         },
+        "description": "Error information if the node fails",
         "binding": {
           "nodeId": "lectura",
+          "outputId": "error"
+        }
+      },
+      {
+        "id": "incidencia_lectura.output",
+        "type": "object",
+        "description": "The return value of the script",
+        "binding": {
+          "nodeId": "incidencia_lectura",
+          "outputId": "output"
+        }
+      },
+      {
+        "id": "incidencia_lectura.error",
+        "type": "object",
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "required": [
+            "code",
+            "message",
+            "detail",
+            "category",
+            "status"
+          ],
+          "properties": {
+            "code": {
+              "type": "string",
+              "description": "Error code as a string"
+            },
+            "message": {
+              "type": "string",
+              "description": "High-level error message"
+            },
+            "detail": {
+              "type": "string",
+              "description": "Detailed error description"
+            },
+            "category": {
+              "type": "string",
+              "description": "Error category"
+            },
+            "status": {
+              "type": "integer",
+              "description": "HTTP status code"
+            }
+          },
+          "additionalProperties": false
+        },
+        "description": "Error information if the node fails",
+        "binding": {
+          "nodeId": "incidencia_lectura",
           "outputId": "error"
         }
       },
@@ -1846,7 +2897,6 @@
       {
         "id": "evaluar.error",
         "type": "object",
-        "description": "Error information if the node fails",
         "schema": {
           "$schema": "http://json-schema.org/draft-07/schema#",
           "type": "object",
@@ -1881,8 +2931,515 @@
           },
           "additionalProperties": false
         },
+        "description": "Error information if the node fails",
         "binding": {
           "nodeId": "evaluar",
+          "outputId": "error"
+        }
+      },
+      {
+        "id": "incidencia_evaluar.output",
+        "type": "object",
+        "description": "The return value of the script",
+        "binding": {
+          "nodeId": "incidencia_evaluar",
+          "outputId": "output"
+        }
+      },
+      {
+        "id": "incidencia_evaluar.error",
+        "type": "object",
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "required": [
+            "code",
+            "message",
+            "detail",
+            "category",
+            "status"
+          ],
+          "properties": {
+            "code": {
+              "type": "string",
+              "description": "Error code as a string"
+            },
+            "message": {
+              "type": "string",
+              "description": "High-level error message"
+            },
+            "detail": {
+              "type": "string",
+              "description": "Detailed error description"
+            },
+            "category": {
+              "type": "string",
+              "description": "Error category"
+            },
+            "status": {
+              "type": "integer",
+              "description": "HTTP status code"
+            }
+          },
+          "additionalProperties": false
+        },
+        "description": "Error information if the node fails",
+        "binding": {
+          "nodeId": "incidencia_evaluar",
+          "outputId": "error"
+        }
+      },
+      {
+        "id": "guardar.output",
+        "type": "array",
+        "description": "The return value of the script",
+        "binding": {
+          "nodeId": "guardar",
+          "outputId": "output"
+        }
+      },
+      {
+        "id": "guardar.error",
+        "type": "object",
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "required": [
+            "code",
+            "message",
+            "detail",
+            "category",
+            "status"
+          ],
+          "properties": {
+            "code": {
+              "type": "string",
+              "description": "Error code as a string"
+            },
+            "message": {
+              "type": "string",
+              "description": "High-level error message"
+            },
+            "detail": {
+              "type": "string",
+              "description": "Detailed error description"
+            },
+            "category": {
+              "type": "string",
+              "description": "Error category"
+            },
+            "status": {
+              "type": "integer",
+              "description": "HTTP status code"
+            }
+          },
+          "additionalProperties": false
+        },
+        "description": "Error information if the node fails",
+        "binding": {
+          "nodeId": "guardar",
+          "outputId": "error"
+        }
+      },
+      {
+        "id": "pendientes.output",
+        "type": "array",
+        "description": "The return value of the script",
+        "binding": {
+          "nodeId": "pendientes",
+          "outputId": "output"
+        }
+      },
+      {
+        "id": "pendientes.error",
+        "type": "object",
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "required": [
+            "code",
+            "message",
+            "detail",
+            "category",
+            "status"
+          ],
+          "properties": {
+            "code": {
+              "type": "string",
+              "description": "Error code as a string"
+            },
+            "message": {
+              "type": "string",
+              "description": "High-level error message"
+            },
+            "detail": {
+              "type": "string",
+              "description": "Detailed error description"
+            },
+            "category": {
+              "type": "string",
+              "description": "Error category"
+            },
+            "status": {
+              "type": "integer",
+              "description": "HTTP status code"
+            }
+          },
+          "additionalProperties": false
+        },
+        "description": "Error information if the node fails",
+        "binding": {
+          "nodeId": "pendientes",
+          "outputId": "error"
+        }
+      },
+      {
+        "id": "reintento.currentItem",
+        "type": "any",
+        "description": "The current item being iterated in the loop",
+        "binding": {
+          "nodeId": "reintento",
+          "outputId": "currentItem"
+        }
+      },
+      {
+        "id": "reintento.currentIteration",
+        "type": "number",
+        "description": "The current iteration number (1-based)",
+        "binding": {
+          "nodeId": "reintento",
+          "outputId": "currentIteration"
+        }
+      },
+      {
+        "id": "reintento.collection",
+        "type": "array",
+        "description": "The collection being iterated over",
+        "binding": {
+          "nodeId": "reintento",
+          "outputId": "collection"
+        }
+      },
+      {
+        "id": "reintento.output",
+        "type": "array",
+        "description": "Aggregated results from all loop iterations",
+        "binding": {
+          "nodeId": "reintento",
+          "outputId": "output"
+        }
+      },
+      {
+        "id": "reintento.error",
+        "type": "object",
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "required": [
+            "code",
+            "message",
+            "detail",
+            "category",
+            "status"
+          ],
+          "properties": {
+            "code": {
+              "type": "string",
+              "description": "Error code as a string"
+            },
+            "message": {
+              "type": "string",
+              "description": "High-level error message"
+            },
+            "detail": {
+              "type": "string",
+              "description": "Detailed error description"
+            },
+            "category": {
+              "type": "string",
+              "description": "Error category"
+            },
+            "status": {
+              "type": "integer",
+              "description": "HTTP status code"
+            }
+          },
+          "additionalProperties": false
+        },
+        "description": "Error information if the node fails",
+        "binding": {
+          "nodeId": "reintento",
+          "outputId": "error"
+        }
+      },
+      {
+        "id": "lecturaReintento.output",
+        "type": "object",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "nivel": {
+              "type": "string"
+            },
+            "cita": {
+              "type": "string"
+            }
+          }
+        },
+        "description": "Agent response",
+        "binding": {
+          "nodeId": "lecturaReintento",
+          "outputId": "output"
+        }
+      },
+      {
+        "id": "lecturaReintento.error",
+        "type": "object",
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "required": [
+            "code",
+            "message",
+            "detail",
+            "category",
+            "status"
+          ],
+          "properties": {
+            "code": {
+              "type": "string",
+              "description": "Error code as a string"
+            },
+            "message": {
+              "type": "string",
+              "description": "High-level error message"
+            },
+            "detail": {
+              "type": "string",
+              "description": "Detailed error description"
+            },
+            "category": {
+              "type": "string",
+              "description": "Error category"
+            },
+            "status": {
+              "type": "integer",
+              "description": "HTTP status code"
+            }
+          },
+          "additionalProperties": false
+        },
+        "description": "Error information if the node fails",
+        "binding": {
+          "nodeId": "lecturaReintento",
+          "outputId": "error"
+        }
+      },
+      {
+        "id": "incidencia_lecturaReintento.output",
+        "type": "object",
+        "description": "The return value of the script",
+        "binding": {
+          "nodeId": "incidencia_lecturaReintento",
+          "outputId": "output"
+        }
+      },
+      {
+        "id": "incidencia_lecturaReintento.error",
+        "type": "object",
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "required": [
+            "code",
+            "message",
+            "detail",
+            "category",
+            "status"
+          ],
+          "properties": {
+            "code": {
+              "type": "string",
+              "description": "Error code as a string"
+            },
+            "message": {
+              "type": "string",
+              "description": "High-level error message"
+            },
+            "detail": {
+              "type": "string",
+              "description": "Detailed error description"
+            },
+            "category": {
+              "type": "string",
+              "description": "Error category"
+            },
+            "status": {
+              "type": "integer",
+              "description": "HTTP status code"
+            }
+          },
+          "additionalProperties": false
+        },
+        "description": "Error information if the node fails",
+        "binding": {
+          "nodeId": "incidencia_lecturaReintento",
+          "outputId": "error"
+        }
+      },
+      {
+        "id": "evaluarReintento.output",
+        "type": "object",
+        "description": "The return value of the script",
+        "binding": {
+          "nodeId": "evaluarReintento",
+          "outputId": "output"
+        }
+      },
+      {
+        "id": "evaluarReintento.error",
+        "type": "object",
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "required": [
+            "code",
+            "message",
+            "detail",
+            "category",
+            "status"
+          ],
+          "properties": {
+            "code": {
+              "type": "string",
+              "description": "Error code as a string"
+            },
+            "message": {
+              "type": "string",
+              "description": "High-level error message"
+            },
+            "detail": {
+              "type": "string",
+              "description": "Detailed error description"
+            },
+            "category": {
+              "type": "string",
+              "description": "Error category"
+            },
+            "status": {
+              "type": "integer",
+              "description": "HTTP status code"
+            }
+          },
+          "additionalProperties": false
+        },
+        "description": "Error information if the node fails",
+        "binding": {
+          "nodeId": "evaluarReintento",
+          "outputId": "error"
+        }
+      },
+      {
+        "id": "incidencia_evaluarReintento.output",
+        "type": "object",
+        "description": "The return value of the script",
+        "binding": {
+          "nodeId": "incidencia_evaluarReintento",
+          "outputId": "output"
+        }
+      },
+      {
+        "id": "incidencia_evaluarReintento.error",
+        "type": "object",
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "required": [
+            "code",
+            "message",
+            "detail",
+            "category",
+            "status"
+          ],
+          "properties": {
+            "code": {
+              "type": "string",
+              "description": "Error code as a string"
+            },
+            "message": {
+              "type": "string",
+              "description": "High-level error message"
+            },
+            "detail": {
+              "type": "string",
+              "description": "Detailed error description"
+            },
+            "category": {
+              "type": "string",
+              "description": "Error category"
+            },
+            "status": {
+              "type": "integer",
+              "description": "HTTP status code"
+            }
+          },
+          "additionalProperties": false
+        },
+        "description": "Error information if the node fails",
+        "binding": {
+          "nodeId": "incidencia_evaluarReintento",
+          "outputId": "error"
+        }
+      },
+      {
+        "id": "guardarReintento.output",
+        "type": "array",
+        "description": "The return value of the script",
+        "binding": {
+          "nodeId": "guardarReintento",
+          "outputId": "output"
+        }
+      },
+      {
+        "id": "guardarReintento.error",
+        "type": "object",
+        "schema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "required": [
+            "code",
+            "message",
+            "detail",
+            "category",
+            "status"
+          ],
+          "properties": {
+            "code": {
+              "type": "string",
+              "description": "Error code as a string"
+            },
+            "message": {
+              "type": "string",
+              "description": "High-level error message"
+            },
+            "detail": {
+              "type": "string",
+              "description": "Detailed error description"
+            },
+            "category": {
+              "type": "string",
+              "description": "Error category"
+            },
+            "status": {
+              "type": "integer",
+              "description": "HTTP status code"
+            }
+          },
+          "additionalProperties": false
+        },
+        "description": "Error information if the node fails",
+        "binding": {
+          "nodeId": "guardarReintento",
           "outputId": "error"
         }
       },
@@ -1898,7 +3455,6 @@
       {
         "id": "conciliar.error",
         "type": "object",
-        "description": "Error information if the node fails",
         "schema": {
           "$schema": "http://json-schema.org/draft-07/schema#",
           "type": "object",
@@ -1933,6 +3489,7 @@
           },
           "additionalProperties": false
         },
+        "description": "Error information if the node fails",
         "binding": {
           "nodeId": "conciliar",
           "outputId": "error"
@@ -1946,23 +3503,355 @@
           "nodeId": "end",
           "outputId": "resultados"
         }
+      },
+      {
+        "id": "end.incidencias",
+        "type": "array",
+        "description": "",
+        "binding": {
+          "nodeId": "end",
+          "outputId": "incidencias"
+        }
+      },
+      {
+        "id": "end.falloDemo",
+        "type": "boolean",
+        "description": "",
+        "binding": {
+          "nodeId": "end",
+          "outputId": "falloDemo"
+        }
       }
     ],
     "variableUpdates": {
-      "evaluar": [
+      "incidencia_comprobarServicio": [
+        {
+          "variableId": "incidencias",
+          "expression": {
+            "type": "jsExpression",
+            "expression": "[...$vars.incidencias, $vars.incidencia_comprobarServicio.output]",
+            "fieldType": "array"
+          }
+        }
+      ],
+      "incidencia_lectura": [
+        {
+          "variableId": "incidencias",
+          "expression": {
+            "type": "jsExpression",
+            "expression": "[...$vars.incidencias, $vars.incidencia_lectura.output]",
+            "fieldType": "array"
+          }
+        }
+      ],
+      "incidencia_evaluar": [
+        {
+          "variableId": "incidencias",
+          "expression": {
+            "type": "jsExpression",
+            "expression": "[...$vars.incidencias, $vars.incidencia_evaluar.output]",
+            "fieldType": "array"
+          }
+        }
+      ],
+      "guardar": [
         {
           "variableId": "resultados",
           "expression": {
             "type": "jsExpression",
-            "expression": "[...$vars.resultados, $vars.evaluar.output]",
+            "expression": "$vars.guardar.output",
+            "fieldType": "array"
+          }
+        }
+      ],
+      "incidencia_lecturaReintento": [
+        {
+          "variableId": "incidencias",
+          "expression": {
+            "type": "jsExpression",
+            "expression": "[...$vars.incidencias, $vars.incidencia_lecturaReintento.output]",
+            "fieldType": "array"
+          }
+        }
+      ],
+      "incidencia_evaluarReintento": [
+        {
+          "variableId": "incidencias",
+          "expression": {
+            "type": "jsExpression",
+            "expression": "[...$vars.incidencias, $vars.incidencia_evaluarReintento.output]",
+            "fieldType": "array"
+          }
+        }
+      ],
+      "guardarReintento": [
+        {
+          "variableId": "resultados",
+          "expression": {
+            "type": "jsExpression",
+            "expression": "$vars.guardarReintento.output",
             "fieldType": "array"
           }
         }
       ]
     }
   },
+  "layout": {
+    "nodes": {
+      "start": {
+        "position": {
+          "x": 256,
+          "y": 144
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false,
+        "placeholder": {
+          "x": 256,
+          "y": 144
+        }
+      },
+      "entrada": {
+        "position": {
+          "x": 448,
+          "y": 144
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false,
+        "placeholder": {
+          "x": 448,
+          "y": 144
+        }
+      },
+      "comprobarEntrada": {
+        "position": {
+          "x": 640,
+          "y": 144
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false,
+        "placeholder": {
+          "x": 640,
+          "y": 144
+        }
+      },
+      "expediente": {
+        "position": {
+          "x": 832,
+          "y": 80
+        },
+        "size": {
+          "width": 1536,
+          "height": 496
+        },
+        "collapsed": false,
+        "placeholder": {
+          "x": 832,
+          "y": 80
+        }
+      },
+      "comprobarServicio": {
+        "position": {
+          "x": 144,
+          "y": 96
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false
+      },
+      "incidencia_comprobarServicio": {
+        "position": {
+          "x": 336,
+          "y": 96
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false
+      },
+      "lectura": {
+        "position": {
+          "x": 528,
+          "y": 112
+        },
+        "size": {
+          "width": 288,
+          "height": 96
+        },
+        "collapsed": false,
+        "placeholder": {
+          "x": 144,
+          "y": 112
+        }
+      },
+      "incidencia_lectura": {
+        "position": {
+          "x": 912,
+          "y": 112
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false
+      },
+      "evaluar": {
+        "position": {
+          "x": 1104,
+          "y": 112
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false,
+        "placeholder": {
+          "x": 496,
+          "y": 112
+        }
+      },
+      "incidencia_evaluar": {
+        "position": {
+          "x": 1296,
+          "y": 304
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false
+      },
+      "guardar": {
+        "position": {
+          "x": 1296,
+          "y": 112
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false
+      },
+      "pendientes": {
+        "position": {
+          "x": 2464,
+          "y": 80
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false
+      },
+      "reintento": {
+        "position": {
+          "x": 2656,
+          "y": 80
+        },
+        "size": {
+          "width": 960,
+          "height": 480
+        },
+        "collapsed": false
+      },
+      "lecturaReintento": {
+        "position": {
+          "x": 144,
+          "y": 96
+        },
+        "size": {
+          "width": 288,
+          "height": 96
+        },
+        "collapsed": false
+      },
+      "incidencia_lecturaReintento": {
+        "position": {
+          "x": 528,
+          "y": 288
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false
+      },
+      "evaluarReintento": {
+        "position": {
+          "x": 528,
+          "y": 96
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false
+      },
+      "incidencia_evaluarReintento": {
+        "position": {
+          "x": 720,
+          "y": 288
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false
+      },
+      "guardarReintento": {
+        "position": {
+          "x": 720,
+          "y": 96
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false
+      },
+      "conciliar": {
+        "position": {
+          "x": 3712,
+          "y": 112
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false,
+        "placeholder": {
+          "x": 1664,
+          "y": 112
+        }
+      },
+      "end": {
+        "position": {
+          "x": 3904,
+          "y": 112
+        },
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "collapsed": false,
+        "placeholder": {
+          "x": 1856,
+          "y": 112
+        }
+      }
+    }
+  },
   "subflows": {},
-  "bindings": [],
-  "solutionId": "",
-  "projectId": ""
+  "bindings": []
 }

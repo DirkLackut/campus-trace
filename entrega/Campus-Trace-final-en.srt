@@ -1,0 +1,110 @@
+1
+00:00:02,080 --> 00:00:06,675
+Campus Trace makes university internship screening explainable.
+
+2
+00:00:09,080 --> 00:00:12,705
+Built with UiPath Maestro Automate Community Edition.
+
+3
+00:00:14,205 --> 00:00:16,920
+Here is my Community account.
+
+4
+00:00:17,080 --> 00:00:20,735
+This is a real execution with ten fictional candidates.
+
+5
+00:00:22,735 --> 00:00:28,315
+The vacancy requires an average of at least eighty and
+graduation in twenty twenty-six.
+
+6
+00:00:30,315 --> 00:00:34,150
+It also requires evidence of personal SQL use.
+
+7
+00:00:36,150 --> 00:00:38,850
+The loop processes each candidate.
+
+8
+00:00:40,850 --> 00:00:44,645
+The agent reads the summary and returns an exact quote.
+
+9
+00:00:46,645 --> 00:00:51,730
+Explicit rules check the criteria and keep the outcome by
+candidate ID.
+
+10
+00:00:53,730 --> 00:00:57,535
+An insufficient average takes precedence over the skills.
+
+11
+00:00:59,535 --> 00:01:03,285
+Even then, all observed reasons are preserved.
+
+12
+00:01:15,080 --> 00:01:17,935
+The live trace shows the agent readings.
+
+13
+00:01:19,935 --> 00:01:26,030
+When academic criteria are met, missing or ambiguous SQL
+evidence goes to human review.
+
+14
+00:01:28,030 --> 00:01:31,400
+A technical error is recorded separately.
+
+15
+00:01:40,080 --> 00:01:45,600
+Before closing, the workflow checks that every identifier has
+exactly one outcome.
+
+16
+00:01:47,600 --> 00:01:51,210
+This detects missing or duplicate candidates.
+
+17
+00:01:52,080 --> 00:01:58,415
+Ten outcomes: six shortlisted, two requiring review, and two
+outside the criteria.
+
+18
+00:02:00,415 --> 00:02:04,560
+The actual exported results match the test reference.
+
+19
+00:02:07,080 --> 00:02:11,830
+In the app, we upload a fictional PDF and keep the text by page.
+
+20
+00:02:13,830 --> 00:02:16,960
+UiPath proposes fields and sources.
+
+21
+00:02:18,960 --> 00:02:22,465
+A person checks the quotes before confirming the record.
+
+22
+00:02:24,465 --> 00:02:27,640
+The result can be exported to Excel.
+
+23
+00:02:31,080 --> 00:02:36,015
+The assistant answers questions about the selected document and
+shows its sources.
+
+24
+00:02:38,015 --> 00:02:42,370
+It explains the average of seventy-eight and the missing SQL
+evidence.
+
+25
+00:02:44,370 --> 00:02:47,295
+The decision keeps both reasons.
+
+26
+00:02:51,080 --> 00:02:54,240
+Every record keeps a verifiable reason.
