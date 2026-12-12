@@ -118,6 +118,6 @@ Simple visual feedback respects reduced motion. There are no active interface so
 | Video plan | [Recording and delivery](docs/video.md) |
 | Current handoff | [CONTEXTO.md](CONTEXTO.md) |
 
-Work follows the owner's adaptation of specification-driven development. Changes are committed in reviewable groups on `codex/` branches and proposed through draft pull requests. A draft PR contains real commits; merging it is a separate step that updates the target branch. The latest PDF/assistant changes currently have local commits on `codex/pdf-asistente` and await authorization to publish.
+Work follows the owner's adaptation of specification-driven development. Changes are committed in reviewable groups on `codex/` branches and proposed through draft pull requests. A draft PR contains real commits; merging it is a separate step that updates the target branch. The PDF/assistant branches are published as [product draft PR #4](https://github.com/DirkLackut/campus-trace/pull/4) and [QA draft PR #3](https://github.com/DirkLackut/campus-trace-qa/pull/3), based on their recovery branches. They have not been merged.
 
 Delivery decision: after reviewing the submission form, the owner confirmed the local demo as the closing scope. A publicly viewable video is required; a hosted app is not. Public deployment remains outside this delivery.

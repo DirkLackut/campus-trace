@@ -36,4 +36,4 @@ La ficha cargada se mantiene separada de los diez ejemplos PR-01. Al reiniciar e
 
 Indicar pantalla, botón, resultado esperado y resultado observado. Priorizar: claridad del acceso, revisión de campos, lectura de fuentes, espera de la IA, chat, descarga Excel y comportamiento en el teléfono. No hace falta cambiar arquitectura o añadir servicios para completar esta revisión.
 
-Los repositorios producto y QA ya son públicos. Sus PR están en borrador y contienen commits reales. Los cambios PDF/asistente de la rama codex/pdf-asistente todavía solo tienen commits locales.
+Los repositorios producto y QA ya son públicos. Los cambios PDF/asistente de codex/pdf-asistente están publicados en producto PR #4 y QA PR #3, borradores basados en sus ramas de recuperación. Contienen commits reales y todavía no se han fusionado.
