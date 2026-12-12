@@ -1,0 +1,19 @@
+{
+  "file": "Campus-Trace-muestra-estilo-15s.mp4",
+  "durationSeconds": 14.8,
+  "fps": 30,
+  "resolution": [
+    1280,
+    720
+  ],
+  "purpose": "15-second style preview, not the challenge submission",
+  "logo": "diseno/estudio/marca/simbolo.svg; same three paths, animated stroke reveal",
+  "music": "Original procedural instrumental, 96 BPM, warm pad/plucks/soft pulse; no reference audio reused",
+  "reference": "User WhatsApp Video 2026-12-11 at 20.03.26.mp4: framed interface and gentle screen movement",
+  "visuals": [
+    "diseno/portada.png",
+    "tmp/documentos-integrados.png"
+  ],
+  "sha256": "9b212a74c97b2421f3465c1309bb69d982c7efef48fc63675317bae5174d005c",
+  "audioSampleRate": 48000
+}
