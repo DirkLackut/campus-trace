@@ -7,9 +7,13 @@
 | Español · Laura · subtítulos ES | `Campus-Trace-final-es.mp4` | 2:55.00 |
 | Inglés · Zira · subtítulos EN | `Campus-Trace-final-en.mp4` | 2:55.00 |
 
-Ambos: 1080p, 30 fps, música instrumental original baja, logo animado al inicio/final, ejecución completa de Maestro, app, PDF y asistente reales. Los subtítulos están incorporados a la imagen; los SRT y guiones se guardan por separado. Metadatos y SHA-256 en montaje-final.json. MP4 locales ignorados por Git. Sus nombres no son enlaces de descarga en GitHub; añadir aquí el enlace público cuando Dirk lo obtenga de OneDrive.
+**[Video final inglés en Google Drive · 2:55](https://drive.google.com/file/d/17xUxlMVzZCvrkG4FuGDSTmWNF97LV8Jt/view?usp=drive_link).** Este es el enlace recomendado para el campo de video del formulario. El enlace público español está pendiente de recibir.
 
-[Tiempos exactos, transiciones, fuentes y comprobaciones](videos-finales.md). Los dos videos pasaron decodificación completa y revisión de fotogramas; el sistema mantiene 23/23 pruebas. Dirk aprobó ambos videos en el chat. Para OneDrive, subir ambos MP4 y compartir un enlace directo al video elegido con acceso para cualquiera que tenga el enlace. Comprobarlo sin permisos del propietario antes de pegarlo en el formulario. No se ha publicado ni enviado automáticamente.
+Comprobado el 11 de diciembre de 2026 sin iniciar sesión: nombre Campus-Trace-final-en.mp4, duración visible 2:55 y reproducción hasta 0:05 con subtítulos ingleses. No se comprobó toda la reproducción remota ni el hash del archivo remoto.
+
+Ambos: 1080p, 30 fps, música instrumental original baja, logo animado al inicio/final, ejecución completa de Maestro, app, PDF y asistente reales. Los subtítulos están incorporados a la imagen; los SRT y guiones se guardan por separado. Metadatos y SHA-256 locales en montaje-final.json. MP4 locales ignorados por Git. Sus nombres no son enlaces de descarga en GitHub.
+
+[Tiempos exactos, transiciones, fuentes y comprobaciones](videos-finales.md). Los dos videos pasaron decodificación completa y revisión de fotogramas; el sistema mantiene 23/23 pruebas. Dirk aprobó ambos videos en el chat y eligió Google Drive para publicarlos. [Pasos de publicación y formulario](pasos-onedrive.md). No se ha enviado el formulario.
 
 Las dos muestras de voz de 14.8 s permanecen como Campus-Trace-voz-A-es.mp3 (Laura, elegida) y Campus-Trace-voz-B-es.mp3 (Pablo), con versiones MP4 subtituladas.
 

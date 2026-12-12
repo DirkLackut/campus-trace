@@ -1,5 +1,16 @@
 # Publicar y entregar
 
+## Google Drive · servicio elegido
+
+Dirk publicó el [MP4 final inglés de 2:55](https://drive.google.com/file/d/17xUxlMVzZCvrkG4FuGDSTmWNF97LV8Jt/view?usp=drive_link). El 11 de diciembre se verificaron acceso sin sesión y reproducción inicial hasta 0:05; no toda la reproducción remota. Pegar ese enlace directo en el campo de video del formulario. El enlace español está pendiente de recibir.
+
+1. Subir Campus-Trace-final-en.mp4 y Campus-Trace-final-es.mp4 a la carpeta Campus Trace.
+2. En cada archivo: Compartir → Acceso general → Cualquier persona con el enlace → Lector → Copiar enlace → Hecho.
+3. Comprobar que cada enlace reproduce sin iniciar sesión. Conservar el español como alternativa; presentar una sola participación con el enlace inglés.
+4. Completar los datos reales y correo Community en el [formulario](https://automatecampusquest.com/submit), elegir Reto 4: Placement screening (advanced) y pegar el enlace inglés. Iniciar las tres preguntas cronometradas cuando todo esté listo. Revisar, enviar una vez y guardar la confirmación.
+
+## OneDrive · alternativa
+
 1. Entrar en OneDrive y crear una carpeta llamada Campus Trace – Entrega.
 2. Usar Cargar → Archivos. En la carpeta local entrega, seleccionar Campus-Trace-final-es.mp4 y Campus-Trace-final-en.mp4. Esperar a que ambos terminen de cargar y abrirlos para comprobar reproducción.
 3. En cada video, usar Compartir y abrir la configuración del vínculo. Elegir Cualquiera/Cualquier persona con el vínculo y Puede ver. Aplicar y Copiar vínculo.
@@ -9,4 +20,4 @@
 
 [Carga en OneDrive — Microsoft](https://support.microsoft.com/es-es/onedrive/upload-photos-and-files-to-onedrive) · [Compartir — Microsoft](https://support.microsoft.com/es-es/onedrive/share-files-and-folders-in-microsoft-onedrive) · [Formulario](https://automatecampusquest.com/submit)
 
-Los finales están aprobados por Dirk. Subida, enlace público y envío todavía pendientes. Cuando se disponga del enlace, incorporarlo al README del proyecto; el repositorio no contiene los MP4.
+Los finales están aprobados por Dirk. El enlace inglés de Google Drive está incorporado al README; faltan recibir y comprobar el enlace español y completar el formulario. El repositorio no contiene los MP4.

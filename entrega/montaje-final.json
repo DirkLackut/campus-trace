@@ -180,7 +180,16 @@
       ]
     }
   ],
-  "status": "Owner approved both final videos; publication, public link verification and submission pending",
+  "status": "Owner approved both final videos; English Google Drive guest access and initial playback verified; Spanish public link and submission pending",
+  "publicVideos": {
+    "en": {
+      "url": "https://drive.google.com/file/d/17xUxlMVzZCvrkG4FuGDSTmWNF97LV8Jt/view?usp=drive_link",
+      "verifiedDate": "2026-12-11",
+      "verification": "Guest access without signing in; filename Campus-Trace-final-en.mp4; player duration 2:55; playback observed through 0:05 with English subtitles",
+      "limits": "Full remote playback and remote hash not checked"
+    },
+    "es": null
+  },
   "verification": {
     "qa": {
       "passed": 23,
