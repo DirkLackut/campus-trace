@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:04,749
+Campus Trace: an evidence-based internship screening workflow.
+
+2
+00:00:06,000 --> 00:00:09,403
+Built with UiPath Maestro Automate Community Edition.
+
+3
+00:00:09,403 --> 00:00:11,834
+Here is my Community account.
+
+4
+00:00:11,834 --> 00:00:15,723
+All ten candidates and their resumes are fictional.
+
+5
+00:00:17,000 --> 00:00:26,941
+The vacancy requires an average of at least eighty out of one hundred, graduation in twenty twenty-six, and evidence of personal SQL use.
+
+6
+00:00:26,941 --> 00:00:29,534
+A sequential loop processes each candidate.
+
+7
+00:00:29,534 --> 00:00:36,018
+The AI agent reads the resume summary and extracts SQL evidence with an exact quote.
+
+8
+00:00:36,018 --> 00:00:40,340
+Explicit rules check the academic criteria and calculate the outcome.
+
+9
+00:00:40,340 --> 00:00:46,823
+Missing or ambiguous SQL evidence goes to human review when the academic criteria are met.
+
+10
+00:00:46,823 --> 00:00:52,442
+The recording shows the real Maestro execution, not the companion app's visual simulation.
+
+11
+00:01:23,000 --> 00:01:26,737
+Here, the view focuses on live execution progress.
+
+12
+00:01:26,737 --> 00:01:29,073
+The agent interprets the resume.
+
+13
+00:01:29,073 --> 00:01:35,146
+The workflow applies the criteria separately, keeping the candidate identifier and the evidence.
+
+14
+00:01:35,146 --> 00:01:41,686
+A technical error is recorded without treating it as a candidate's failure to qualify.
+
+15
+00:01:48,000 --> 00:01:49,778
+Valid results are preserved.
+
+16
+00:01:49,778 --> 00:01:56,890
+The workflow can retry missing candidates once, then checks for missing or duplicate identifiers before closing.
+
+17
+00:01:56,890 --> 00:02:00,891
+Review cases remain in the record with their reasons.
+
+18
+00:02:00,891 --> 00:02:05,336
+This keeps the batch complete and makes each outcome explainable.
+
+19
+00:02:26,000 --> 00:02:32,921
+This run completed with ten outcomes: six shortlisted, two requiring review, and two outside the criteria.
+
+20
+00:02:32,921 --> 00:02:39,842
+Candidate ten has an average of seventy-eight and no SQL evidence, so both reasons are retained.
+
+21
+00:02:39,842 --> 00:02:46,331
+The final results were copied directly from this instance and checked against the test reference.
+
+22
+00:02:50,000 --> 00:02:54,464
+Every record keeps an outcome, a reason, and traceable evidence.

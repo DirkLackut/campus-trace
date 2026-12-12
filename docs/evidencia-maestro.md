@@ -33,3 +33,11 @@ QA ahora asocia cada respuesta con el ID del iterator incluido en el input del A
 Evidencia original local: tmp/maestro-recuperacion-trace.json. Lote adaptado y resumen sin identificadores de cuenta en docs/evidencia. falloDemo se restauró a false antes de la verificación nominal final.
 
 Verificación final Cloud #6: 71,067 segundos, diez lecturas iniciales, cero pasos de incidencia o lecturaReintento ejecutados y balance adaptado 6/2/2 sin diferencias. Se comprobó falloDemo=false. Después de esa prueba, npm test volvió a dar 19 aprobadas, cero fallidas u omitidas. Traza original: tmp/maestro-nominal-final-trace.json.
+
+## Grabación y resultados directos · 11 de diciembre
+
+Maestro #7 completado, instancia fe5732fb-7dd9-4ea0-8be0-aadce0d9c0d2. La interfaz mostró un intervalo aproximado de 19:15:37–19:17:01 y duración 1m23s. Se observaron diez ejecuciones del agente y conciliación completada. La cuenta Community y el producto Maestro Automate figuran en la toma.
+
+Esta vez se copió directamente el valor final de resultados desde las variables de la instancia. [Lote real del video](evidencia/lote-video-real.json) contiene diez objetos, sin recalcular las reglas. npm run verificar validó IDs y citas, y una comparación con referencia.json confirmó los diez estados: seis preselecciones, dos revisiones y dos fuera. Así se cubre para #7 la comparación directa que quedaba pendiente en el método de las trazas anteriores. No reescribe el origen reconstruido de #4/#5/#6.
+
+La grabación original permanece local y privada. El montaje inglés de 2:56.02 conserva completo el tramo en ejecución, oculta el correo y muestra las variables finales. [Paquete local y controles](../entrega/README.md). Suite de cierre: 23 aprobadas, cero fallidas y cero omitidas. El generador oficial añadió isOverridable a cuatro recursos y creó bindings_v2.json vacío en AsistenteDocumental; se conservaron sin editar a mano. Las reglas y los prompts no cambiaron para grabar.

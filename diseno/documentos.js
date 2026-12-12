@@ -22,19 +22,20 @@ function draw(){
   titulo:["Conoce cada expediente.","Read the whole record."],
   excel:["Descargar Excel de muestra","Download sample Excel"],
   labelCV:["Currículo ficticio","Fictional résumé"],imprimir:["Imprimir / Guardar PDF","Print / Save PDF"],
-  uploadTitle:["Probar extracción de un CV ficticio","Test fictional résumé extraction"],limits:["PDF con texto · Máx. 10 MB / 20 páginas. Esta prueba extrae texto y sugiere campos; no confirma que el archivo sea un CV, no valida requisitos ni agrega candidatos al lote. Usa datos ficticios.","Text PDF · Up to 10 MB / 20 pages. This test extracts text and suggests fields; it does not confirm the file is a résumé, check eligibility or add candidates to the batch. Use fictional data."],
+  uploadTitle:["Cargar un CV ficticio","Upload a fictional résumé"],limits:["PDF con texto · Máx. 10 MB / 20 páginas. Extrae el texto, solicita el análisis de UiPath y revisa las fuentes antes de confirmar una ficha. Los PDF escaneados requieren OCR. Usa datos ficticios.","Text PDF · Up to 10 MB / 20 pages. Extract the text, request UiPath analysis and review sources before confirming a record. Scanned PDFs require OCR. Use fictional data."],
   textLabel:["Texto extraído por página","Extracted page text"],original:["Abrir PDF original","Open original PDF"],
   helpLabel:["ASISTENTE DEL EXPEDIENTE","RECORD ASSISTANT"],helpTitle:["Entiende la evidencia y el siguiente paso.","Understand the evidence and next step."],
-  helpMode:["Ayuda local con reglas y respuestas preparadas. La conversación con IA de UiPath está pendiente de conexión.","Local guidance with rules and prepared answers. UiPath AI conversation is awaiting integration."],
+  helpMode:["Consulta al agente con el CV completo y los criterios de la muestra. Cada consulta usa tu sesión de UiPath y puede tardar hasta varios minutos.","Ask the agent using the full résumé and sample criteria. Each query uses your UiPath session and may take several minutes."],
   explicar:["Explicar este expediente","Explain this record"],ayuda:["Cómo revisar un PDF","How to review a PDF"]
  };
  for(const [id,labels] of Object.entries(copy))$(id).textContent=t(...labels);
  $("excel").href="/api/excel?lang="+(en?"en":"es");
  $("curriculo").innerHTML='<p class="eyebrow">'+c.id+' · '+t("CURRÍCULO FICTICIO · ORIGINAL EN ESPAÑOL","FICTIONAL RÉSUMÉ · ENGLISH TRANSLATION")+'</p><h2>'+c.nombre+'</h2><p>'+v.carrera+'</p><p class="contact">'+c.correo+' · '+v.universidad+'</p><h3>'+t("Perfil profesional","Professional profile")+'</h3><p>'+v.perfil+'</p><h3>'+t("Formación académica","Education")+'</h3><p>'+v.carrera+'</p><p>'+t("Promedio: ","Average: ")+c.promedio+'/100 · '+t("Egreso: ","Graduation: ")+c.egreso+'</p><h3>'+t("Experiencia","Experience")+'</h3><p><strong>'+v.puesto+'</strong> · '+v.periodo+'</p><p>'+v.experiencia+'</p><h3>'+t("Proyecto destacado","Featured project")+'</h3><p><strong>'+v.proyecto+'</strong></p><blockquote>'+v.resumen+'</blockquote><p>'+v.logro+'</p><h3>'+t("Habilidades","Skills")+'</h3><p>'+v.habilidades+'</p><h3>'+t("Formación complementaria","Additional training")+'</h3><p>'+v.cursos.join(' · ')+'</p><h3>'+t("Idiomas","Languages")+'</h3><p>'+v.idiomas+'</p>';
  $("respuesta").textContent="";
+ window.dispatchEvent(new Event('campus:idioma'));
 }
 $("idioma").onclick=()=>{en=!en;draw();};
-$("candidato").onchange=draw;
+$("candidato").onchange=()=>{draw();window.dispatchEvent(new Event('campus:candidato'));};
 $("imprimir").onclick=()=>window.print();
 $("excel").onclick=e=>{if(location.protocol==="file:"){e.preventDefault();$("uploadStatus").textContent=t("Abre http://127.0.0.1:8122 para usar PDF y Excel.","Open http://127.0.0.1:8122 to use PDF and Excel.");}};
 $("explicar").onclick=()=>{
@@ -44,11 +45,12 @@ $("explicar").onclick=()=>{
  t("Fuente — Proyecto destacado: ","Source — Featured project: ")+c.resumen+"\n"+
  t("Resultado simulado. Puedes contrastar la explicación con el documento y derivar el expediente desde la mesa.","Simulated result. Check the explanation against the document and refer the record from the workspace.");
 };
-$("ayuda").onclick=()=>{$("respuesta").textContent=t("Selecciona un PDF ficticio. Revisa el texto de cada página y abre el original para compararlos. Un documento escaneado requiere OCR. Los campos sugeridos deben confirmarse antes de que el agente los analice. La conexión del análisis con Maestro está pendiente.","Select a fictional PDF. Review each page's text and open the original to compare. Scanned documents require OCR. Suggested fields need confirmation before agent analysis. The Maestro analysis integration is pending.");};
+$("ayuda").onclick=()=>{$("respuesta").textContent=t("Selecciona un PDF ficticio. Revisa el texto de cada página y abre el original para compararlos. Un documento escaneado requiere OCR. Solicita el análisis de UiPath, contrasta las citas y confirma los campos para crear la ficha normalizada. Un archivo ajeno no se incorpora como CV.","Select a fictional PDF. Review each page's text and open the original to compare. Scanned documents require OCR. Request UiPath analysis, compare the quotes and confirm the fields to create the normalized record. Unrelated files are not added as résumés.");};
 let uploadVersion=0;
 $("pdf").onchange=async()=>{
  const version=++uploadVersion,file=$("pdf").files[0];
  $("extraction").hidden=true;$("uploadStatus").textContent="";
+ window.dispatchEvent(new Event('campus:pdf-reset'));
  if(objectUrl){URL.revokeObjectURL(objectUrl);objectUrl=undefined;}
  if(!file)return;
  if(location.protocol==="file:"){$("uploadStatus").textContent=t("Usa http://127.0.0.1:8122 para extraer el PDF.","Use http://127.0.0.1:8122 for PDF extraction.");return;}
@@ -63,6 +65,7 @@ $("pdf").onchange=async()=>{
   $("campos").textContent=t("Datos sugeridos — promedio: ","Suggested fields — average: ")+(data.campos.promedio??t("desconocido","unknown"))+t(" · Egreso: "," · Graduation: ")+(data.campos.egreso??t("desconocido","unknown"));
   $("uploadStatus").textContent=data.estado==="requiere_ocr"?t("Requiere OCR. La capa de texto es insuficiente.","OCR required. Text layer is insufficient."):t("Texto extraído. Pendiente de revisión y análisis de IA.","Text extracted. Awaiting review and AI analysis.");
   objectUrl=URL.createObjectURL(file);$("original").href=objectUrl;
+  window.dispatchEvent(new CustomEvent('campus:pdf',{detail:{...data,nombreArchivo:file.name}}));
  }catch(e){if(version===uploadVersion)$("uploadStatus").textContent=e.message;}
 };
 draw();

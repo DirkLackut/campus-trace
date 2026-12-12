@@ -1,53 +1,47 @@
 # Recorrido de revisión de Traza Campus
 
-## Qué existe ahora
+El servidor debe estar iniciado con npm start desde campus-trace. Abrir http://127.0.0.1:8122. La integración PDF/asistente usa la sesión local de UiPath; cada consulta puede consumir cuota y tardar varios minutos. No enviar datos reales.
 
-La carpeta de trabajo es campus-trace dentro de Documents/ChatGPT/New project. Desde campus-trace, npm start inicia http://127.0.0.1:8122. Ese enlace permite la carga de PDF y la descarga Excel. Maestro tiene su solución dentro de PreseleccionSolution. Los documentos y SVG de marca se consultan desde el README y el estudio local. El logo, icono y colores forman parte de la aplicación.
+## 1. Portada y acceso
 
-La captura enviada por Dirk confirma sesión iniciada en la extensión UiPath y una solución detectada. La comprobación pendiente consiste en observar una ejecución real. La interfaz usa datos sintéticos y simula la lectura. El acceso es de demostración. El Flow ya está compilado y validado localmente. La recuperación por ID en Cloud sigue pendiente.
+1. Abrir Inicio y revisar el encabezado, los textos y el ejemplo de CV.
+2. Pulsar ES / EN y comprobar el idioma activo.
+3. Pulsar Entrar a la mesa y después Abrir sesión de demostración. No se necesita correo ni contraseña.
+4. Preparar lote y avanzar por la muestra. Abrir TC-004 y TC-010: el primero va a revisión; el segundo queda fuera por promedio y conserva la falta de SQL.
 
-## Probar la interfaz
+Esta mesa es una simulación visual. El Flow nativo de Maestro tiene evidencia real aparte.
 
-| Paso | Acción | Qué comprobar |
-|---|---|---|
-| Portada | Abrir diseno/inicio.html y desplazarse hacia abajo | Logo, idioma y acceso siguen visibles en la cabecera. |
-| Documentos | Explorar los diez currículos | Abrir TC-010 y comparar el documento con la explicación local. |
-| Exclusión | Elegir TC-010 y pulsar Ver lectura del agente | Fuera de criterio, promedio inferior a 80 y falta de evidencia SQL. |
-| Revisión | Elegir TC-004 y repetir lectura | Por revisar, falta de evidencia de SQL. |
-| Idioma | Pulsar English | La interfaz cambia. La cita original permanece en español. |
-| Acceso | Pulsar Entrar a la mesa y Abrir sesión de demostración | Aparece la mesa de lotes. |
-| Lote | Preparar lote, Ejecutar muestra, Procesar siguiente tramo dos veces y Ver preselección | 6 preseleccionados, 2 por revisar y 2 fuera. |
-| Evidencia | Abrir Registro y elegir un ID | Se pueden consultar su texto y los motivos. |
-| Derivación | Abrir Revisión, seleccionar TC-004 y Derivar a revisión | Se conserva el ID con seguimiento de derivación. |
-| Recuperación | En Probar escenario elegir Fallo del agente, ejecutar los tramos y Simular reparación y verificar | El cierre se bloquea hasta recuperar el expediente. |
-| Errores | Elegir 404, 503 y Sin conexión | Cada pantalla explica cómo recuperar la navegación. |
+## 2. Asistente sin cargar PDF
 
-Para las observaciones, indica la pantalla, lo que esperabas, lo que ocurrió y el cambio que prefieres. Puedes comenzar por tamaño del texto, colores, claridad del resultado y comodidad en el teléfono.
+1. Volver a Inicio y pulsar Explorar los diez currículos.
+2. Elegir TC-004 en Currículo ficticio y bajar a Asistente del expediente.
+3. En Documento de la consulta, elegir CV completo de la muestra.
+4. Confirmar datos ficticios. Escribir: «¿Por qué necesita revisión y qué evidencia falta?».
+5. Pulsar Consultar al agente y esperar. Comprobar respuesta y citas por página. La guía local está disponible sin llamar a la IA.
 
-## Abrir Maestro
+## 3. PDF, revisión y Excel
 
-En VS Code, usa Abrir solución y selecciona PreseleccionSolution/PreseleccionSolution.uipx. Dentro, abre Preseleccion/Preseleccion.flow. El lienzo debe contener el bucle expediente y el agente lectura. La sesión ya aparece iniciada en la captura. La siguiente verificación técnica será ejecutar con los datos sintéticos y contrastar las salidas, consumo disponible y recuperación.
+1. Abrir http://127.0.0.1:8122/cv/TC-010.pdf y guardar el archivo. En inglés, usar /cv/en/TC-010.pdf.
+2. Volver a Documentos. En Cargar un CV ficticio, seleccionar ese archivo.
+3. Revisar Texto extraído y Abrir PDF original.
+4. En Del documento a la ficha, confirmar que el PDF contiene datos ficticios y pulsar Analizar con UiPath.
+5. Esperar las propuestas. Para TC-010 deben aparecer Elena Vargas, promedio 78 y egreso 2026, con citas.
+6. Contrastar nombre, promedio y egreso con sus fuentes. Marcar He contrastado los campos… y pulsar Confirmar ficha.
+7. Verificar ID PDF propio, resultado Fuera de criterio y ambos motivos. Descargar Excel de esta ficha. El archivo contiene el registro revisado; la preselección estará vacía para este caso.
+8. Bajar al asistente, elegir PDF cargado y confirmar datos ficticios. Preguntar: «¿Qué tendría que verificar una persona antes de continuar?».
 
-## Historia de Git
+La ficha cargada se mantiene separada de los diez ejemplos PR-01. Al reiniciar el servidor se pierde el estado temporal. Los escaneados sin capa de texto requieren OCR y no se analizan como ausencia de habilidades.
 
-Actualizado el 10 de diciembre de 2026. Producto y QA tienen repositorios locales independientes, todavía sin commits ni remotos. El producto está en campus-trace; QA permanece dentro, excluido por .gitignore. El repositorio superior en New project no se modificó. Dirk autorizó commits locales desde este chat. Falta únicamente confirmar su correo de autor.
+## Qué comentar al terminar
 
-Los grupos de commits propuestos son los siguientes. Cada grupo se revisa y prueba antes de guardarlo, y tiene una descripción concreta.
+Indicar pantalla, botón, resultado esperado y resultado observado. Priorizar: claridad del acceso, revisión de campos, lectura de fuentes, espera de la IA, chat, descarga Excel y comportamiento en el teléfono. No hace falta cambiar arquitectura o añadir servicios para completar esta revisión.
 
-1. Requisitos, decisiones y referencias del reto.
-2. Identidad visual y documentos de marca.
-3. Portada, mesa y navegación bilingüe.
-4. Flow de Maestro y contrato de resultados.
-5. Recuperación y evidencia de las pruebas reales.
-6. README final, guion y materiales de entrega.
+Los repositorios producto y QA ya son públicos. Los cambios PDF/asistente de codex/pdf-asistente están publicados en producto PR #4 y QA PR #3, borradores basados en sus ramas de recuperación. Contienen commits reales y todavía no se han fusionado.
 
-QA tiene su propia secuencia de commits para el contrato, regresiones y validación del Flow. Un commit guarda un punto de revisión local. Un push publica los commits en el remoto configurado. La preferencia de Dirk es revisar grupos pequeños y mantener la historia por cambios.
+## Flujo de ramas y revisión
 
-## Recorrido añadido el 10 de diciembre
+Producto y QA conservan historias independientes. Preparar cada cambio en una rama codex/ y revisar su diff y comprobaciones antes de integrar. Si un requisito afecta ambos repositorios, enlazar los PR y verificar el conjunto con las dos carpetas presentes. Una clonación del producto no incluye QA. No usar push forzado en main.
 
-En la portada, pulsa Explorar los diez currículos. Selecciona un expediente y consulta su documento. Los archivos PDF de muestra están en diseno/cv. En Cargar un currículo, selecciona TC-010.pdf y comprueba que el texto incluya el nombre Elena Vargas y que los campos sugeridos sean promedio 78 y egreso 2026. El estado debe permanecer pendiente de revisión y análisis. El botón Descargar Excel de muestra genera un libro con los diez resultados y seis preselecciones. La ayuda local permite explicar el expediente seleccionado o consultar cómo revisar el PDF.
-## Actualización de Git del 10 de diciembre
+La CI autónoma de QA comprueba su contrato; las pruebas integradas se ejecutan localmente con el producto y la ejecución real de UiPath se acredita aparte. La protección de main y los controles obligatorios no están configurados como parte de este cierre. Issues y Projects son opciones de organización futura, no requisitos de la entrega.
 
-La raíz local del producto ya es campus-trace, en codex/inicio. QA conserva su propio repositorio y se excluye del principal. Dirk autorizó a Codex de escritorio crear los commits por bloques. La identidad de autor se está completando con sus datos. La publicación en GitHub requiere definir nombre, propietario y visibilidad.
-
-En Documentos, cambia a EN: perfil, formación, experiencia y proyectos deben aparecer en inglés. Imprimir / Guardar PDF conserva ese idioma. Descarga Excel y revisa Criteria, Records y Shortlist. La cita original permanece en español, acompañada de una columna de traducción. En ES aparecen Criterios, Registro y Preseleccion. Los diez PDF ingleses ya están en diseno/cv/en.
+Dirk pidió integrar el proyecto terminado el 11 de diciembre de 2026, sustituyendo la autorización anterior de publicar solo borradores sin merge. En la revisión previa pasaron 23 pruebas, cero fallidas u omitidas, y los checks remotos contrato de QA estaban aprobados. El estado final de integración se registra en CONTEXTO.md.

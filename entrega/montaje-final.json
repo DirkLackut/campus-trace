@@ -1,0 +1,216 @@
+{
+  "durationSeconds": 175,
+  "frameRate": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "parts": [
+    {
+      "id": "intro",
+      "duration": 2,
+      "at": 0
+    },
+    {
+      "id": "home",
+      "duration": 7,
+      "source": "tmp/video/2026-12-11 20-37-36.mp4",
+      "start": 1,
+      "at": 2
+    },
+    {
+      "id": "account",
+      "duration": 8,
+      "source": "tmp/video/2026-12-11 19-15-10.mp4",
+      "start": 3,
+      "mask": true,
+      "at": 9
+    },
+    {
+      "id": "flowA",
+      "duration": 58,
+      "source": "tmp/video/2026-12-11 19-15-10.mp4",
+      "start": 22,
+      "maskFor": 38,
+      "noFadeOut": true,
+      "at": 17
+    },
+    {
+      "id": "flowP",
+      "duration": 25,
+      "source": "tmp/video/2026-12-11 19-15-10.mp4",
+      "start": 80,
+      "progress": true,
+      "noFadeIn": true,
+      "noFadeOut": true,
+      "at": 75
+    },
+    {
+      "id": "flowZ",
+      "duration": 12,
+      "source": "tmp/video/2026-12-11 19-15-10.mp4",
+      "start": 105,
+      "noFadeIn": true,
+      "at": 100
+    },
+    {
+      "id": "result",
+      "duration": 15,
+      "source": "tmp/video/2026-12-11 19-15-10.mp4",
+      "start": 225,
+      "result": true,
+      "at": 112
+    },
+    {
+      "id": "pdfA",
+      "duration": 6,
+      "source": "tmp/video/2026-12-11 20-37-36.mp4",
+      "start": 134,
+      "at": 127
+    },
+    {
+      "id": "pdfB",
+      "duration": 10,
+      "source": "tmp/video/2026-12-11 20-37-36.mp4",
+      "start": 263,
+      "at": 133
+    },
+    {
+      "id": "pdfC",
+      "duration": 8,
+      "source": "tmp/video/2026-12-11 20-37-36.mp4",
+      "start": 276,
+      "at": 143
+    },
+    {
+      "id": "chatA",
+      "duration": 6,
+      "source": "tmp/video/2026-12-11 20-37-36.mp4",
+      "start": 315,
+      "at": 151
+    },
+    {
+      "id": "chatB",
+      "duration": 14,
+      "source": "tmp/video/2026-12-11 20-37-36.mp4",
+      "start": 418,
+      "at": 157
+    },
+    {
+      "id": "close",
+      "duration": 4,
+      "at": 171
+    }
+  ],
+  "flowRun": 7,
+  "instance": "fe5732fb-7dd9-4ea0-8be0-aadce0d9c0d2",
+  "continuousNativeExecution": [
+    22,
+    117
+  ],
+  "actualRunInterval": [
+    27,
+    111
+  ],
+  "counts": {
+    "preseleccion": 6,
+    "revision": 2,
+    "fuera": 2
+  },
+  "shortlist": [
+    "TC-001",
+    "TC-002",
+    "TC-003",
+    "TC-006",
+    "TC-007",
+    "TC-009"
+  ],
+  "transitions": "120ms fades out/in between chapters; no fades/cuts/speed changes across raw 22–117; reframed raw 80–105",
+  "appSession": {
+    "pdf": "Elena-Vargas.pdf",
+    "record": "PDF-CB620B2F",
+    "actualAnalysisAndChat": true,
+    "uiLanguage": "Spanish in both editions"
+  },
+  "outputs": [
+    {
+      "lang": "es",
+      "path": "entrega/Campus-Trace-final-es.mp4",
+      "voice": "Microsoft Laura",
+      "bytes": 8401005,
+      "sha256": "48d3af22a4bf4d2d1ef169243582e71c5408f6491a2d106d5a18d5fb5a13926b",
+      "subtitleCues": 26,
+      "subtitles": "burned in and SRT sidecar",
+      "decode": "passed",
+      "containerDurationSeconds": 175.00166666666667,
+      "audioMeanDb": -21.9,
+      "audioPeakDb": -4,
+      "reviewedFrames": [
+        1,
+        12,
+        28,
+        86,
+        117,
+        137,
+        161,
+        173
+      ]
+    },
+    {
+      "lang": "en",
+      "path": "entrega/Campus-Trace-final-en.mp4",
+      "voice": "Microsoft Zira",
+      "bytes": 8275586,
+      "sha256": "9e00c99936f9e4fef9fd4cd45faf7187b5014bb45dc0505118f740fe32f5bb25",
+      "subtitleCues": 26,
+      "subtitles": "burned in and SRT sidecar",
+      "decode": "passed",
+      "containerDurationSeconds": 175.00166666666667,
+      "audioMeanDb": -22.1,
+      "audioPeakDb": -3.7,
+      "reviewedFrames": [
+        1,
+        12,
+        28,
+        86,
+        117,
+        137,
+        161,
+        173
+      ]
+    }
+  ],
+  "status": "Agreed local project and delivery complete; owner reports form submitted and confirmation/copy of answers received; organizer validation and certificate pending",
+  "submission": {
+    "reportedDate": "2026-12-11",
+    "submittedBy": "Owner personally",
+    "evidence": "Owner statement in chat: form submitted and confirmation/copy of answers received",
+    "receiptInspectedByAssistant": false,
+    "organizerValidationConfirmed": false,
+    "certificateReceived": false
+  },
+  "publicVideos": {
+    "en": {
+      "url": "https://drive.google.com/file/d/17xUxlMVzZCvrkG4FuGDSTmWNF97LV8Jt/view?usp=drive_link",
+      "verifiedDate": "2026-12-11",
+      "verification": "Guest access without signing in; filename Campus-Trace-final-en.mp4; player duration 2:55; playback observed through 0:05 with English subtitles",
+      "limits": "Full remote playback and remote hash not checked"
+    },
+    "es": {
+      "url": "https://drive.google.com/file/d/1uMX4mIl2h0wd8NTesDHdBwfWrpwtC8jw/view?usp=drive_link",
+      "verifiedDate": "2026-12-11",
+      "verification": "Guest access without signing in; filename Campus-Trace-final-es.mp4; player duration 2:55; playback observed through 0:15 with Spanish subtitles",
+      "limits": "Full remote playback and remote hash not checked"
+    }
+  },
+  "verification": {
+    "qa": {
+      "passed": 23,
+      "failed": 0,
+      "skipped": 0
+    },
+    "independentMp4Duration": "mvhd box: both below 180 s; nominal 175 s within one frame",
+    "bothFullDecodes": "passed",
+    "ownerPlayback": "Owner approved both videos in chat"
+  }
+}

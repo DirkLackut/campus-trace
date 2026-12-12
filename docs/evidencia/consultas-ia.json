@@ -1,0 +1,38 @@
+[
+  {
+    "pregunta": "What should I review in this record?",
+    "respuesta": "This record shows a candidate with a valid academic profile (average 87/100, graduation 2026). However, the SQL skill evidence is ambiguous because it only mentions accompaniment during an SQL migration without personal task attribution. Review should focus on clarifying the candidate's direct use of SQL and verifying if the academic and graduation data meet the criteria.",
+    "fuentes": [
+      {
+        "pagina": 1,
+        "texto": "Sofía Castillo"
+      },
+      {
+        "pagina": 1,
+        "texto": "Average: 87/100 · Graduation: 2026"
+      },
+      {
+        "pagina": 1,
+        "texto": "I accompanied the team during an SQL migration."
+      }
+    ]
+  },
+  {
+    "pregunta": "What is the graduation year?",
+    "respuesta": "The graduation year is 2026 as explicitly stated in the education section. The document presents a candidate profile with a valid academic record. However, the SQL skill evidence is ambiguous because it only mentions accompaniment during an SQL migration without personal task attribution.",
+    "fuentes": [
+      {
+        "pagina": 1,
+        "texto": "Sofía Castillo"
+      },
+      {
+        "pagina": 1,
+        "texto": "Average: 87/100 · Graduation: 2026"
+      },
+      {
+        "pagina": 1,
+        "texto": "I accompanied the team during an SQL migration."
+      }
+    ]
+  }
+]
