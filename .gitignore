@@ -4,6 +4,7 @@ node_modules/
 !.env.example
 tmp/
 entrega/*.mp4
+entrega/*.mp3
 campus-trace-qa/
 # Configuración de evaluaciones y simulaciones vacías generadas por el diseñador
 PreseleccionSolution/Preseleccion/evals/

@@ -2,6 +2,8 @@
 
 Preparado el 11 de diciembre de 2026. **Pendiente de revisión del propietario y publicación.**
 
+Para revisar el contenido en español: Campus-Trace-narracion-es.mp3, audio local independiente de 1:59, con traducción de la narración en narracion-es.txt. Voz sintética Microsoft Helena Desktop; sin música ni comentarios añadidos. No sustituye la pista inglesa del MP4 ni mantiene sus pausas. Decodificación sin errores; pico −1.9 dB. La voz es es-ES. [Revisión del montaje y referencias](../docs/revision-video.md).
+
 En este equipo, abrir `Campus-Trace-demo-en.mp4` en esta carpeta. El MP4 es local y se excluye de Git: el enlace del formulario deberá ser el video publicado en YouTube, Google Drive o OneDrive con los permisos indicados, no una ruta de este equipo.
 
 - Duración: 2:56.02; 1920×1080; 30 fps; H.264/AAC; aproximadamente 5.5 MB.
