@@ -8,6 +8,8 @@
 
 A university internship screening demo for **Automate Campus Quest · Challenge 4**. Ten fictional candidates, a real UiPath agent inside a loop, explicit decision rules, and a record for every outcome.
 
+**Delivery completed · December 11, 2026.** The owner reports that he submitted the form and received the confirmation/copy of his answers. The agreed local project and challenge delivery are complete. Organizer validation and the participation certificate remain external follow-up; receipt of the answers does not establish approval or certificate issuance.
+
 **Traza Campus** is the Spanish product name. The interface and sample résumés support **ES / EN**.
 
 [Try locally](#try-locally) · [What works](#what-works) · [How it works](#how-it-works) · [Verification](#verification) · [Guía en español](docs/recorrido-de-revision.md)
@@ -95,7 +97,7 @@ Real Cloud checks were run separately:
 
 [Screening evidence and limits](docs/evidencia-maestro.md) · [PDF and assistant evidence](docs/pdf-asistente.md) · [Acceptance criteria](specs/001-preseleccion/spec.md)
 
-The owner completed the PDF → AI → human confirmation → Excel walkthrough. The December 11 closing check passed all 23 tests and bilingual browser checks again. Two 2:55 videos are ready in Spanish and English, with animated branding, quiet original music and burned-in subtitles. They preserve real Maestro run #7 from start to finish, show its directly exported 6/2/2 outcomes and include a newly recorded PDF/assistant walkthrough. The owner approved and published both editions on Google Drive. Guest access and playback through 0:05 (EN) and 0:15 (ES) were checked; full remote playback and remote file identity by hash were not checked. Form completion and submission remain with the owner. [Closing review](docs/cierre-2026-12-11.md) · [Video package and transition timings](entrega/README.md).
+The owner completed the PDF → AI → human confirmation → Excel walkthrough. The December 11 closing check passed all 23 tests and bilingual browser checks again. Two 2:55 videos are ready in Spanish and English, with animated branding, quiet original music and burned-in subtitles. They preserve real Maestro run #7 from start to finish, show its directly exported 6/2/2 outcomes and include a newly recorded PDF/assistant walkthrough. The owner approved and published both editions on Google Drive. Guest access and playback through 0:05 (EN) and 0:15 (ES) were checked; full remote playback and remote file identity by hash were not checked. The owner subsequently reported completing the form and receiving the confirmation/copy of his answers; the email itself was not inspected or stored in the repository. [Closing review](docs/cierre-2026-12-11.md) · [Video package and transition timings](entrega/README.md).
 
 These checks establish behavior on the fictional sample, not accuracy on arbitrary documents.
 

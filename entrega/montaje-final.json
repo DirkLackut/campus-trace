@@ -180,7 +180,15 @@
       ]
     }
   ],
-  "status": "Owner approved and published both final videos; Google Drive guest access and initial playback verified for both; owner will complete and submit the form",
+  "status": "Agreed local project and delivery complete; owner reports form submitted and confirmation/copy of answers received; organizer validation and certificate pending",
+  "submission": {
+    "reportedDate": "2026-12-11",
+    "submittedBy": "Owner personally",
+    "evidence": "Owner statement in chat: form submitted and confirmation/copy of answers received",
+    "receiptInspectedByAssistant": false,
+    "organizerValidationConfirmed": false,
+    "certificateReceived": false
+  },
   "publicVideos": {
     "en": {
       "url": "https://drive.google.com/file/d/17xUxlMVzZCvrkG4FuGDSTmWNF97LV8Jt/view?usp=drive_link",

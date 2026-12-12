@@ -1,8 +1,10 @@
 # Publicar y entregar
 
+**Recorrido completado:** el 11 de diciembre de 2026 Dirk informó que envió personalmente el formulario y recibió la confirmación/copia de sus respuestas. No volver a enviar. Guardar el correo en privado y mantener accesibles los videos. Validación y certificado pendientes del organizador. Los pasos siguientes se conservan como referencia, no como tareas pendientes.
+
 ## Google Drive · servicio elegido
 
-Dirk publicó el [MP4 final inglés de 2:55](https://drive.google.com/file/d/17xUxlMVzZCvrkG4FuGDSTmWNF97LV8Jt/view?usp=drive_link) y el [MP4 final español de 2:55](https://drive.google.com/file/d/1uMX4mIl2h0wd8NTesDHdBwfWrpwtC8jw/view?usp=drive_link). El 11 de diciembre se verificaron acceso sin sesión y reproducción inicial hasta 0:05 (EN) y 0:15 (ES); no toda la reproducción remota. Pegar el enlace inglés directo en el campo de video del formulario. Dirk completará y enviará personalmente el formulario, con guía del chat.
+Dirk publicó el [MP4 final inglés de 2:55](https://drive.google.com/file/d/17xUxlMVzZCvrkG4FuGDSTmWNF97LV8Jt/view?usp=drive_link) y el [MP4 final español de 2:55](https://drive.google.com/file/d/1uMX4mIl2h0wd8NTesDHdBwfWrpwtC8jw/view?usp=drive_link). El 11 de diciembre se verificaron acceso sin sesión y reproducción inicial hasta 0:05 (EN) y 0:15 (ES); no toda la reproducción remota. Se recomendó el enlace inglés directo para la única participación. Dirk completó el recorrido personalmente con guía del chat.
 
 1. Subir Campus-Trace-final-en.mp4 y Campus-Trace-final-es.mp4 a la carpeta Campus Trace.
 2. En cada archivo: Compartir → Acceso general → Cualquier persona con el enlace → Lector → Copiar enlace → Hecho.
@@ -20,4 +22,4 @@ Dirk publicó el [MP4 final inglés de 2:55](https://drive.google.com/file/d/17x
 
 [Carga en OneDrive — Microsoft](https://support.microsoft.com/es-es/onedrive/upload-photos-and-files-to-onedrive) · [Compartir — Microsoft](https://support.microsoft.com/es-es/onedrive/share-files-and-folders-in-microsoft-onedrive) · [Formulario](https://automatecampusquest.com/submit)
 
-Los finales están aprobados por Dirk. Ambos enlaces de Google Drive están incorporados al README y comprobados sin sesión. Falta que Dirk complete y envíe el formulario y conserve su confirmación. El repositorio no contiene los MP4.
+Los finales están aprobados por Dirk. Ambos enlaces de Google Drive están incorporados al README y comprobados sin sesión. Dirk informó del envío y de recibir la confirmación; el correo no se inspeccionó ni se almacena aquí. El repositorio no contiene los MP4.

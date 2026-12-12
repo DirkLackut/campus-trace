@@ -2,6 +2,18 @@
 
 Actualizado el 11 de diciembre de 2026. Leer AGENTS.md, esta nota, docs/repositorios.md y specs/001-preseleccion/spec.md al retomar. La comprobación de cierre actual está en docs/cierre-2026-12-11.md.
 
+## Cierre vigente · proyecto entregado
+
+El 11 de diciembre de 2026 Dirk informó en el chat que terminó y envió personalmente el formulario de Automate Campus Quest y recibió la confirmación/copia de sus respuestas. Solicitó guardar este cierre en README y contexto. La fuente de esta constancia es su declaración; no se abrió ni archivó el correo y no se dispone de un identificador de inscripción comprobado independientemente. No publicar datos personales del formulario o del correo.
+
+**El alcance local acordado y su entrega están completos.** App ES/EN, Maestro real, PDF con revisión humana, asistente, Excel, evidencias y dos videos finales de 2:55 aprobados por Dirk. Última suite funcional: 23 aprobadas, cero fallidas y cero omitidas. Ambos videos publicados por Dirk en Google Drive con acceso sin sesión y reproducción inicial comprobados; enlaces en README. No pedir repetir pruebas, volver a enviar el formulario ni iniciar otra prueba cronometrada.
+
+Siguiente paso: conservar la confirmación y mantener accesibles los videos; esperar la validación de los organizadores y la información del certificado. La recepción de respuestas no equivale a aceptación del proyecto, premio ni certificado emitido. No hay un plazo de certificado confirmado en la información oficial consultada. No programar avisos ni contactar a terceros sin solicitud de Dirk.
+
+Los PR de producto #4 y QA #3 permanecen en borrador, sin merge; la rama de entrega es codex/pdf-asistente, no main. El merge queda como gestión separada del repositorio, sin autorización vigente para realizarlo. OCR, hosting, BD, autenticación de producción y persistencia externa siguen fuera del cierre acordado. Las estimaciones anteriores de 70/85% y los pendientes de grabación, aprobación, publicación y formulario se conservan debajo como historial y quedan sustituidos por este cierre.
+
+## Historial de decisiones y comprobaciones
+
 ## Decisiones aprobadas
 
 Reto 4: diez candidatos sintéticos, Loop, Agent, reglas académicas y preselección explicable. SQL ausente o ambiguo con datos académicos válidos deriva a revisión. El incumplimiento académico tiene precedencia y conserva todos los motivos. Cada ID debe conservar exactamente un resultado; una incidencia técnica no excluye al candidato.

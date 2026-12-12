@@ -1,5 +1,7 @@
 # Videos finales para entrega
 
+**Entrega completada el 11 de diciembre de 2026, según informó Dirk en el chat:** formulario enviado y confirmación/copia de respuestas recibida. El correo no se inspeccionó ni se guarda en este repositorio. Quedan la validación del organizador y el certificado; el alcance local acordado está cerrado. Conservar los videos accesibles y la confirmación privada.
+
 **Usar estos dos archivos nuevos**, preparados con el estilo y la voz elegidos por Dirk:
 
 | Versión | Archivo local | Duración |
@@ -13,7 +15,7 @@ Comprobado el 11 de diciembre de 2026 sin iniciar sesión: nombres Campus-Trace-
 
 Ambos: 1080p, 30 fps, música instrumental original baja, logo animado al inicio/final, ejecución completa de Maestro, app, PDF y asistente reales. Los subtítulos están incorporados a la imagen; los SRT y guiones se guardan por separado. Metadatos y SHA-256 locales en montaje-final.json. MP4 locales ignorados por Git. Sus nombres no son enlaces de descarga en GitHub.
 
-[Tiempos exactos, transiciones, fuentes y comprobaciones](videos-finales.md). Los dos videos pasaron decodificación completa y revisión de fotogramas; el sistema mantiene 23/23 pruebas. Dirk aprobó ambos videos en el chat y eligió Google Drive para publicarlos. [Pasos de publicación y formulario](pasos-onedrive.md). No se ha enviado el formulario.
+[Tiempos exactos, transiciones, fuentes y comprobaciones](videos-finales.md). Los dos videos pasaron decodificación completa y revisión de fotogramas; la última suite funcional terminó 23/23. Dirk aprobó ambos videos en el chat y eligió Google Drive para publicarlos. [Pasos de publicación y formulario](pasos-onedrive.md), conservados como referencia del recorrido ya realizado.
 
 Las dos muestras de voz de 14.8 s permanecen como Campus-Trace-voz-A-es.mp3 (Laura, elegida) y Campus-Trace-voz-B-es.mp3 (Pablo), con versiones MP4 subtituladas.
 
