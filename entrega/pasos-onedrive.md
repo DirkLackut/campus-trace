@@ -1,0 +1,12 @@
+# Publicar y entregar
+
+1. Entrar en OneDrive y crear una carpeta llamada Campus Trace – Entrega.
+2. Usar Cargar → Archivos. En la carpeta local entrega, seleccionar Campus-Trace-final-es.mp4 y Campus-Trace-final-en.mp4. Esperar a que ambos terminen de cargar y abrirlos para comprobar reproducción.
+3. En cada video, usar Compartir y abrir la configuración del vínculo. Elegir Cualquiera/Cualquier persona con el vínculo y Puede ver. Aplicar y Copiar vínculo.
+4. Comprobar cada enlace en una ventana privada sin sesión. Debe reproducir sin pedir permiso o inicio de sesión. Si la cuenta universitaria impide Cualquiera, usar una cuenta personal que permita ese acceso.
+5. Para el formulario se recomienda el enlace directo del MP4 inglés. El español queda disponible como alternativa. Presentar una sola participación.
+6. Completar los datos reales del participante, correo de Community y condición de estudiante. Elegir Reto 4: Placement screening (advanced). Pegar el enlace y preparar unos quince minutos sin interrupciones. Iniciar las tres preguntas cronometradas solo al estar listo; revisar y enviar una vez. Guardar la confirmación.
+
+[Carga en OneDrive — Microsoft](https://support.microsoft.com/es-es/onedrive/upload-photos-and-files-to-onedrive) · [Compartir — Microsoft](https://support.microsoft.com/es-es/onedrive/share-files-and-folders-in-microsoft-onedrive) · [Formulario](https://automatecampusquest.com/submit)
+
+Los finales están aprobados por Dirk. Subida, enlace público y envío todavía pendientes. Cuando se disponga del enlace, incorporarlo al README del proyecto; el repositorio no contiene los MP4.

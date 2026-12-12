@@ -180,7 +180,7 @@
       ]
     }
   ],
-  "status": "Local final exports verified; owner playback, publication and submission pending",
+  "status": "Owner approved both final videos; publication, public link verification and submission pending",
   "verification": {
     "qa": {
       "passed": 23,
@@ -189,6 +189,6 @@
     },
     "independentMp4Duration": "mvhd box: both below 180 s; nominal 175 s within one frame",
     "bothFullDecodes": "passed",
-    "ownerPlayback": "pending"
+    "ownerPlayback": "Owner approved both videos in chat"
   }
 }

@@ -13,7 +13,7 @@ Revisión del 10 de diciembre de 2026. Se contrastó el PDF original de Download
 | Elaborar preselección | Resultado por ID y conciliación; referencia de seis preselecciones | Balance adaptado 6/2/2 comprobado |
 | Cada ejecución termina en 24 horas como máximo | Diseño breve, sin esperar respuestas durante varios días | 92,389 segundos en la muestra |
 | Gestionar errores | Bloqueo y recuperación en prototipo | Rutas y reintento por ID implementados; fallo sintético recuperado en Cloud. Persistencia y caída real pendientes |
-| Video de principio a fin, nombre de cuenta visible y datos ficticios explicados | Dos MP4 locales 1080p ES/EN, ejecución #7 completa a velocidad original, app/PDF/asistente reales, cuenta visible y correo oculto | Preparados, ambos 2:55.00, subtítulos incorporados; faltan reproducción del propietario y enlace publicado |
+| Video de principio a fin, nombre de cuenta visible y datos ficticios explicados | Dos MP4 locales 1080p ES/EN, ejecución #7 completa a velocidad original, app/PDF/asistente reales, cuenta visible y correo oculto | Preparados, ambos 2:55.00, subtítulos incorporados; Dirk aprobó los finales; falta enlace publicado |
 
 El límite de tres minutos está confirmado también en la página oficial del evento, apartado Step 3: Submit your Flow. El PDF pide que la ejecución sea visible de principio a fin. Carga PDF, Excel, portada y asistente son ampliaciones aprobadas por Dirk. La interpretación de PDF y las consultas al agente ya están integradas mediante la CLI local; ver docs/pdf-asistente.md para la evidencia.
 

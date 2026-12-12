@@ -4,12 +4,12 @@
 
 | Versión | Archivo local | Duración |
 |---|---|---|
-| Español · Laura · subtítulos ES | [Campus-Trace-final-es.mp4](Campus-Trace-final-es.mp4) | 2:55.00 |
-| Inglés · Zira · subtítulos EN | [Campus-Trace-final-en.mp4](Campus-Trace-final-en.mp4) | 2:55.00 |
+| Español · Laura · subtítulos ES | `Campus-Trace-final-es.mp4` | 2:55.00 |
+| Inglés · Zira · subtítulos EN | `Campus-Trace-final-en.mp4` | 2:55.00 |
 
-Ambos: 1080p, 30 fps, música instrumental original baja, logo animado al inicio/final, ejecución completa de Maestro, app, PDF y asistente reales. Los subtítulos están incorporados a la imagen; los SRT y guiones se guardan por separado. Metadatos y SHA-256 en montaje-final.json. MP4 locales ignorados por Git.
+Ambos: 1080p, 30 fps, música instrumental original baja, logo animado al inicio/final, ejecución completa de Maestro, app, PDF y asistente reales. Los subtítulos están incorporados a la imagen; los SRT y guiones se guardan por separado. Metadatos y SHA-256 en montaje-final.json. MP4 locales ignorados por Git. Sus nombres no son enlaces de descarga en GitHub; añadir aquí el enlace público cuando Dirk lo obtenga de OneDrive.
 
-[Tiempos exactos, transiciones, fuentes y comprobaciones](videos-finales.md). Los dos videos pasaron decodificación completa y revisión de fotogramas; el sistema mantiene 23/23 pruebas. Revisar la reproducción antes de compartir. Para OneDrive, subir ambos MP4 y compartir un enlace directo al video elegido con acceso para cualquiera que tenga el enlace. Comprobarlo sin permisos del propietario antes de pegarlo en el formulario. No se ha publicado ni enviado automáticamente.
+[Tiempos exactos, transiciones, fuentes y comprobaciones](videos-finales.md). Los dos videos pasaron decodificación completa y revisión de fotogramas; el sistema mantiene 23/23 pruebas. Dirk aprobó ambos videos en el chat. Para OneDrive, subir ambos MP4 y compartir un enlace directo al video elegido con acceso para cualquiera que tenga el enlace. Comprobarlo sin permisos del propietario antes de pegarlo en el formulario. No se ha publicado ni enviado automáticamente.
 
 Las dos muestras de voz de 14.8 s permanecen como Campus-Trace-voz-A-es.mp3 (Laura, elegida) y Campus-Trace-voz-B-es.mp3 (Pablo), con versiones MP4 subtituladas.
 
