@@ -36,7 +36,7 @@ La ficha cargada se mantiene separada de los diez ejemplos PR-01. Al reiniciar e
 
 Indicar pantalla, botón, resultado esperado y resultado observado. Priorizar: claridad del acceso, revisión de campos, lectura de fuentes, espera de la IA, chat, descarga Excel y comportamiento en el teléfono. No hace falta cambiar arquitectura o añadir servicios para completar esta revisión.
 
-Los repositorios producto y QA ya son públicos. Los cambios PDF/asistente de codex/pdf-asistente están publicados en producto PR #4 y QA PR #3, borradores basados en sus ramas de recuperación. Contienen commits reales y todavía no se han fusionado.
+Los repositorios producto y QA son públicos. El 11 de diciembre Dirk pidió integrar la entrega terminada: producto #4, #3 y #2, junto con el documental #1, y QA #3, #2 y #1 quedaron fusionados. main contiene el proyecto completo en ambos repositorios. La suite previa terminó con 23 aprobadas y los árboles integrados coinciden con los revisados. El formulario fue enviado personalmente por Dirk, quien informó de recibir la confirmación/copia de respuestas.
 
 ## Flujo de ramas y revisión
 
