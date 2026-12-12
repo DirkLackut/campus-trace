@@ -1,0 +1,23 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "AsistenteDocumental",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "63d19d0d-62d3-483a-af67-f48be54140c6",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "AsistenteDocumental"
+    },
+    "locks": [],
+    "key": "31efae27-c709-48e8-8e51-1157710cc4d6",
+    "files": []
+  }
+}

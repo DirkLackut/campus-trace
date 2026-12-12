@@ -1,0 +1,391 @@
+{
+  "proveedor": "UiPath / GPT-4.1 mini",
+  "alcance": "Diez PDF completos en español, propuestas revisadas contra fuentes. Datos sintéticos.",
+  "resultados": [
+    {
+      "id": "TC-001",
+      "campos": {
+        "nombre": "Valeria Ríos",
+        "promedio": 91,
+        "egreso": 2026
+      },
+      "sql": {
+        "nivel": "acreditado",
+        "evidencia": {
+          "pagina": 1,
+          "texto": "Construí consultas SQL para analizar ventas."
+        }
+      },
+      "fuentes": [
+        {
+          "pagina": 1,
+          "texto": "Valeria Ríos"
+        },
+        {
+          "pagina": 1,
+          "texto": "Promedio: 91/100"
+        },
+        {
+          "pagina": 1,
+          "texto": "Egreso: 2026"
+        },
+        {
+          "pagina": 1,
+          "texto": "Construí consultas SQL para analizar ventas."
+        }
+      ],
+      "resultado": {
+        "id": "TC-001",
+        "estado": "preseleccion",
+        "motivos": [],
+        "evidencia": "Construí consultas SQL para analizar ventas."
+      }
+    },
+    {
+      "id": "TC-002",
+      "campos": {
+        "nombre": "Mateo Duarte",
+        "promedio": 86,
+        "egreso": 2026
+      },
+      "sql": {
+        "nivel": "acreditado",
+        "evidencia": {
+          "pagina": 1,
+          "texto": "Automaticé consultas SQL y reportes semanales."
+        }
+      },
+      "fuentes": [
+        {
+          "pagina": 1,
+          "texto": "Mateo Duarte"
+        },
+        {
+          "pagina": 1,
+          "texto": "Promedio: 86/100"
+        },
+        {
+          "pagina": 1,
+          "texto": "Egreso: 2026"
+        },
+        {
+          "pagina": 1,
+          "texto": "Automaticé consultas SQL y reportes semanales."
+        }
+      ],
+      "resultado": {
+        "id": "TC-002",
+        "estado": "preseleccion",
+        "motivos": [],
+        "evidencia": "Automaticé consultas SQL y reportes semanales."
+      }
+    },
+    {
+      "id": "TC-003",
+      "campos": {
+        "nombre": "Lucía Pineda",
+        "promedio": 92,
+        "egreso": 2026
+      },
+      "sql": {
+        "nivel": "acreditado",
+        "evidencia": {
+          "pagina": 1,
+          "texto": "Escribí SQL para agrupar series de tiempo."
+        }
+      },
+      "fuentes": [
+        {
+          "pagina": 1,
+          "texto": "Lucía Pineda"
+        },
+        {
+          "pagina": 1,
+          "texto": "Promedio: 92/100"
+        },
+        {
+          "pagina": 1,
+          "texto": "Egreso: 2026"
+        },
+        {
+          "pagina": 1,
+          "texto": "Escribí SQL para agrupar series de tiempo."
+        }
+      ],
+      "resultado": {
+        "id": "TC-003",
+        "estado": "preseleccion",
+        "motivos": [],
+        "evidencia": "Escribí SQL para agrupar series de tiempo."
+      }
+    },
+    {
+      "id": "TC-004",
+      "campos": {
+        "nombre": "Daniela Vega",
+        "promedio": 88,
+        "egreso": 2026
+      },
+      "sql": {
+        "nivel": "ausente",
+        "evidencia": null
+      },
+      "fuentes": [
+        {
+          "pagina": 1,
+          "texto": "Daniela Vega"
+        },
+        {
+          "pagina": 1,
+          "texto": "Promedio: 88/100"
+        },
+        {
+          "pagina": 1,
+          "texto": "Egreso: 2026"
+        }
+      ],
+      "resultado": {
+        "id": "TC-004",
+        "estado": "revision",
+        "motivos": [
+          "sql_ausente"
+        ],
+        "evidencia": null
+      }
+    },
+    {
+      "id": "TC-005",
+      "campos": {
+        "nombre": "Andrés Solís",
+        "promedio": 95,
+        "egreso": 2025
+      },
+      "sql": {
+        "nivel": "acreditado",
+        "evidencia": {
+          "pagina": 1,
+          "texto": "Consulté inventarios con SQL."
+        }
+      },
+      "fuentes": [
+        {
+          "pagina": 1,
+          "texto": "Andrés Solís"
+        },
+        {
+          "pagina": 1,
+          "texto": "Promedio: 95/100"
+        },
+        {
+          "pagina": 1,
+          "texto": "Egreso: 2025"
+        },
+        {
+          "pagina": 1,
+          "texto": "Consulté inventarios con SQL."
+        }
+      ],
+      "resultado": {
+        "id": "TC-005",
+        "estado": "fuera",
+        "motivos": [
+          "egreso_fuera"
+        ],
+        "evidencia": "Consulté inventarios con SQL."
+      }
+    },
+    {
+      "id": "TC-006",
+      "campos": {
+        "nombre": "Camila Torres",
+        "promedio": 80,
+        "egreso": 2026
+      },
+      "sql": {
+        "nivel": "acreditado",
+        "evidencia": {
+          "pagina": 1,
+          "texto": "Usé SQL para conciliar movimientos."
+        }
+      },
+      "fuentes": [
+        {
+          "pagina": 1,
+          "texto": "Camila Torres"
+        },
+        {
+          "pagina": 1,
+          "texto": "Promedio: 80/100"
+        },
+        {
+          "pagina": 1,
+          "texto": "Egreso: 2026"
+        },
+        {
+          "pagina": 1,
+          "texto": "Usé SQL para conciliar movimientos."
+        }
+      ],
+      "resultado": {
+        "id": "TC-006",
+        "estado": "preseleccion",
+        "motivos": [],
+        "evidencia": "Usé SQL para conciliar movimientos."
+      }
+    },
+    {
+      "id": "TC-007",
+      "campos": {
+        "nombre": "Diego Molina",
+        "promedio": 89,
+        "egreso": 2026
+      },
+      "sql": {
+        "nivel": "acreditado",
+        "evidencia": {
+          "pagina": 1,
+          "texto": "Validé reportes con consultas SQL."
+        }
+      },
+      "fuentes": [
+        {
+          "pagina": 1,
+          "texto": "Diego Molina"
+        },
+        {
+          "pagina": 1,
+          "texto": "Promedio: 89/100"
+        },
+        {
+          "pagina": 1,
+          "texto": "Egreso: 2026"
+        },
+        {
+          "pagina": 1,
+          "texto": "Validé reportes con consultas SQL."
+        }
+      ],
+      "resultado": {
+        "id": "TC-007",
+        "estado": "preseleccion",
+        "motivos": [],
+        "evidencia": "Validé reportes con consultas SQL."
+      }
+    },
+    {
+      "id": "TC-008",
+      "campos": {
+        "nombre": "Sofía Castillo",
+        "promedio": 87,
+        "egreso": 2026
+      },
+      "sql": {
+        "nivel": "ambiguo",
+        "evidencia": {
+          "pagina": 1,
+          "texto": "Acompañé al equipo durante una migración SQL."
+        }
+      },
+      "fuentes": [
+        {
+          "pagina": 1,
+          "texto": "Sofía Castillo"
+        },
+        {
+          "pagina": 1,
+          "texto": "Promedio: 87/100"
+        },
+        {
+          "pagina": 1,
+          "texto": "Egreso: 2026"
+        },
+        {
+          "pagina": 1,
+          "texto": "Acompañé al equipo durante una migración SQL."
+        }
+      ],
+      "resultado": {
+        "id": "TC-008",
+        "estado": "revision",
+        "motivos": [
+          "sql_ambiguo"
+        ],
+        "evidencia": "Acompañé al equipo durante una migración SQL."
+      }
+    },
+    {
+      "id": "TC-009",
+      "campos": {
+        "nombre": "Gabriel Méndez",
+        "promedio": 93,
+        "egreso": 2026
+      },
+      "sql": {
+        "nivel": "acreditado",
+        "evidencia": {
+          "pagina": 1,
+          "texto": "Desarrollé un tablero con consultas SQL."
+        }
+      },
+      "fuentes": [
+        {
+          "pagina": 1,
+          "texto": "Gabriel Méndez"
+        },
+        {
+          "pagina": 1,
+          "texto": "Promedio: 93/100"
+        },
+        {
+          "pagina": 1,
+          "texto": "Egreso: 2026"
+        },
+        {
+          "pagina": 1,
+          "texto": "Desarrollé un tablero con consultas SQL."
+        }
+      ],
+      "resultado": {
+        "id": "TC-009",
+        "estado": "preseleccion",
+        "motivos": [],
+        "evidencia": "Desarrollé un tablero con consultas SQL."
+      }
+    },
+    {
+      "id": "TC-010",
+      "campos": {
+        "nombre": "Elena Vargas",
+        "promedio": 78,
+        "egreso": 2026
+      },
+      "sql": {
+        "nivel": "ausente",
+        "evidencia": null
+      },
+      "fuentes": [
+        {
+          "pagina": 1,
+          "texto": "Elena Vargas"
+        },
+        {
+          "pagina": 1,
+          "texto": "Promedio: 78/100"
+        },
+        {
+          "pagina": 1,
+          "texto": "Egreso: 2026"
+        }
+      ],
+      "resultado": {
+        "id": "TC-010",
+        "estado": "fuera",
+        "motivos": [
+          "promedio_insuficiente",
+          "sql_ausente"
+        ],
+        "evidencia": null
+      }
+    }
+  ]
+}

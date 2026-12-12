@@ -27,10 +27,10 @@ async function extractPdf(data){
   const promedio=unique(averages),egreso=unique(years);
   return {paginas,texto,estado:texto.trim().length<30?"requiere_ocr":"pendiente_revision",
    campos:{promedio:promedio.length===1&&promedio[0]<=100?promedio[0]:null,egreso:egreso.length===1?egreso[0]:null},
-   advertencias:["Confirma el texto y los campos antes de analizar. La interpretación con IA está pendiente de conexión."]};
+   advertencias:["Revisa el texto extraído. Las propuestas de IA requieren contrastar las fuentes y confirmar los campos."]};
  }finally{await task.destroy();}
 }
-async function workbook(lang="es"){
+async function workbook(lang="es",revisada=null){
  const en=lang==="en",t=(es,eng)=>en?eng:es;
  const states={preseleccion:t("Preselección","Shortlisted"),revision:t("Por revisar","Needs review"),fuera:t("Fuera de criterio","Outside criteria")};
  const reasons={promedio_insuficiente:t("Promedio inferior a 80/100.","Average below 80/100."),egreso_fuera:t("Egreso fuera de 2026.","Graduation outside 2026."),sql_ausente:t("Falta evidencia de SQL.","No SQL evidence."),sql_ambiguo:t("La mención de SQL no acredita uso propio.","SQL is mentioned without evidence of personal use.")};
@@ -41,14 +41,15 @@ async function workbook(lang="es"){
   textColor:header?"#ffffff":"#192d43",fontWeight:header?"bold":undefined,
   wrap:true,height:header?28:54,alignVertical:"top"
  }));
- const results=candidatos.map(c=>({c,result:evaluarExpediente(c)}));
- const toRow=({c,result:r})=>[c.id,c.nombre,c.promedio,c.egreso,states[r.estado],r.motivos.map(k=>reasons[k]).join(" "),r.evidencia||"",c.correo,...(en?[r.evidencia?c.en.resumen:""]:[])];
+ const results=revisada?[{c:revisada,result:revisada.resultado}]:candidatos.map(c=>({c,result:evaluarExpediente(c)}));
+ const toRow=({c,result:r})=>[c.id,c.nombre,c.promedio,c.egreso,states[r.estado],r.motivos.map(k=>reasons[k]).join(" "),r.evidencia||"",c.correo||"",...(en?[r.evidencia?c.en?.resumen||"":""]:[])];
  const rows=results.map(toRow),shortlist=results.filter(r=>r.result.estado==="preseleccion").map(toRow);
  const headings=en?["ID","Name","Average /100","Graduation","Simulated result","Reasons","Original CV quote (Spanish)","Fictional email","English translation of quote"]:["ID","Nombre","Promedio /100","Egreso","Resultado simulado","Motivos","Cita original del CV","Correo ficticio"];
+ if(revisada){headings[4]=t("Resultado revisado","Reviewed result");headings[6]=t("Cita original del PDF","Original PDF quote");if(en)headings[8]='Translation (if available)';}
  const table=(sheet,items)=>({sheet,data:[styleRow(headings,true),...items.map(r=>styleRow(r))],columns:[14,24,18,12,23,46,58,30,...(en?[58]:[])].map(width=>({width})),stickyRowsCount:1});
  const sheets=[
  {sheet:t("Criterios","Criteria"),data:[
-  styleRow(["Campus Trace · PR-01",t("Muestra sintética · resultados simulados","Synthetic sample · simulated results")],true),
+  styleRow([revisada?"Campus Trace · "+revisada.id:"Campus Trace · PR-01",revisada?t("CV ficticio revisado · extracción IA confirmada","Reviewed fictional CV · confirmed AI extraction"):t("Muestra sintética · resultados simulados","Synthetic sample · simulated results")],true),
   styleRow([t("Promedio mínimo","Minimum average"),80]),styleRow([t("Año de egreso","Graduation year"),2026]),styleRow([t("Habilidad","Skill"),t("SQL con evidencia","SQL supported by evidence")])
  ],columns:[{width:32},{width:58}]},
  table(t("Registro","Records"),rows),table(t("Preseleccion","Shortlist"),shortlist)
@@ -63,22 +64,27 @@ async function workbook(lang="es"){
  }}};
  return writeExcelFile(sheets,{features:[filters]}).toBuffer();
 }
-function createServer(){
+function createServer(options={}){
+ const documental=require('./servicio-documental.cjs').servicioDocumental(options.iaRunner);
  return http.createServer(async(req,res)=>{
   try{
    // Local document processing is same-origin and binds only to loopback.
    if(req.headers.origin&&req.headers.origin!=="http://"+req.headers.host)return json(res,403,{error:"Origen no permitido."});
    const url=new URL(req.url,"http://localhost"),pathname=url.pathname;
+   if(await documental.handle(req,res,url,json))return;
    if(req.method==="POST"&&pathname==="/api/pdf"){
     const chunks=[];let size=0;
     for await(const chunk of req){size+=chunk.length;if(size>MAX_BYTES){json(res,413,{error:"Máximo 10 MB."});return;}chunks.push(chunk);}
-    return json(res,200,await extractPdf(Buffer.concat(chunks)));
+    const doc=await extractPdf(Buffer.concat(chunks));
+    return json(res,200,{...doc,documentoId:documental.registrar(doc)});
    }
    if(req.method!=="GET")return json(res,405,{error:"Método no permitido."});
    if(pathname==="/api/excel"){
     const lang=url.searchParams.get("lang")==="en"?"en":"es";
-    const output=await workbook(lang);
-    res.writeHead(200,{"Content-Type":"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet","Content-Disposition":'attachment; filename="campus-trace-'+lang+'.xlsx"'});
+    const id=url.searchParams.get('documento');const ficha=id?documental.ficha(id):null;
+    if(id&&!ficha)return json(res,404,{error:'Confirma la ficha antes de exportarla.'});
+    const output=await workbook(lang,ficha);
+    res.writeHead(200,{"Content-Type":"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet","Content-Disposition":'attachment; filename="campus-trace-'+(ficha?ficha.id+'-':'')+lang+'.xlsx"'});
     return res.end(output);
    }
    const relative=decodeURIComponent(pathname==="/"?"/inicio.html":pathname);

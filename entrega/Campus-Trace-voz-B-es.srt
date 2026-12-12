@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:02,410
+Cada expediente cuenta.
+
+2
+00:00:02,460 --> 00:00:08,040
+Con Traza Campus, revisamos currículos
+ficticios y mostramos la evidencia.
+
+3
+00:00:08,090 --> 00:00:10,860
+Las dudas pasan a revisión humana.
+
+4
+00:00:10,910 --> 00:00:14,080
+Cada resultado conserva su motivo.

@@ -4,5 +4,23 @@
 <div class="document-layout"><aside class="controls"><label id="labelCV" for="candidato"></label><select id="candidato"></select><button id="imprimir"></button>
 <hr><h2 id="uploadTitle"></h2><p id="limits" class="sample"></p><input id="pdf" type="file" accept=".pdf,application/pdf"><p id="uploadStatus" role="status"></p><div id="extraction" hidden><label id="textLabel" for="texto"></label><textarea id="texto" rows="10" readonly></textarea><p id="campos"></p><a id="original" target="_blank" rel="noopener"></a></div>
 </aside><article id="curriculo" class="cv" lang="es"></article></div>
-<section class="assistant"><div><p class="eyebrow" id="helpLabel"></p><h2 id="helpTitle"></h2><p id="helpMode" class="sample"></p></div><div class="help-actions"><button id="explicar"></button><button id="ayuda"></button></div><div id="respuesta" role="status"></div></section>
-</main><script src="muestra.js"></script><script src="perfiles.js"></script><script src="documentos.js"></script></body></html>
+<section class="review-panel" id="revisionPDF" hidden aria-labelledby="revisionTitle">
+<p class="eyebrow" id="reviewLabel"></p><h2 id="revisionTitle"></h2><p id="reviewDescription"></p>
+<label class="check"><input id="pdfFicticio" type="checkbox"><span data-copy="fiction"></span></label><button id="analizarPDF" class="primary" type="button"></button><p id="analisisStatus" role="status"></p><div id="analisisResumen"></div>
+<form id="revisionForm" hidden><div class="field-grid">
+<label><span data-copy="name"></span><input id="revNombre" required maxlength="160"><span data-copy="source"></span><textarea id="srcNombre" rows="2" required></textarea></label>
+<label><span data-copy="average"></span><input id="revPromedio" type="number" min="0" max="100" step="0.01" required><span data-copy="source"></span><textarea id="srcPromedio" rows="2" required></textarea></label>
+<label><span data-copy="graduation"></span><input id="revEgreso" type="number" min="2000" max="2100" step="1" required><span data-copy="source"></span><textarea id="srcEgreso" rows="2" required></textarea></label>
+</div><label class="check"><input id="confirmacion" type="checkbox" required><span id="confirmCopy"></span></label><button id="confirmarPDF" type="submit"></button></form>
+<article id="fichaPDF" class="cv" hidden></article><a id="excelPDF" class="primary" hidden></a>
+</section>
+<section class="assistant" aria-labelledby="helpTitle"><div><p class="eyebrow" id="helpLabel"></p><h2 id="helpTitle"></h2><p id="helpMode" class="sample"></p></div>
+<div class="assistant-head"><span class="agent-mark" aria-hidden="true">CT</span><div><strong>UiPath · GPT-4.1 mini</strong><p id="agentContext"></p></div></div>
+<label for="chatContext" id="chatContextLabel"></label><select id="chatContext"><option value="sample" id="contextSample"></option><option value="upload" id="contextUpload" disabled></option></select>
+<div class="help-actions"><button id="chatAnalyze" type="button" hidden></button><a id="chatExcel" class="primary"></a></div><p id="chatExportHint" class="sample"></p>
+<label class="check"><input id="datosFicticios" type="checkbox"><span id="fictionCopy"></span></label>
+<div id="chatHistory" role="log" aria-live="polite" aria-relevant="additions"></div>
+<form id="chatForm"><label for="consulta" id="queryLabel"></label><textarea id="consulta" rows="3" maxlength="1200" required></textarea><button id="enviarConsulta" class="primary" type="submit"></button></form><p id="chatStatus" role="status"></p>
+<details><summary id="localGuidance"></summary><div class="help-actions"><button id="explicar" type="button"></button><button id="ayuda" type="button"></button></div><div id="respuesta" role="status"></div></details>
+</section>
+</main><script src="muestra.js"></script><script src="perfiles.js"></script><script src="documentos.js"></script><script src="documental-ui.js"></script></body></html>
