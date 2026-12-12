@@ -1,6 +1,6 @@
 # Traza Campus · estado vigente
 
-Actualizado el 10 de diciembre de 2026. Leer AGENTS.md, esta nota, docs/repositorios.md y specs/001-preseleccion/spec.md al retomar.
+Actualizado el 11 de diciembre de 2026. Leer AGENTS.md, esta nota, docs/repositorios.md y specs/001-preseleccion/spec.md al retomar. La comprobación de cierre actual está en docs/cierre-2026-12-11.md.
 
 ## Decisiones aprobadas
 
@@ -54,3 +54,11 @@ Avance orientativo del alcance local: 85%. El siguiente paso es la prueba de Dir
 Dirk recorrió el lote 10/10 y derivó TC-004 y TC-008. El chat explicó correctamente TC-010 y el supuesto de promedio 90 manteniendo el real 78. La pregunta de turismo mostró una desviación de alcance. Se corrigió RF-15 en la spec, prompt y servidor: clasificación booleana obligatoria, negativa fija ES/EN sin citas y turnos rechazados fuera del historial. Tres consultas reales finales pasaron (turismo, mixta EN, supuesto pertinente). PDF TC-010 extrajo los campos correctos, propuso una fuente de nombre incorrecta y la confirmación la bloqueó; corrección humana a la cita «Elena Vargas» comprobada con la misma salida real. No esconder esta necesidad de revisión. Hubo antes un fallo de esquema por señal omitida; prompt reforzado y nueva versión comprobada. Evidencia: docs/evidencia/alcance-asistente.json y docs/pdf-asistente.md.
 
 23 pruebas locales aprobadas; navegador ES/EN 390/1280 y teclado. Preseleccion no cambió; lote guardado verificado sin repetir la ejecución real. Servidor actualizado PID 18724, http://127.0.0.1:8122/documentos.html HTTP 200. El reinicio perdió el historial temporal del servidor; refrescar la página. Siguiente paso para Dirk: cargar el PDF ficticio, analizar, revisar campos y citas, confirmar ficha y descargar Excel. Commits locales de esta corrección aún no publicados; no hacer push ni merge sin la autorización específica.
+
+## Cierre comprobado el 11 de diciembre
+
+La prueba principal de Dirk del PDF y Excel ya terminó: capturas con nombre/citas correctos, ficha PDF-21BBAFC1 fuera de criterio y libro de una candidata con preselección vacía. No pedir repetirla. Hoy pasaron 23/23 pruebas, ambos lotes guardados y navegador ES/EN a 390/1280 con teclado. Sesión UiPath válida; servidor estaba apagado y se inició oculto con PID 14532, tres páginas HTTP 200. Diseñador nativo abierto en Preseleccion.flow, Maestro Automate y depuración disponibles. No se ejecutó nuevamente IA durante esta revisión.
+
+Formulario leído en vivo sin rellenar ni iniciar temporizador: requiere video máximo tres minutos, cuenta visible, ejecución completa y enlace accesible. No exige demo alojada. Evento sigue con cabecera 12 de diciembre 23:59 UTC (17:59 Guatemala) y cuerpo desactualizado; formulario sin fecha visible. No afirmar que la inconsistencia de fechas está resuelta.
+
+Estado: app local revisada para grabación; video y envío todavía pendientes. No se encontró grabación final en el proyecto. OBS instalado. Guion inglés concreto en docs/guion-video-en.md; informe de pruebas y pendientes en docs/cierre-2026-12-11.md. GitHub PR producto #3 y QA #2 siguen borradores abiertos sin merge; seis commits locales de producto y dos de QA posteriores a sus ramas publicadas, más la documentación de hoy. Publicar requiere autorización específica; no frenar la preparación local por ello. Siguiente trabajo: captura real de Maestro, montaje y revisión del video, autorización de publicación, enlace comprobado y formulario; no iniciar la prueba de tres minutos antes de tener video listo.

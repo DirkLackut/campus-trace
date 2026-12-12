@@ -1,5 +1,7 @@
 # Video de entrega
 
+Estado al 11 de diciembre: revisión principal de app completada por Dirk; suite 23/23 y navegador comprobados de nuevo. Todavía no existe un video final en el proyecto. [Guion inglés preparado](guion-video-en.md) · [Comprobación previa y pendientes](cierre-2026-12-11.md). La producción y publicación del video siguen pendientes; este documento no acredita una grabación.
+
 Dirk encarga a Codex producir el video final a partir de una ejecución real de Maestro. El montaje previsto incluye selección de tomas, recortes, acercamientos a la evidencia, narración generada en inglés, mezcla y exportación bajo tres minutos. El nombre de la cuenta, el inicio, el recorrido y la salida del Flow deben seguir siendo legibles. La voz y el estilo se decidirán después de medir una ejecución real.
 
 OBS Studio 32.2.2 está instalado para la captura. Para el montaje hay una ruta local con [FFmpeg](https://ffmpeg.org/) y narración neural con [Piper](https://github.com/OHF-Voice/piper1-gpl) y un modelo inglés de licencia adecuada. FFmpeg no apareció en el PATH consultado. Como alternativas, Runway ofrece edición y voz en el catálogo consultado, y [ElevenLabs publica un servidor MCP oficial](https://github.com/elevenlabs/elevenlabs-mcp). Quedan por elegir herramientas, verificar disponibilidad de voz, conexión y coste, y hacer un ensayo cuando toque producir el video. Publicación y envío al formulario se autorizan por separado.
