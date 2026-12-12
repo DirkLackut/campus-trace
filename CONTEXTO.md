@@ -4,6 +4,8 @@ Actualizado el 11 de diciembre de 2026. Leer AGENTS.md, esta nota, docs/reposito
 
 ## Cierre vigente · proyecto entregado
 
+INTEGRACIÓN SOLICITADA: Dirk pidió hacer el merge del proyecto terminado el 11 de diciembre. Esto sustituye la limitación anterior de no integrar. Revisión previa: 23/23 pruebas, sin revisiones o hilos pendientes en los PR y checks contrato de QA aprobados. Se incorpora el PR documental #1 a la rama final conservando el README, contexto, recorrido e inventario vigentes; se rescatan sus reglas de trabajo y guía de ramas sin restaurar pendientes antiguos. Después se integrarán las cadenas PDF → recuperación → ejecución → main de ambos repositorios. Este párrafo registra autorización y preparación, no el resultado del merge remoto.
+
 El 11 de diciembre de 2026 Dirk informó en el chat que terminó y envió personalmente el formulario de Automate Campus Quest y recibió la confirmación/copia de sus respuestas. Solicitó guardar este cierre en README y contexto. La fuente de esta constancia es su declaración; no se abrió ni archivó el correo y no se dispone de un identificador de inscripción comprobado independientemente. No publicar datos personales del formulario o del correo.
 
 **El alcance local acordado y su entrega están completos.** App ES/EN, Maestro real, PDF con revisión humana, asistente, Excel, evidencias y dos videos finales de 2:55 aprobados por Dirk. Última suite funcional: 23 aprobadas, cero fallidas y cero omitidas. Ambos videos publicados por Dirk en Google Drive con acceso sin sesión y reproducción inicial comprobados; enlaces en README. No pedir repetir pruebas, volver a enviar el formulario ni iniciar otra prueba cronometrada.

@@ -37,3 +37,11 @@ La ficha cargada se mantiene separada de los diez ejemplos PR-01. Al reiniciar e
 Indicar pantalla, botón, resultado esperado y resultado observado. Priorizar: claridad del acceso, revisión de campos, lectura de fuentes, espera de la IA, chat, descarga Excel y comportamiento en el teléfono. No hace falta cambiar arquitectura o añadir servicios para completar esta revisión.
 
 Los repositorios producto y QA ya son públicos. Los cambios PDF/asistente de codex/pdf-asistente están publicados en producto PR #4 y QA PR #3, borradores basados en sus ramas de recuperación. Contienen commits reales y todavía no se han fusionado.
+
+## Flujo de ramas y revisión
+
+Producto y QA conservan historias independientes. Preparar cada cambio en una rama codex/ y revisar su diff y comprobaciones antes de integrar. Si un requisito afecta ambos repositorios, enlazar los PR y verificar el conjunto con las dos carpetas presentes. Una clonación del producto no incluye QA. No usar push forzado en main.
+
+La CI autónoma de QA comprueba su contrato; las pruebas integradas se ejecutan localmente con el producto y la ejecución real de UiPath se acredita aparte. La protección de main y los controles obligatorios no están configurados como parte de este cierre. Issues y Projects son opciones de organización futura, no requisitos de la entrega.
+
+Dirk pidió integrar el proyecto terminado el 11 de diciembre de 2026, sustituyendo la autorización anterior de publicar solo borradores sin merge. En la revisión previa pasaron 23 pruebas, cero fallidas u omitidas, y los checks remotos contrato de QA estaban aprobados. El estado final de integración se registra en CONTEXTO.md.
