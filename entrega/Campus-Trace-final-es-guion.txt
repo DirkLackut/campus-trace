@@ -1,0 +1,17 @@
+Traza Campus facilita una preselección universitaria explicable.
+
+Creado con UiPath Maestro Automate Community. Esta es mi cuenta.
+
+Esta es una ejecución real, con diez expedientes ficticios. La vacante exige promedio mínimo de ochenta y egreso en dos mil veintiséis. También exige evidencia de uso personal de SQL. El bucle procesa cada candidato. El agente lee el resumen y devuelve una cita exacta. Las reglas comprueban los criterios y conservan el resultado por identificador. Un promedio insuficiente tiene precedencia sobre las habilidades. Aun así, se conservan todos los motivos observados.
+
+El seguimiento muestra las lecturas del agente. Si se cumplen los requisitos académicos, la evidencia de SQL ausente o ambigua pasa a revisión humana. Un error técnico se registra por separado.
+
+Al finalizar, se comprueba que cada identificador tenga un único resultado. Así se detectan expedientes ausentes o duplicados.
+
+Diez resultados: seis preseleccionados, dos por revisar y dos fuera de criterio. Las salidas reales coinciden con las pruebas.
+
+En la app, cargamos un PDF ficticio y conservamos el texto por página. UiPath propone campos y fuentes. Una persona contrasta las citas antes de confirmar la ficha. El resultado puede exportarse a Excel.
+
+El asistente responde sobre el documento seleccionado y muestra sus fuentes. Explica el promedio de setenta y ocho y la ausencia de evidencia de SQL. La decisión conserva ambos motivos.
+
+Cada expediente conserva un motivo verificable.

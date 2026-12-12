@@ -1,0 +1,17 @@
+Campus Trace makes university internship screening explainable.
+
+Built with UiPath Maestro Automate Community Edition. Here is my Community account.
+
+This is a real execution with ten fictional candidates. The vacancy requires an average of at least eighty and graduation in twenty twenty-six. It also requires evidence of personal SQL use. The loop processes each candidate. The agent reads the summary and returns an exact quote. Explicit rules check the criteria and keep the outcome by candidate ID. An insufficient average takes precedence over the skills. Even then, all observed reasons are preserved.
+
+The live trace shows the agent readings. When academic criteria are met, missing or ambiguous SQL evidence goes to human review. A technical error is recorded separately.
+
+Before closing, the workflow checks that every identifier has exactly one outcome. This detects missing or duplicate candidates.
+
+Ten outcomes: six shortlisted, two requiring review, and two outside the criteria. The actual exported results match the test reference.
+
+In the app, we upload a fictional PDF and keep the text by page. UiPath proposes fields and sources. A person checks the quotes before confirming the record. The result can be exported to Excel.
+
+The assistant answers questions about the selected document and shows its sources. It explains the average of seventy-eight and the missing SQL evidence. The decision keeps both reasons.
+
+Every record keeps a verifiable reason.

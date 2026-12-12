@@ -1,5 +1,7 @@
 # Guion inglés · versión preparada el 11 de diciembre
 
+Actualización: este es el guion preparatorio de la primera edición. Los textos narrados de las versiones finales de 2:55 están en entrega/Campus-Trace-final-en-guion.txt y entrega/Campus-Trace-final-es-guion.txt; subtítulos incorporados y SRT en cada idioma. Montaje con app/PDF/asistente y transiciones en entrega/videos-finales.md.
+
 Documento preparatorio. El montaje ya realizado y el texto efectivamente narrado se conservan en entrega/montaje.json y entrega/narracion-en.txt; duración final 2:56.02. Se priorizó mostrar completo el Flow real y sus resultados. El extra PDF/Excel no se incluyó en el metraje final.
 
 Guion de trabajo para una grabación real; no constituye evidencia de una toma ya realizada. Objetivo: 2:45–2:58, nunca más de 3:00. Los tiempos se ajustan a la duración de la toma; no montar una animación que suplante la ejecución. La ejecución normal anterior tardó 71 segundos, sin garantizar la duración de la siguiente.

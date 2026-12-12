@@ -1,0 +1,26 @@
+[
+  {
+    "option": "A",
+    "voice": "Microsoft Laura",
+    "culture": "es-ES",
+    "durationSeconds": 14.8,
+    "spokenDurationSeconds": 14.65,
+    "file": "entrega/Campus-Trace-voz-A-es.mp4",
+    "srt": "entrega/Campus-Trace-voz-A-es.srt",
+    "subtitleTiming": "SpeechSynthesizer BookmarkReached with explicit 16000 Hz output",
+    "decode": "passed",
+    "selectedByUser": true
+  },
+  {
+    "option": "B",
+    "voice": "Microsoft Pablo",
+    "culture": "es-ES",
+    "durationSeconds": 14.8,
+    "spokenDurationSeconds": 14.13,
+    "file": "entrega/Campus-Trace-voz-B-es.mp4",
+    "srt": "entrega/Campus-Trace-voz-B-es.srt",
+    "subtitleTiming": "SpeechSynthesizer BookmarkReached with explicit 16000 Hz output",
+    "decode": "passed",
+    "selectedByUser": false
+  }
+]
