@@ -39,3 +39,5 @@ De estos cinco, el inventario histórico acredita el uso de Impeccable en SIGFIE
 
 
 La exportación usa write-excel-file 4.1.1 (MIT) y la extracción usa pdfjs-dist (Apache-2.0). El servicio local se incorpora para probar subida y descarga desde el navegador. Las versiones exactas quedan en package-lock.json.
+
+Producción del video, 11 de diciembre: OBS Studio 32.2.2 ya instalado para capturar la ventana nativa. Para montar se descargó a tmp el wheel [imageio-ffmpeg 0.8.2 desde PyPI](https://pypi.org/project/imageio-ffmpeg/), wrapper BSD-2-Clause; su ejecutable FFmpeg 9.0.2 declara GPL v3 o posterior al consultar -L. Herramienta temporal de producción, no dependencia npm del producto; no se redistribuye el ejecutable en Git. Voz Microsoft Zira Desktop instalada en Windows, generada localmente con System.Speech. No se utilizaron servicios de voz de pago ni se instalaron paquetes globales. El montaje conserva la ejecución real; no se generó una representación sintética de Maestro.

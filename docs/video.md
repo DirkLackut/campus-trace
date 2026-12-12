@@ -1,12 +1,14 @@
 # Video de entrega
 
-Estado al 11 de diciembre: revisión principal de app completada por Dirk; suite 23/23 y navegador comprobados de nuevo. Todavía no existe un video final en el proyecto. [Guion inglés preparado](guion-video-en.md) · [Comprobación previa y pendientes](cierre-2026-12-11.md). La producción y publicación del video siguen pendientes; este documento no acredita una grabación.
+Estado al 11 de diciembre: video local preparado en entrega/Campus-Trace-demo-en.mp4, 2:56.02, 1080p y narración inglesa. Captura real de Maestro #7 con diez resultados directos 6/2/2. Decodificación, duración y fotogramas revisados; pendiente de revisión del propietario, publicación y enlace público comprobado. [Archivo y pasos de entrega](../entrega/README.md) · [Guion preparatorio](guion-video-en.md) · [Comprobación previa](cierre-2026-12-11.md).
 
 Dirk encarga a Codex producir el video final a partir de una ejecución real de Maestro. El montaje previsto incluye selección de tomas, recortes, acercamientos a la evidencia, narración generada en inglés, mezcla y exportación bajo tres minutos. El nombre de la cuenta, el inicio, el recorrido y la salida del Flow deben seguir siendo legibles. La voz y el estilo se decidirán después de medir una ejecución real.
 
 OBS Studio 32.2.2 está instalado para la captura. Para el montaje hay una ruta local con [FFmpeg](https://ffmpeg.org/) y narración neural con [Piper](https://github.com/OHF-Voice/piper1-gpl) y un modelo inglés de licencia adecuada. FFmpeg no apareció en el PATH consultado. Como alternativas, Runway ofrece edición y voz en el catálogo consultado, y [ElevenLabs publica un servidor MCP oficial](https://github.com/elevenlabs/elevenlabs-mcp). Quedan por elegir herramientas, verificar disponibilidad de voz, conexión y coste, y hacer un ensayo cuando toque producir el video. Publicación y envío al formulario se autorizan por separado.
 
 Al revisar las integraciones del chat, Runway quedó habilitado y expone operaciones para generar voz, unir clips y añadir audio a video. La disponibilidad de créditos se comprobará antes del montaje. Ninguna toma ni pista de voz fue generada en esta fase.
+
+Actualización de producción: finalmente se usaron OBS, FFmpeg local y Microsoft Zira Desktop. No se utilizó Runway ni se gastaron créditos de voz. La ejecución real del Flow sí puede consumir cuota UiPath; no se midió el saldo antes/después. Los párrafos y tabla siguientes conservan el plan inicial; el montaje ejecutado y la narración usada están en entrega/montaje.json y entrega/narracion-en.txt.
 
 | Tiempo propuesto | Qué debe verse | Qué explicar |
 |---|---|---|

@@ -93,7 +93,7 @@ Real Cloud checks were run separately:
 
 [Screening evidence and limits](docs/evidencia-maestro.md) · [PDF and assistant evidence](docs/pdf-asistente.md) · [Acceptance criteria](specs/001-preseleccion/spec.md)
 
-The owner completed the PDF → AI → human confirmation → Excel walkthrough. The December 11 closing check passed all 23 tests and bilingual browser checks again. [Closing review](docs/cierre-2026-12-11.md) · [English video script](docs/guion-video-en.md). The challenge video and submission are still pending.
+The owner completed the PDF → AI → human confirmation → Excel walkthrough. The December 11 closing check passed all 23 tests and bilingual browser checks again. A 2:56 English video has been prepared locally from real Maestro run #7; its ten final outcomes were copied directly from the instance and matched the QA reference. Owner review, video publication and submission remain pending. [Closing review](docs/cierre-2026-12-11.md) · [Video package](entrega/README.md).
 
 These checks establish behavior on the fictional sample, not accuracy on arbitrary documents.
 
