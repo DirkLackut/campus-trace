@@ -4,7 +4,9 @@ Actualizado el 11 de diciembre de 2026. Leer AGENTS.md, esta nota, docs/reposito
 
 ## Cierre vigente · proyecto entregado
 
-INTEGRACIÓN SOLICITADA: Dirk pidió hacer el merge del proyecto terminado el 11 de diciembre. Esto sustituye la limitación anterior de no integrar. Revisión previa: 23/23 pruebas, sin revisiones o hilos pendientes en los PR y checks contrato de QA aprobados. Se incorpora el PR documental #1 a la rama final conservando el README, contexto, recorrido e inventario vigentes; se rescatan sus reglas de trabajo y guía de ramas sin restaurar pendientes antiguos. Después se integrarán las cadenas PDF → recuperación → ejecución → main de ambos repositorios. Este párrafo registra autorización y preparación, no el resultado del merge remoto.
+MERGE COMPLETADO: Dirk pidió integrar el proyecto terminado el 11 de diciembre, sustituyendo la limitación anterior de no hacer merge. Revisión previa: npm test en campus-trace-qa, 23 aprobadas, cero fallidas u omitidas; sin revisiones o hilos pendientes y checks contrato de QA aprobados. Se integraron producto #4 → #3 → #2 → main y QA #3 → #2 → #1 → main, con merge commits y comprobación del SHA esperado. Producto #1 quedó también fusionado al conservar su commit en eda5b18, resolviendo las diferencias documentales a favor del estado actual y preservando sus reglas y guía de ramas.
+
+Integración funcional remota: producto main en 6f68cc783cdd5f52629dc8db67c588bbb093ac75 y QA main en d96b14517dafb13700be8241990b552bf91b80ae. Ambos main locales se sincronizaron por avance directo. Los árboles integrados coinciden exactamente con producto eda5b18 y QA 7541d38, las versiones revisadas antes de integrar; las actualizaciones documentales posteriores registran el cierre sin cambiar código. No se usó force push, no se borraron ramas ni se ejecutaron llamadas Cloud adicionales. No queda una autorización de merge pendiente para esta entrega.
 
 El 11 de diciembre de 2026 Dirk informó en el chat que terminó y envió personalmente el formulario de Automate Campus Quest y recibió la confirmación/copia de sus respuestas. Solicitó guardar este cierre en README y contexto. La fuente de esta constancia es su declaración; no se abrió ni archivó el correo y no se dispone de un identificador de inscripción comprobado independientemente. No publicar datos personales del formulario o del correo.
 
@@ -12,7 +14,7 @@ El 11 de diciembre de 2026 Dirk informó en el chat que terminó y envió person
 
 Siguiente paso: conservar la confirmación y mantener accesibles los videos; esperar la validación de los organizadores y la información del certificado. La recepción de respuestas no equivale a aceptación del proyecto, premio ni certificado emitido. No hay un plazo de certificado confirmado en la información oficial consultada. No programar avisos ni contactar a terceros sin solicitud de Dirk.
 
-Los PR de producto #4 y QA #3 permanecen en borrador, sin merge; la rama de entrega es codex/pdf-asistente, no main. El merge queda como gestión separada del repositorio, sin autorización vigente para realizarlo. OCR, hosting, BD, autenticación de producción y persistencia externa siguen fuera del cierre acordado. Las estimaciones anteriores de 70/85% y los pendientes de grabación, aprobación, publicación y formulario se conservan debajo como historial y quedan sustituidos por este cierre.
+La entrega funcional está integrada en main de ambos repositorios. OCR, hosting, BD, autenticación de producción y persistencia externa siguen fuera del cierre acordado. Las estimaciones anteriores de 70/85% y los pendientes de grabación, aprobación, publicación, formulario y merge se conservan debajo como historial y quedan sustituidos por este cierre.
 
 ## Historial de decisiones y comprobaciones
 
