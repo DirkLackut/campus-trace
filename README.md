@@ -1,127 +1,211 @@
 <p align="center">
-  <img src="diseno/estudio/marca/en-principal.svg" width="346" alt="Campus Trace">
+  <img src="diseno/estudio/marca/en-principal.svg" width="370" alt="Campus Trace">
 </p>
 
 # Campus Trace
 
 **Every record has an outcome. Every outcome keeps its evidence.**
 
-A university internship screening demo for **Automate Campus Quest · Challenge 4**. Ten fictional candidates, a real UiPath agent inside a loop, explicit decision rules, and a record for every outcome.
+An internship screening demonstration built with **UiPath Maestro Automate**, explicit decision rules and human review. Follow fictional résumés from their first reading to a recorded outcome, inspect the evidence behind each result, and review information that the agent cannot establish.
 
-**Delivery completed · December 11, 2026.** The owner reports that he submitted the form and received the confirmation/copy of his answers. The agreed local project and challenge delivery are complete. Organizer validation and the participation certificate remain external follow-up; receipt of the answers does not establish approval or certificate issuance.
+Created for **Automate Campus Quest · Challenge 4: Placement screening (advanced)**. **Traza Campus** is the Spanish product name; the application and sample résumés support **English and Spanish**.
 
-**Traza Campus** is the Spanish product name. The interface and sample résumés support **ES / EN**.
+[The problem](#the-problem) · [How UiPath fits](#how-uipath-fits) · [Design](#from-design-proposal-to-application) · [Run locally](#run-locally) · [Verification](#verification-and-evidence) · [Development](#development-and-participation)
 
-[Try locally](#try-locally) · [What works](#what-works) · [How it works](#how-it-works) · [Verification](#verification) · [Guía en español](docs/recorrido-de-revision.md)
+[Watch the English demo · 2:55](https://drive.google.com/file/d/17xUxlMVzZCvrkG4FuGDSTmWNF97LV8Jt/view?usp=drive_link) · [Ver demostración en español · 2:55](https://drive.google.com/file/d/1uMX4mIl2h0wd8NTesDHdBwfWrpwtC8jw/view?usp=drive_link)
 
-**[Watch the final English demo · 2:55](https://drive.google.com/file/d/17xUxlMVzZCvrkG4FuGDSTmWNF97LV8Jt/view?usp=drive_link)** · **[Ver video final en español · 2:55](https://drive.google.com/file/d/1uMX4mIl2h0wd8NTesDHdBwfWrpwtC8jw/view?usp=drive_link)**. Both Google Drive links opened and began playback without signing in on December 11, 2026. Use the English link for the single form entry.
+![Campus Trace landing page and evidence desk](diseno/portada.png)
 
-![Campus Trace landing page and sample evidence](diseno/portada.png)
+## The problem
 
-## What works
+A university internship office receives academic information and descriptions of projects across multiple résumés. Finding the word **SQL** does not establish that the candidate used it personally. The reviewer also needs to know which record was processed, which criteria were applied and what information remains uncertain.
 
-| Experience | Current behavior |
-| --- | --- |
-| Landing and demo access | Bilingual introduction, résumé preview and workspace access without credentials |
-| Sample workspace | Interactive simulation of ten candidates, review, errors and shortlist |
-| Real screening Flow | UiPath reads ten summaries inside a Loop; rules produce six shortlisted, two for review and two outside the criteria |
-| Recovery | Preserves valid results and retries missing IDs once; a synthetic failure was recovered in Cloud |
-| Full PDF analysis | Extracts page text, calls the UiPath agent, proposes fields with quotes and requires human confirmation |
-| Normalized record | Keeps a separate PDF identifier, reviewed academic fields, evidence and calculated outcome |
-| Contextual assistant | Real UiPath responses using the selected full résumé or uploaded PDF, bounded history and page sources |
-| Excel | Formatted criteria, records and shortlist sheets; separate exports for simulated samples and confirmed PDF records |
+Campus Trace proposes a traceable sequence: **read → extract evidence → apply criteria → retain the outcome → review unresolved evidence**. Every candidate keeps an identifier and a rationale. A technical incident is recorded and handled separately from screening outcomes.
 
-The landing preview and sample workspace use simulated readings. PDF analysis and the contextual assistant call **UiPath · GPT-4.1 mini** through the local CLI session. The native screening Flow has separate real execution evidence. These experiences are labeled and documented individually.
+The demonstration uses **fictional data** and a sample data-analysis internship vacancy.
 
-## Try locally
+## How UiPath fits
 
-Requires Node.js 22 or newer. From the product folder:
+| Component | Responsibility | Execution |
+|---|---|---|
+| **Preseleccion** | Loop through ten summaries; extract SQL evidence; apply rules; save by ID; retry missing results once; reconcile the batch. | Native Maestro Flow with recorded real Cloud executions. |
+| **AsistenteDocumental** | Interpret a document and propose fields with source quotes, or answer a contextual question about the selected résumé. | Real UiPath agent calls through the local CLI bridge. |
+| **Sample workspace** | Explore batches, progress, candidate records, review and shortlist. | Interactive simulation, labeled as sample data. |
+| **PDF review and Excel** | Extract page text, validate source quotes, require human confirmation and export an independent reviewed record. | Local application plus real UiPath analysis. |
 
-```powershell
-npm ci
-npm start
-```
-
-Open **http://127.0.0.1:8122**. For the AI features, install the UiPath CLI and sign in personally with `uip login`. The server uses that local session; no API key is entered in the webpage. Each analysis or question can consume account quota and take several minutes.
-
-1. Select **Explore the ten résumés** on the landing page.
-2. Choose a sample and inspect its complete résumé.
-3. Upload a fictional text PDF, confirm that it contains fictional data and select **Analyze with UiPath**.
-4. Compare the proposed values and source quotes with the original PDF. Confirm the reviewed record.
-5. Download its Excel, or ask the assistant what evidence needs review.
-
-For a quick trial without uploading a file, select a sample résumé in the assistant's document selector, confirm fictional data and ask a question.
-
-[Spanish click-by-click walkthrough](docs/recorrido-de-revision.md) · [PDF and assistant setup](docs/pdf-asistente.md)
-
-## How it works
+The agent proposes evidence; **explicit rules calculate the screening result**. The person reviewing a PDF confirms its fields and sources before the application creates a normalized record.
 
 ```mermaid
 flowchart LR
-    PDF[Text PDF] --> Extract[Page text]
-    Extract --> Agent[UiPath agent]
-    Agent --> Review[Fields and source review]
-    Review --> Rules[Explicit rules]
-    Rules --> Record[Confirmed record and Excel]
+  subgraph Native[Native screening Flow]
+    Batch[Ten fictional IDs] --> Loop[Loop]
+    Loop --> Agent[Agent reads evidence]
+    Agent --> Rules[Explicit rules]
+    Rules --> Save[Save result by ID]
+    Save --> Reconcile[Retry missing IDs and reconcile]
+  end
+  subgraph Documents[Document review in the local app]
+    PDF[Text PDF] --> Text[Page text]
+    Text --> Analysis[UiPath document agent]
+    Analysis --> Human[Review fields and quotes]
+    Human --> Record[Confirmed record and rules]
+    Record --> Excel[Excel]
+  end
 ```
 
-The demonstration vacancy requires **average ≥80/100**, **graduation in 2026** and **evidence of personal SQL use**.
+<details>
+<summary>Watch a real Maestro execution excerpt · animated GIF</summary>
 
-| Academic criteria | SQL evidence | Result |
-| --- | --- | --- |
+![Excerpt of the real Maestro execution trace](docs/media/maestro-execution.gif)
+
+Ten seconds at the recorded speed. This is an excerpt; the full run is shown in the linked demo videos. [View a still image](docs/media/maestro-execution-still.png).
+
+</details>
+
+## Explore the application
+
+- **Sample workspace:** batches, progress map, control register, candidate detail, review queue and shortlist.
+- **Full résumés:** ten fictional Spanish documents and their English versions, available for inspection and printing.
+- **PDF review:** page extraction, UiPath analysis, editable academic fields, original source quotes and human confirmation.
+- **Contextual assistant:** questions about the selected résumé, missing evidence, explicit hypotheticals and application navigation.
+- **Excel export:** criteria, records and shortlist sheets. The sample batch and a confirmed PDF record have separate exports.
+
+<details>
+<summary>Follow PDF source review and confirmation · animated GIF</summary>
+
+![Reviewing source quotes and confirming a fictional PDF record](docs/media/pdf-review.gif)
+
+An 18-second recorded excerpt played at 1.5×. It shows source review, confirmation and the resulting record; the preceding analysis and waiting time are outside this excerpt. The source application remains in Spanish; the headings and subtitles are English. [View a still image](docs/media/pdf-review-still.png).
+
+</details>
+
+The written steps in the [getting-started guide](docs/getting-started.md) remain available without playing animations. Both GIFs reuse the project's recorded walkthrough rather than generating new agent activity.
+
+## Sample screening rules
+
+The demonstration vacancy requires **average ≥80/100**, **graduation in 2026** and **evidence of personal SQL use**. These are the sample's criteria, not requirements for someone downloading the project.
+
+| Academic criteria | SQL evidence | Outcome |
+|---|---|---|
 | Met | Supported | Shortlisted |
 | Met | Missing or ambiguous | Human review |
 | Failed | Any | Outside criteria, retaining all observed reasons |
 
-SQL is a skill checked in the résumé. This demo does **not** require a SQL database. The agent proposes evidence; rules calculate the outcome. Missing information stays unknown, and a technical error never becomes a hiring decision.
+The reference batch produces **6 shortlisted, 2 for review and 2 outside criteria**. Each input ID must appear exactly once in the reconciled result. SQL is the résumé skill being checked; the demo does not require a SQL database.
 
-The main Flow reconciles IDs before closing. An uploaded PDF receives its own record after confirmation; it is not silently added to the fixed PR-01 sample batch.
+An uploaded PDF receives its own identifier after confirmation. It is kept separate from the ten fixed PR-01 sample records.
 
-## Verification
+## From design proposal to application
 
-**23 local tests passed, zero failed and zero skipped.** The automated suite uses controlled provider responses and does not spend UiPath credits.
+The interface was conceived as an internship office's document desk: one view to follow the batch, another to read the evidence, and a register to account for every outcome.
+
+![Early design study: control register, evidence record and batch map](diseno/estudio/comparativa.png)
+
+*Early interface proposals, preserved in their original Spanish. Their illustrative IDs and outcomes are not the final batch's expected results.*
+
+| Visual concept | Role in the implemented application |
+|---|---|
+| **Control register** | Keep the candidate ID, outcome and follow-up visible together. |
+| **Evidence record** | Bring the original quote, academic information, rationale and review action into one record. |
+| **Batch map** | Make processed, pending and review states easy to locate. |
+
+Ivory, navy and teal support the document-desk identity; plum highlights evidence and amber signals review. Written labels accompany colors. The interface supports keyboard navigation and reduced motion.
+
+[Initial sketches](diseno/boceto-inicial) · [Interface studies](diseno/estudio) · [Brand assets](diseno/estudio/marca) · [References and attribution](docs/repositorios.md)
+
+## Run locally
+
+**Requirements:** Git, npm and **Node.js 22.13.0 or newer**. The PDF dependency requires this minimum even though the root package declares Node 22. The documented UiPath bridge was exercised on Windows; its default CLI location is Windows-specific.
+
+### 1. Start the local application
 
 ```powershell
-npm test --prefix campus-trace-qa
-node campus-trace-qa/navegador.cjs
+git clone https://github.com/DirkLackut/campus-trace.git
+cd campus-trace
+npm ci
+npm start
 ```
 
-The independent QA repository must be present at `campus-trace-qa` for these commands. Browser checks require Chrome on Windows and cover ES/EN, keyboard access, reduced motion, PDF review, chat and layouts at 390 and 1280 px.
+Open **http://127.0.0.1:8122/inicio.html?lang=en**. Keep the terminal running; use `Ctrl+C` to stop the server.
 
-Real Cloud checks were run separately:
+Without a UiPath login you can explore the sample workspace, read the supplied résumés, extract text from a supported PDF and export the sample Excel. **Analyze with UiPath** and **Ask the agent** require the Cloud setup below. Open the app through the server, not by double-clicking an HTML file.
 
-- Screening: ten readings, ten outcomes, nominal result **6 / 2 / 2**.
-- Recovery: a synthetic fault before TC-007 was recovered without duplicate outcomes; final normal run completed in 71 seconds.
-- Documents: ten full Spanish PDFs matched the expected results, with academic fields and source quotes checked.
-- Assistant: an English PDF, two questions with history and rejection of an unrelated document were checked through the local integration.
+**Using Download ZIP instead?** Extract it, open a terminal in the extracted folder containing `package.json`, and run `npm ci` followed by `npm start`. Git is only needed for cloning or updating the repositories.
 
-[Screening evidence and limits](docs/evidencia-maestro.md) · [PDF and assistant evidence](docs/pdf-asistente.md) · [Acceptance criteria](specs/001-preseleccion/spec.md)
+### 2. Prepare real UiPath analysis
 
-The owner completed the PDF → AI → human confirmation → Excel walkthrough. The December 11 closing check passed all 23 tests and bilingual browser checks again. Two 2:55 videos are ready in Spanish and English, with animated branding, quiet original music and burned-in subtitles. They preserve real Maestro run #7 from start to finish, show its directly exported 6/2/2 outcomes and include a newly recorded PDF/assistant walkthrough. The owner approved and published both editions on Google Drive. Guest access and playback through 0:05 (EN) and 0:15 (ES) were checked; full remote playback and remote file identity by hash were not checked. The owner subsequently reported completing the form and receiving the confirmation/copy of his answers; the email itself was not inspected or stored in the repository. [Closing review](docs/cierre-2026-12-11.md) · [Video package and transition timings](entrega/README.md).
+Use your own UiPath account with Maestro Automate access and available execution quota. Install the UiPath Maestro extension for VS Code and the CLI. The recorded development setup used **CLI 1.207.0**:
 
-These checks establish behavior on the fictional sample, not accuracy on arbitrary documents.
+```powershell
+npm install --global @uipath/cli@1.207.0
+uip --version
+uip login
+uip login status
+```
 
-## Scope of this delivery
+Open the cloned product folder in VS Code, select your organization and tenant, and open [PreseleccionSolution.uipx](PreseleccionSolution/PreseleccionSolution.uipx). Prepare its two projects for your account; cloning the files does not provide access to the original development tenant. Use the [English setup guide](docs/getting-started.md#connect-your-own-uipath-environment) for the remaining checks before submitting a PDF.
 
-This is a **local demo with real UiPath Cloud calls**. Demo access has no passwords or user accounts. Records and conversations are held in memory and are lost when the server restarts. Upload limits are 10 MB and 20 pages; AI analysis accepts up to 80,000 extracted characters. Scanned PDFs require OCR, which is outside this closing scope.
+Each real analysis or question can consume quota and take several minutes. The application calls the local authenticated CLI; it does not ask for an API key in the webpage.
 
-A database, production authentication, Vercel deployment and a production AI endpoint are not prerequisites for the challenge video. They require a separate deployment scope. The current CLI bridge is not a public backend.
+### 3. Try one complete document review
 
-Simple visual feedback respects reduced motion. There are no active interface sounds. [Closing scope and review proposal](docs/cierre-demo.md)
+1. Open **Explore the ten résumés** and select a sample.
+2. Save a fictional sample PDF, such as [TC-010 in English](diseno/cv/en/TC-010.pdf).
+3. Upload it in **Documents**, inspect the extracted text and confirm that it contains fictional data.
+4. Select **Analyze with UiPath** after completing the Cloud setup.
+5. Compare the proposed values and quotes with the original. Correct any field or source that needs it, then confirm the record.
+6. Download its Excel or ask the assistant what evidence needs human review.
 
-## Project and review
+For TC-010, the recorded average is **78/100** and graduation is **2026**. Its confirmed result is outside criteria; an Excel containing only that record has an empty shortlist.
 
-| Resource | Link |
-| --- | --- |
-| Product repository | [DirkLackut/campus-trace](https://github.com/DirkLackut/campus-trace) |
-| Independent QA repository | [DirkLackut/campus-trace-qa](https://github.com/DirkLackut/campus-trace-qa) |
-| Main screening project | [Maestro guide](docs/maestro.md) |
-| Brand assets | [Logo and icon variants](diseno/estudio/marca) |
-| Spanish challenge brief | [Translated brief](docs/Automate_Campus_Quest_ES.md) |
-| Method and attribution | [Repository inventory](docs/repositorios.md) |
-| Video plan | [Recording and delivery](docs/video.md) |
-| Current handoff | [CONTEXTO.md](CONTEXTO.md) |
+[Detailed setup, CLI path configuration and troubleshooting](docs/getting-started.md) · [Spanish walkthrough](docs/recorrido-de-revision.md)
 
-Work follows the owner's adaptation of specification-driven development. Changes are committed in reviewable groups on `codex/` branches and reviewed through pull requests. On December 11, the owner requested integration of the completed project. The full delivery is now on **`main` in both repositories**: product PRs [#4](https://github.com/DirkLackut/campus-trace/pull/4), [#3](https://github.com/DirkLackut/campus-trace/pull/3) and [#2](https://github.com/DirkLackut/campus-trace/pull/2), plus the earlier documentation PR #1, are merged; QA PRs [#3](https://github.com/DirkLackut/campus-trace-qa/pull/3), [#2](https://github.com/DirkLackut/campus-trace-qa/pull/2) and [#1](https://github.com/DirkLackut/campus-trace-qa/pull/1) are merged. The pre-merge suite passed 23/23 tests, and the integrated trees matched the reviewed versions. No force pushes or branch deletions were used.
+## Verification and evidence
 
-Delivery decision: after reviewing the submission form, the owner confirmed the local demo as the closing scope. A publicly viewable video is required; a hosted app is not. Public deployment remains outside this delivery.
+QA is a separate repository. From the product root, clone it into the expected location and run:
+
+```powershell
+git clone https://github.com/DirkLackut/campus-trace-qa.git campus-trace-qa
+npm test --prefix campus-trace-qa
+```
+
+**Recorded closing result: 23 passed, 0 failed, 0 skipped with both repositories present.** The automated tests use controlled provider responses and do not spend UiPath quota. An isolated QA clone intentionally skips product-dependent tests; it does not establish full integration coverage.
+
+Real Cloud checks are recorded separately: ten results from Maestro run #7 with a **6/2/2** balance; recovery of a synthetic fault before TC-007 without duplicates; full Spanish PDF analyses; and additional English and contextual-assistant checks. Browser verification covered English/Spanish, keyboard use and widths of 390 and 1280 px. These results describe the fictional sample, not accuracy on arbitrary résumés.
+
+[Maestro evidence](docs/evidencia-maestro.md) · [PDF and assistant evidence](docs/pdf-asistente.md) · [Acceptance criteria](specs/001-preseleccion/spec.md) · [QA repository](https://github.com/DirkLackut/campus-trace-qa)
+
+## Scope and project layout
+
+This delivery is a **local demonstration with real UiPath Cloud calls**, integrated into `main` in both repositories. Demo access has no production user accounts. Documents, confirmed records and chat history are held in memory and are lost when the server restarts. PDF limits are 10 MB and 20 pages; AI analysis accepts up to 80,000 extracted characters. Scanned documents require OCR, which is outside this delivery, along with public hosting, external persistence and production authentication.
+
+```text
+campus-trace/
+├── PreseleccionSolution/   Native screening and document-assistant Flows
+├── diseno/                Local interface, fictional résumés and design studies
+├── docs/                  Setup, evidence, references, GIFs and participation record
+├── entrega/               Video scripts, subtitles and production metadata
+├── campus-trace-qa/       Separate QA clone; excluded from the product repository
+└── servidor.cjs           Local web server; start with npm start
+```
+
+The demo videos are linked above; MP4 originals are intentionally excluded from Git. Development follows specification-led changes, explicit acceptance criteria and an independent QA contract. Third-party tools and visual references are documented in the [source inventory](docs/repositorios.md); a reference being discussed does not mean its code was incorporated.
+
+## Development and participation
+
+**Project design and development:** [Dirk Donley Martinez Lackut](https://github.com/DirkLackut), as an individual project for UiPath Automate Campus Quest 2026.
+
+<details>
+<summary>Participation record · ACQ260571</summary>
+
+UiPath's supplied **Certificate of Participation**, issued in **December 2026**, names Dirk Donley Martinez Lackut for designing and building an AI-powered placement-screening workflow with UiPath Maestro Automate.
+
+[View or download the original certificate (PDF)](docs/participation/ACQ260571.pdf) · [Social card](docs/participation/ACQ260571-social-card.png)
+
+[![Certificate of Participation, credential ACQ260571](docs/participation/ACQ260571-preview.png)](docs/participation/ACQ260571.pdf)
+
+This records participation in the challenge. It is not a UiPath professional certification or a production-readiness assessment.
+
+</details>
+
+[Project context and decisions](CONTEXTO.md) · [Video sources and delivery notes](entrega/README.md)

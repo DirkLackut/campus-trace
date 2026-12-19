@@ -1,6 +1,6 @@
 # Videos finales para entrega
 
-**Entrega completada el 11 de diciembre de 2026, según informó Dirk en el chat:** formulario enviado y confirmación/copia de respuestas recibida. El correo no se inspeccionó ni se guarda en este repositorio. Quedan la validación del organizador y el certificado; el alcance local acordado está cerrado. Conservar los videos accesibles y la confirmación privada.
+**Entrega completada el 11 de diciembre de 2026, según informó Dirk en el chat:** formulario enviado y confirmación/copia de respuestas recibida. Después se recibió e inspeccionó el certificado de participación **ACQ260571**, emitido en diciembre de 2026; [documentos de constancia](../docs/participation/README.md). El alcance local acordado y la participación están cerrados. Conservar los videos accesibles y la confirmación privada. La selección de premios es independiente.
 
 **Usar estos dos archivos nuevos**, preparados con el estilo y la voz elegidos por Dirk:
 
