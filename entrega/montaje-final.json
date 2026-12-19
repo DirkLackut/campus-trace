@@ -180,14 +180,19 @@
       ]
     }
   ],
-  "status": "Agreed local project and delivery complete; owner reports form submitted and confirmation/copy of answers received; organizer validation and certificate pending",
+  "status": "Agreed local project and delivery complete; form submission and confirmation reported by owner; participation certificate ACQ260571 supplied and inspected; prize selection remains separate",
   "submission": {
     "reportedDate": "2026-12-11",
     "submittedBy": "Owner personally",
     "evidence": "Owner statement in chat: form submitted and confirmation/copy of answers received",
     "receiptInspectedByAssistant": false,
     "organizerValidationConfirmed": false,
-    "certificateReceived": false
+    "certificateReceived": true,
+    "certificateId": "ACQ260571",
+    "certificateType": "Certificate of Participation",
+    "certificateIssuedMonth": "2026-12",
+    "certificateDocumentInspected": true,
+    "certificatePath": "docs/participation/ACQ260571.pdf"
   },
   "publicVideos": {
     "en": {
